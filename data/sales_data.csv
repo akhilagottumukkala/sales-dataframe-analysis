@@ -1,0 +1,3013 @@
+TransactionID,ProductName,Category,StoreLocation,QuantitySold,UnitPrice,TransactionDate
+TXN102206,Desk Organizer,Stationery,Bengaluru,2,657.20,2025-02-27
+TXN101558,Wireless Earbuds,Electronics,Delhi,4,3231.31,2025-01-15
+TXN100376,Olive Oil 1L,Grocery,Chennai,6,756.96,2025-08-15
+TXN102764,Smart Watch,Electronics,Chennai,2,8168.99,2026-03-03
+TXN102582,LED Monitor,Electronics,Delhi,1,12335.68,2025-06-15
+TXN100064,Office Chair,Furniture,Chennai,3,7361.23,2026-04-12
+TXN100557,Vacuum Cleaner,Home Appliances,Pune,4,7905.40,2025-01-12
+TXN100910,Office Chair,Furniture,Mumbai,4,7217.72,2025-12-09
+TXN101479,Smartphone,Electronics,Kolkata,1,21219.59,2026-09-05
+TXN100206,Wireless Earbuds,Electronics,Pune,4,3241.37,2026-08-04
+TXN100713,Microwave Oven,Home Appliances,Delhi,4,9570.59,2026-09-07
+TXN100982,Laptop,Electronics,Delhi,2,54942.18,2026-01-11
+TXN102134,Running Shoes,Clothing,Mumbai,2,3591.31,2026-03-25
+TXN102983,Gel Pen Box,Stationery,Kolkata,11,218.12,2026-04-05
+TXN100918,Mixer Grinder,Home Appliances,Delhi,4,3627.38,2025-03-08
+TXN100773,Vacuum Cleaner,Home Appliances,Pune,4,7474.10,2025-12-20
+TXN102422,Dark Chocolate Pack,Grocery,Delhi,14,245.84,2025-06-03
+TXN100699,Desk Organizer,Stationery,Pune,6,620.27,2026-04-25
+TXN100023,Notebook Pack,Stationery,Bengaluru,11,364.25,2025-10-25
+TXN101935,Olive Oil 1L,Grocery,Bengaluru,4,797.59,2026-01-31
+TXN101140,Running Shoes,Clothing,Hyderabad,1,3449.58,2025-09-11
+TXN102540,Laptop,Electronics,Mumbai,1,57362.86,2025-12-01
+TXN102144,Olive Oil 1L,Grocery,Delhi,1,772.14,2025-08-12
+TXN100727,Mixer Grinder,Home Appliances,Pune,2,3663.41,2026-01-22
+TXN100983,Green Tea Box,Grocery,Bengaluru,15,315.67,2026-05-25
+TXN100447,Smart Watch,Electronics,Kolkata,1,8901.12,2025-04-25
+TXN102041,Office Chair,Furniture,Hyderabad,1,7724.07,2025-08-04
+TXN101910,Air Fryer,Home Appliances,Bengaluru,4,6319.96,2025-06-06
+TXN100944,Electric Kettle,Home Appliances,Delhi,6,1348.54,2025-12-07
+TXN102469,Almonds 1kg,Grocery,Kolkata,10,879.42,2025-01-11
+TXN101820,Study Table,Furniture,Mumbai,3,6272.80,2026-08-04
+TXN102795,Office Chair,Furniture,Pune,2,7853.91,2026-02-23
+TXN100970,Wireless Earbuds,Electronics,Chennai,2,3070.93,2025-05-07
+TXN101086,LED Monitor,Electronics,Mumbai,3,12147.24,2026-10-05
+TXN102608,Bookshelf,Furniture,Pune,3,8611.60,2025-08-02
+TXN101502,Laptop,Electronics,Mumbai,2,54905.95,2025-08-03
+TXN102249,Laptop,Electronics,Chennai,2,52617.14,2025-07-07
+TXN100942,Basmati Rice 5kg,Grocery,Kolkata,5,671.87,2026-05-22
+TXN102452,Office Chair,Furniture,Delhi,3,7723.65,2026-10-17
+TXN100418,Dark Chocolate Pack,Grocery,Mumbai,1,238.15,2026-08-06
+TXN101359,Bookshelf,Furniture,Chennai,2,8626.22,2026-05-11
+TXN102529,Almonds 1kg,Grocery,Hyderabad,2,865.65,2026-10-05
+TXN101272,Vacuum Cleaner,Home Appliances,Pune,3,7688.39,2026-01-18
+TXN101627,Running Shoes,Clothing,Mumbai,1,3485.84,2025-07-14
+TXN100042,Green Tea Box,Grocery,Chennai,8,323.14,2025-03-13
+TXN102292,Running Shoes,Clothing,Kolkata,6,3433.90,2025-11-02
+TXN100638,Running Shoes,Clothing,Chennai,2,3572.09,2026-07-15
+TXN102117,Wireless Earbuds,Electronics,Bengaluru,2,3340.51,2025-04-28
+TXN102319,Wireless Earbuds,Electronics,Kolkata,5,3067.18,2026-06-03
+TXN101384,Smart Watch,Electronics,Delhi,2,8650.39,2025-10-23
+TXN100075,Sofa Set,Furniture,Bengaluru,1,32879.70,2025-07-07
+TXN100642,Air Fryer,Home Appliances,Chennai,2,6607.49,2026-07-20
+TXN102785,Running Shoes,Clothing,Chennai,6,3380.18,2026-09-26
+TXN102000,Sofa Set,Furniture,Bengaluru,1,32953.83,2026-10-10
+TXN102355,Smart Watch,Electronics,Mumbai,3,8087.78,2025-07-08
+TXN100564,Cotton Shirt,Clothing,Pune,6,1181.69,2026-08-14
+TXN101649,Smart Watch,Electronics,Mumbai,3,8214.12,2026-09-25
+TXN100623,Mixer Grinder,Home Appliances,Mumbai,3,3626.68,2026-09-18
+TXN101316,Electric Kettle,Home Appliances,Hyderabad,3,1459.72,2025-04-30
+TXN102029,Running Shoes,Clothing,Pune,1,3334.94,2025-08-05
+TXN102975,Notebook Pack,Stationery,Hyderabad,11,356.27,2025-08-07
+TXN102467,Running Shoes,Clothing,Delhi,1,3427.23,2025-05-17
+TXN102617,Winter Jacket,Clothing,Kolkata,1,4661.31,2026-06-16
+TXN102140,Winter Jacket,Clothing,Pune,1,4733.19,2026-07-04
+TXN102448,Basmati Rice 5kg,Grocery,Mumbai,15,658.66,2025-10-20
+TXN100989,Dark Chocolate Pack,Grocery,Pune,1,255.36,2025-11-29
+TXN101080,Microwave Oven,Home Appliances,Chennai,4,9143.72,2026-02-06
+TXN102874,Bluetooth Speaker,Electronics,Mumbai,5,2837.98,2025-05-07
+TXN101410,Smartphone,Electronics,Kolkata,1,21414.58,2026-09-14
+TXN102613,Air Fryer,Home Appliances,Delhi,1,6531.84,2025-07-12
+TXN102478,Microwave Oven,Home Appliances,Mumbai,1,9299.22,2025-05-22
+TXN100527,Desk Organizer,Stationery,Pune,10,677.33,2025-07-01
+TXN102808,Running Shoes,Clothing,Mumbai,2,3438.44,2026-05-12
+TXN100407,Denim Jeans,Clothing,Kolkata,4,2114.04,2026-10-01
+TXN102742,Notebook Pack,Stationery,Mumbai,11,341.63,2026-02-25
+TXN101304,Basmati Rice 5kg,Grocery,Delhi,8,672.87,2026-09-11
+TXN101672,Notebook Pack,Stationery,Kolkata,12,340.94,2026-08-16
+TXN102127,Laptop,Electronics,Pune,1,57648.08,2025-08-29
+TXN100262,Almonds 1kg,Grocery,Chennai,11,864.59,2026-01-17
+TXN101259,Bluetooth Speaker,Electronics,Hyderabad,4,2742.58,2026-02-07
+TXN102533,Gel Pen Box,Stationery,Chennai,10,220.70,2026-10-12
+TXN101300,Winter Jacket,Clothing,Delhi,5,4724.27,2026-07-08
+TXN100059,Sofa Set,Furniture,Delhi,1,32467.02,2025-04-19
+TXN101177,Sofa Set,Furniture,Mumbai,1,33546.19,2026-10-21
+TXN102870,Cotton Shirt,Clothing,Bengaluru,6,1147.69,2026-09-14
+TXN102466,Cotton Shirt,Clothing,Delhi,6,1146.49,2026-06-08
+TXN102269,LED Monitor,Electronics,Mumbai,2,12711.91,2025-04-18
+TXN102821,Air Fryer,Home Appliances,Delhi,4,6593.12,2025-12-04
+TXN101082,Electric Kettle,Home Appliances,Delhi,2,1420.30,2026-04-23
+TXN100463,Running Shoes,Clothing,Delhi,1,3471.15,2025-12-01
+TXN102259,LED Monitor,Electronics,Chennai,4,12363.38,2025-11-19
+TXN102911,Desk Organizer,Stationery,Kolkata,8,648.05,2026-09-26
+TXN100322,Air Fryer,Home Appliances,Kolkata,3,6626.14,2026-10-08
+TXN102327,Vacuum Cleaner,Home Appliances,Chennai,3,8171.64,2025-11-12
+TXN101286,LED Monitor,Electronics,Mumbai,4,12695.15,2026-04-11
+TXN100127,Almonds 1kg,Grocery,Delhi,11,870.37,2025-11-13
+TXN102201,Almonds 1kg,Grocery,Mumbai,9,857.37,2025-06-23
+TXN102580,Winter Jacket,Clothing,Mumbai,4,4657.96,2026-07-03
+TXN100794,Backpack,Stationery,Hyderabad,4,1862.79,2025-09-27
+TXN102125,Bluetooth Speaker,Electronics,Chennai,2,2718.71,2025-03-15
+TXN102025,Vacuum Cleaner,Home Appliances,Bengaluru,2,7907.96,2025-07-08
+TXN101021,Bluetooth Speaker,Electronics,Chennai,1,2909.42,2026-04-29
+TXN100753,Laptop,Electronics,Delhi,2,54938.47,2025-10-17
+TXN102317,Bluetooth Speaker,Electronics,Mumbai,2,2901.33,2026-02-10
+TXN101755,Cotton Shirt,Clothing,Delhi,5,1207.04,2025-04-29
+TXN100953,Almonds 1kg,Grocery,Delhi,12,929.09,2026-01-13
+TXN101446,Air Fryer,,Mumbai,1,6333.66,2025-04-20
+TXN100721,Olive Oil 1L,Grocery,Kolkata,2,759.38,2026-05-10
+TXN101666,Electric Kettle,Home Appliances,Mumbai,3,1349.81,2025-08-08
+TXN102485,Vacuum Cleaner,Home Appliances,Kolkata,4,7542.80,2026-08-31
+TXN102301,Green Tea Box,Grocery,Chennai,12,320.59,2025-11-27
+TXN100851,Kurta Set,Clothing,Bengaluru,3,2689.76,2025-03-01
+TXN102898,Basmati Rice 5kg,Grocery,Mumbai,6,681.57,2025-11-20
+TXN101279,Basmati Rice 5kg,Grocery,Delhi,12,629.18,2025-06-23
+TXN100840,Sofa Set,Furniture,Delhi,2,30717.79,2025-03-12
+TXN100458,Winter Jacket,Clothing,Hyderabad,2,5014.78,2025-03-09
+TXN101078,Denim Jeans,Clothing,Hyderabad,2,2268.48,2025-04-24
+TXN102784,Winter Jacket,Clothing,Mumbai,2,4682.28,2026-02-16
+TXN100594,Running Shoes,Clothing,Chennai,2,3349.65,2025-10-06
+TXN101675,Gel Pen Box,Stationery,Hyderabad,12,212.06,2026-07-30
+TXN100146,Mixer Grinder,Home Appliances,Mumbai,5,3877.83,2025-06-06
+TXN101660,Air Fryer,Home Appliances,Hyderabad,4,6280.44,2026-01-20
+TXN101230,Almonds 1kg,Grocery,Delhi,14,921.70,2025-06-23
+TXN101926,Sofa Set,Furniture,Hyderabad,1,33211.20,2026-05-19
+TXN100941,Notebook Pack,Stationery,Bengaluru,3,354.45,2026-08-19
+TXN100827,Microwave Oven,Home Appliances,Chennai,1,9507.50,2025-11-14
+TXN101636,Denim Jeans,Clothing,Mumbai,1,2122.91,2025-07-02
+TXN102061,Microwave Oven,Home Appliances,Delhi,3,9683.80,2026-07-30
+TXN101309,Office Chair,Furniture,Pune,2,7776.10,2026-09-03
+TXN102913,Dark Chocolate Pack,Grocery,Mumbai,11,240.44,2026-10-30
+TXN101847,Kurta Set,Clothing,Pune,6,2500.67,2025-09-10
+TXN101757,Almonds 1kg,Grocery,Hyderabad,6,933.43,2025-04-02
+TXN101689,Olive Oil 1L,Grocery,Mumbai,13,802.68,2026-03-12
+TXN100318,Air Fryer,Home Appliances,Hyderabad,2,6650.50,2025-12-05
+TXN101846,Basmati Rice 5kg,Grocery,Chennai,13,631.99,2025-10-16
+TXN100735,Basmati Rice 5kg,Grocery,Delhi,5,653.30,2025-11-28
+TXN102323,Cotton Shirt,Clothing,Delhi,5,1140.45,2025-04-02
+TXN100652,Almonds 1kg,Grocery,Hyderabad,10,923.14,2026-08-29
+TXN101023,Cotton Shirt,Clothing,Delhi,1,1187.45,2025-02-09
+TXN100449,Green Tea Box,Grocery,Mumbai,13,325.84,2026-07-22
+TXN102969,LED Monitor,Electronics,Delhi,2,13082.81,2025-05-03
+TXN100687,Bookshelf,Furniture,Mumbai,3,9005.88,2025-02-08
+TXN102514,Gel Pen Box,Stationery,Hyderabad,2,211.31,2025-07-17
+TXN102639,Olive Oil 1L,Grocery,Delhi,6,768.14,2025-02-05
+TXN101697,Denim Jeans,Clothing,Mumbai,4,2279.82,2026-02-09
+TXN100838,Laptop,Electronics,Mumbai,1,53413.37,2025-03-07
+TXN102867,Backpack,Stationery,Mumbai,2,1819.48,2026-02-08
+TXN102393,Wireless Earbuds,Electronics,Hyderabad,3,3282.00,2025-08-17
+TXN100603,Vacuum Cleaner,Home Appliances,Mumbai,2,7682.96,2025-04-13
+TXN101994,LED Monitor,Electronics,Pune,4,11923.57,2025-11-13
+TXN101842,Mixer Grinder,Home Appliances,Bengaluru,4,3965.16,2025-06-04
+TXN100301,Gel Pen Box,Stationery,Delhi,5,219.98,2026-06-18
+TXN100695,Gel Pen Box,Stationery,Bengaluru,3,224.45,2025-11-24
+TXN101487,Olive Oil 1L,Grocery,Pune,13,764.75,2025-06-05
+TXN102349,Desk Organizer,Stationery,Bengaluru,3,673.18,2025-05-20
+TXN100896,Winter Jacket,Clothing,Kolkata,2,5038.18,2026-07-21
+TXN100720,Mixer Grinder,Home Appliances,Bengaluru,2,3887.45,2026-09-15
+TXN102971,Bluetooth Speaker,Electronics,Delhi,1,2800.37,2026-01-12
+TXN102034,Air Fryer,Home Appliances,Hyderabad,4,6656.59,2025-01-15
+TXN102703,Winter Jacket,Clothing,Hyderabad,5,4863.70,2026-06-28
+TXN101916,Kurta Set,Clothing,Delhi,3,2612.85,2025-04-13
+TXN101176,Cotton Shirt,Clothing,Kolkata,5,1168.47,2026-05-05
+TXN100184,Electric Kettle,Home Appliances,Delhi,4,1450.91,2026-08-18
+TXN100235,Smart Watch,Electronics,Delhi,2,8491.95,2026-02-08
+TXN102663,Cotton Shirt,Clothing,Kolkata,4,1201.38,2025-03-23
+TXN100080,Denim Jeans,Clothing,Mumbai,5,2270.37,2025-12-15
+TXN102169,Backpack,Stationery,Chennai,4,1749.64,2025-09-09
+TXN102168,Dark Chocolate Pack,Grocery,Mumbai,12,241.78,2025-04-16
+TXN100359,Bluetooth Speaker,Electronics,Delhi,4,2910.37,2025-06-14
+TXN100403,Office Chair,Furniture,Delhi,1,7338.48,2026-02-08
+TXN100252,Basmati Rice 5kg,Grocery,Pune,2,644.18,2026-10-11
+TXN101716,Mixer Grinder,Home Appliances,Pune,4,3667.34,2025-05-10
+TXN101876,Smart Watch,Electronics,Chennai,3,8601.12,2025-03-24
+TXN102480,Bluetooth Speaker,Electronics,Hyderabad,2,2733.57,2025-04-12
+TXN101767,Vacuum Cleaner,Home Appliances,Kolkata,2,7612.45,2026-01-15
+TXN102052,Cotton Shirt,Clothing,,5,1155.95,2026-10-31
+TXN100405,Electric Kettle,Home Appliances,Bengaluru,6,1360.80,2025-07-28
+TXN102724,Electric Kettle,Home Appliances,Mumbai,1,1415.77,2025-04-02
+TXN100589,Electric Kettle,Home Appliances,Mumbai,3,1435.36,2025-05-12
+TXN100618,Bluetooth Speaker,Electronics,Hyderabad,4,2911.45,2025-07-17
+TXN101860,Olive Oil 1L,Grocery,Hyderabad,5,793.87,2026-03-29
+TXN102109,Green Tea Box,Grocery,Chennai,9,311.51,2025-12-07
+TXN101180,Study Table,Furniture,Bengaluru,4,6445.77,2025-10-06
+TXN100973,Smartphone,Electronics,Mumbai,2,21844.94,2025-07-23
+TXN100873,LED Monitor,Electronics,Kolkata,3,12866.59,2026-04-28
+TXN101323,Mixer Grinder,Home Appliances,Mumbai,2,3910.99,2026-08-01
+TXN100809,Notebook Pack,Stationery,Pune,5,350.54,2026-03-16
+TXN101620,Dark Chocolate Pack,Grocery,Chennai,1,238.00,2026-09-18
+TXN101420,Study Table,Furniture,Bengaluru,2,6475.82,2025-12-18
+TXN102316,Backpack,Stationery,Kolkata,5,1808.65,2025-08-25
+TXN101349,Winter Jacket,Clothing,Delhi,1,4827.69,2025-10-05
+TXN101573,Smart Watch,Electronics,Chennai,3,8338.80,2025-11-21
+TXN102776,Air Fryer,Home Appliances,Kolkata,2,6779.38,2025-05-16
+TXN100343,Laptop,Electronics,Chennai,1,57473.84,2025-11-13
+TXN100214,Laptop,Electronics,Bengaluru,2,57466.21,2026-01-26
+TXN100577,Mixer Grinder,Home Appliances,Chennai,4,3717.60,2025-08-27
+TXN100943,Office Chair,Furniture,Mumbai,2,7831.42,2026-03-22
+TXN102026,Smartphone,Electronics,Delhi,1,21397.93,2026-04-25
+TXN102945,Air Fryer,Home Appliances,Kolkata,4,6336.58,2025-06-03
+TXN101585,Gel Pen Box,Stationery,Chennai,1,210.48,2026-07-06
+TXN100120,Electric Kettle,Home Appliances,Mumbai,4,1431.42,2025-01-11
+TXN101836,Dark Chocolate Pack,Grocery,Kolkata,9,261.32,2025-07-31
+TXN102806,Air Fryer,Home Appliances,Chennai,4,6279.32,2026-06-10
+TXN102262,Almonds 1kg,Grocery,Pune,12,867.84,2026-10-05
+TXN101626,Wireless Earbuds,Electronics,Pune,1,3150.90,2026-07-14
+TXN100009,Backpack,Stationery,Hyderabad,3,1792.99,2025-04-03
+TXN101503,Desk Organizer,Stationery,Hyderabad,7,627.31,2026-05-01
+TXN100509,Backpack,Stationery,Mumbai,3,1813.51,2026-05-26
+TXN100966,Sofa Set,Furniture,Mumbai,1,32092.43,2025-07-18
+TXN101692,Sofa Set,Furniture,Bengaluru,1,32025.71,2026-07-11
+TXN100987,Gel Pen Box,Stationery,Chennai,15,218.47,2025-05-14
+TXN101743,Study Table,Furniture,Kolkata,2,5914.25,2025-10-11
+TXN102516,Olive Oil 1L,Grocery,Mumbai,4,786.57,2026-03-02
+TXN102225,Backpack,Stationery,Bengaluru,1,1731.23,2025-11-09
+TXN100529,Bluetooth Speaker,Electronics,Bengaluru,4,2759.10,2026-08-18
+TXN101051,Bluetooth Speaker,Electronics,Delhi,5,2698.66,2025-11-27
+TXN102558,Cotton Shirt,Clothing,Chennai,6,1184.59,2026-10-18
+TXN102783,Electric Kettle,Home Appliances,Delhi,2,1415.79,2026-06-07
+TXN100552,Notebook Pack,Stationery,Pune,3,360.41,2026-04-30
+TXN100304,Study Table,Furniture,Bengaluru,3,6431.76,2025-07-26
+TXN102937,LED Monitor,Electronics,Mumbai,1,12039.19,2025-07-18
+TXN101879,Basmati Rice 5kg,Grocery,Bengaluru,15,622.94,2025-08-25
+TXN102958,Bookshelf,Furniture,Chennai,2,8782.55,2026-09-24
+TXN102398,Green Tea Box,Grocery,Mumbai,6,328.51,2026-09-10
+TXN100856,Dark Chocolate Pack,Grocery,Bengaluru,11,248.42,2026-05-24
+TXN101670,Wireless Earbuds,Electronics,Chennai,5,3073.02,2025-02-11
+TXN101551,Bookshelf,Furniture,Bengaluru,3,8685.46,2025-10-18
+TXN101267,Denim Jeans,Clothing,Bengaluru,1,2273.21,2025-08-17
+TXN102236,Office Chair,Furniture,Mumbai,2,7231.24,2026-02-14
+TXN101429,Wireless Earbuds,Electronics,Delhi,1,3156.04,2026-07-28
+TXN102147,LED Monitor,Electronics,Bengaluru,2,12786.14,2026-04-11
+TXN101771,Laptop,Electronics,Bengaluru,2,57518.76,2026-06-09
+TXN101621,Basmati Rice 5kg,Grocery,Delhi,8,628.72,2025-01-12
+TXN100154,Dark Chocolate Pack,Grocery,Mumbai,2,246.33,2025-09-21
+TXN100905,Denim Jeans,Clothing,Pune,3,2155.86,2026-06-22
+TXN102717,LED Monitor,Electronics,Hyderabad,2,12166.21,2026-04-03
+TXN101368,LED Monitor,Electronics,Delhi,3,12629.90,2025-12-18
+TXN101944,Bookshelf,Furniture,Delhi,2,8982.31,2026-04-26
+TXN101737,Smart Watch,Electronics,Mumbai,3,8785.85,2026-02-14
+TXN102791,Dark Chocolate Pack,Grocery,Hyderabad,1,259.98,2025-12-05
+TXN102053,Desk Organizer,Stationery,Mumbai,15,629.50,2025-10-09
+TXN100094,Wireless Earbuds,Electronics,Mumbai,4,3146.76,2025-09-25
+TXN100916,Dark Chocolate Pack,Grocery,Delhi,9,244.03,2025-08-08
+TXN102755,Green Tea Box,Grocery,Chennai,15,323.51,2025-06-03
+TXN101372,Basmati Rice 5kg,Grocery,Delhi,15,622.00,2026-10-24
+TXN102973,Denim Jeans,Clothing,Mumbai,6,2137.14,2025-04-29
+TXN101841,LED Monitor,Electronics,Bengaluru,1,12594.93,2025-08-08
+TXN100998,Sofa Set,Furniture,Kolkata,1,30465.13,2025-06-23
+TXN102257,Basmati Rice 5kg,Grocery,Chennai,7,641.92,2026-09-27
+TXN100200,Office Chair,Furniture,Chennai,2,7302.66,2026-07-27
+TXN102391,LED Monitor,Electronics,Delhi,4,11929.00,2025-05-26
+TXN101541,Smart Watch,Electronics,Mumbai,2,8756.27,2025-05-08
+TXN102073,Olive Oil 1L,Grocery,Kolkata,13,757.33,2026-07-13
+TXN101572,Almonds 1kg,Grocery,Chennai,12,891.97,2026-06-07
+TXN101658,Smart Watch,Electronics,Hyderabad,1,8773.55,2025-04-23
+TXN101951,LED Monitor,Electronics,Delhi,2,12084.46,2026-05-04
+TXN100565,Sofa Set,Furniture,Mumbai,1,33020.07,2026-08-25
+TXN101075,Green Tea Box,Grocery,Bengaluru,3,326.84,2025-05-09
+TXN100160,Bookshelf,Furniture,Bengaluru,4,8440.75,2025-08-05
+TXN102584,Laptop,Electronics,Mumbai,1,54467.91,2026-02-05
+TXN102984,Basmati Rice 5kg,Grocery,Kolkata,2,676.58,2025-07-20
+TXN100889,Microwave Oven,Home Appliances,Chennai,4,9135.80,2026-04-21
+TXN101236,Office Chair,Furniture,Mumbai,3,7417.49,2025-05-20
+TXN100525,Basmati Rice 5kg,Grocery,Kolkata,2,670.93,2026-02-02
+TXN101826,Green Tea Box,Grocery,Delhi,12,305.08,2025-09-01
+TXN101655,Cotton Shirt,Clothing,Hyderabad,5,1259.18,2026-04-09
+TXN101728,Kurta Set,Clothing,Mumbai,3,2516.45,2025-04-20
+TXN100416,Notebook Pack,Stationery,Mumbai,10,354.41,2025/07/09
+TXN101886,Smartphone,Electronics,Mumbai,1,22025.59,2025-04-05
+TXN100625,Almonds 1kg,Grocery,Delhi,9,898.59,2025-03-26
+TXN100569,Winter Jacket,Clothing,Delhi,4,5026.06,2025-11-08
+TXN100981,Wireless Earbuds,Electronics,Chennai,1,3064.40,2025-10-05
+TXN100001,Smart Watch,Electronics,Delhi,1,8826.50,2026-09-08
+TXN102364,Smart Watch,Electronics,Mumbai,3,8623.92,2025-06-24
+TXN102528,Winter Jacket,Clothing,Hyderabad,6,4902.18,2026-01-31
+TXN100559,Dark Chocolate Pack,Grocery,Mumbai,2,0.00,2025-05-20
+TXN102246,Cotton Shirt,Clothing,Bengaluru,5,1247.84,2025-03-18
+TXN100839,Smart Watch,Electronics,Pune,3,8294.59,2025-11-08
+TXN102949,Bookshelf,Furniture,Chennai,2,9222.77,2026-02-02
+TXN101938,LED Monitor,Electronics,Mumbai,4,12871.95,2026-03-31
+TXN100852,Dark Chocolate Pack,Grocery,Hyderabad,12,260.01,2025-03-19
+TXN101001,Mixer Grinder,Home Appliances,Chennai,1,3798.25,2025-02-23
+TXN101005,Basmati Rice 5kg,Grocery,Pune,1,673.28,2026-03-23
+TXN101869,Microwave Oven,Home Appliances,Bengaluru,1,9200.59,2025-08-22
+TXN100766,Dark Chocolate Pack,Grocery,Mumbai,13,255.38,2026-03-03
+TXN100899,Green Tea Box,Grocery,Delhi,7,313.89,2025-06-18
+TXN102418,Bluetooth Speaker,Electronics,Chennai,4,2906.53,2025-04-04
+TXN100715,Denim Jeans,Clothing,Mumbai,4,2298.45,2026-06-17
+TXN100456,Kurta Set,Clothing,Mumbai,1,2482.92,2025-06-25
+TXN101892,Dark Chocolate Pack,Grocery,Bengaluru,13,249.48,2026-01-21
+TXN102822,Study Table,Furniture,Delhi,2,6239.53,2025-03-28
+TXN100501,Wireless Earbuds,Electronics,Bengaluru,2,3237.46,2025-07-29
+TXN100335,Smartphone,Electronics,Hyderabad,1,21876.11,2025-02-22
+TXN101319,Laptop,Electronics,Delhi,2,56270.73,2026-01-07
+TXN100725,LED Monitor,Electronics,Hyderabad,2,12839.85,2025-12-07
+TXN100959,Almonds 1kg,Grocery,Hyderabad,3,916.32,2025-12-29
+TXN102044,Backpack,Stationery,Bengaluru,2,1780.29,2026-02-23
+TXN101037,Almonds 1kg,Grocery,Bengaluru,5,860.38,2025-01-29
+TXN100366,Kurta Set,Clothing,Hyderabad,1,2569.35,2026-10-25
+TXN101154,Bluetooth Speaker,Electronics,Hyderabad,2,2772.63,2025-11-09
+TXN102483,Dark Chocolate Pack,Grocery,Mumbai,6,248.74,2025-02-03
+TXN102520,Sofa Set,Furniture,Mumbai,2,33397.81,2025-05-24
+TXN100340,Backpack,Stationery,Mumbai,1,1765.01,2025-09-02
+TXN100357,Notebook Pack,Stationery,Kolkata,3,367.06,2025-11-21
+TXN102875,Backpack,Stationery,Chennai,4,1872.76,2026-10-03
+TXN100348,Sofa Set,Furniture,Chennai,2,31918.47,2025-12-14
+TXN101079,Vacuum Cleaner,Home Appliances,Chennai,1,7648.97,2025-05-18
+TXN101607,Wireless Earbuds,Electronics,Kolkata,1,3311.65,2025-08-16
+TXN102186,Smartphone,Electronics,Hyderabad,2,21119.56,2025-08-10
+TXN101283,Almonds 1kg,Grocery,Mumbai,6,895.15,2025-05-03
+TXN100129,Denim Jeans,Clothing,Mumbai,1,2149.59,2026-03-06
+TXN100737,Bluetooth Speaker,Electronics,Delhi,6,2816.03,2025-04-13
+TXN101593,Denim Jeans,Clothing,Hyderabad,6,2091.48,2025-04-26
+TXN100066,Electric Kettle,Home Appliances,Chennai,5,1394.77,2025-05-03
+TXN101270,Bluetooth Speaker,Electronics,Chennai,4,2854.12,2025-06-22
+TXN101669,Olive Oil 1L,Grocery,Mumbai,4,751.72,2026-01-10
+TXN102859,Air Fryer,Home Appliances,Mumbai,2,6210.55,2025-11-19
+TXN100409,Olive Oil 1L,Grocery,Kolkata,5,803.92,2025-02-15
+TXN101900,Backpack,Stationery,Mumbai,6,1835.27,2026-06-19
+TXN101423,Green Tea Box,Grocery,Delhi,4,310.06,2026-07-10
+TXN101907,Vacuum Cleaner,Home Appliances,Bengaluru,2,7884.33,2026-01-01
+TXN100159,Backpack,Stationery,Delhi,2,1884.32,2026-10-07
+TXN102043,Dark Chocolate Pack,Grocery,Pune,4,250.46,2026-04-08
+TXN102881,Green Tea Box,Grocery,Mumbai,15,326.65,2026-08-23
+TXN100334,Kurta Set,Clothing,Delhi,2,2474.85,2026-05-17
+TXN101950,Electric Kettle,Home Appliances,Delhi,6,1420.60,2026-07-09
+TXN102826,Bookshelf,Furniture,Chennai,1,8929.99,2026-09-05
+TXN102023,Office Chair,Furniture,Bengaluru,3,7193.92,2025-08-26
+TXN100182,Dark Chocolate Pack,Grocery,Pune,7,255.76,2026-06-27
+TXN102585,Mixer Grinder,Home Appliances,Delhi,4,3819.56,2025-08-29
+TXN102777,Smart Watch,Electronics,Kolkata,3,8460.87,2026-04-28
+TXN102495,LED Monitor,Electronics,Bengaluru,2,12758.43,2026-01-26
+TXN100219,Gel Pen Box,Stationery,Mumbai,10,221.05,2025-07-29
+TXN100845,Laptop,Electronics,Kolkata,2,53094.46,2025-01-01
+TXN101264,Green Tea Box,Grocery,Bengaluru,13,317.76,2026-10-06
+TXN100769,Microwave Oven,Home Appliances,Mumbai,4,9292.01,2026-10-02
+TXN101637,Gel Pen Box,Stationery,Bengaluru,10,226.53,2026-01-02
+TXN101518,Smart Watch,Electronics,Kolkata,2,8419.45,2026-03-14
+TXN101071,Smartphone,Electronics,Kolkata,2,21677.85,2026-01-29
+TXN100148,Air Fryer,Home Appliances,Hyderabad,2,6265.47,2026-07-08
+TXN100302,Gel Pen Box,Stationery,Bengaluru,6,220.89,2026-09-23
+TXN101189,Denim Jeans,Clothing,Hyderabad,3,2093.52,2025-03-09
+TXN100156,Green Tea Box,Grocery,Chennai,4,330.66,2025-06-24
+TXN101225,Electric Kettle,Home Appliances,Bengaluru,3,1383.00,2026-01-08
+TXN100082,Kurta Set,Clothing,Pune,4,2485.16,2025-08-16
+TXN100253,Wireless Earbuds,Electronics,Chennai,5,3124.55,2026-03-14
+TXN102719,Running Shoes,Clothing,Hyderabad,2,3527.57,2026-09-12
+TXN102527,Smartphone,Electronics,Bengaluru,2,22348.95,2025-09-28
+TXN101730,Desk Organizer,Stationery,Bengaluru,4,676.46,2025-09-01
+TXN100228,Winter Jacket,Clothing,Delhi,1,4943.82,2026-06-11
+TXN102472,Electric Kettle,Home Appliances,Chennai,6,1463.03,2025-12-02
+TXN101332,Microwave Oven,Home Appliances,Delhi,2,9186.75,2025-06-17
+TXN100049,Basmati Rice 5kg,Grocery,Mumbai,8,649.84,2026-03-02
+TXN101532,Laptop,Electronics,Pune,1,52445.22,2025-09-29
+TXN100181,Running Shoes,Clothing,Bengaluru,4,3493.99,2025-01-17
+TXN102855,Gel Pen Box,Stationery,Kolkata,2,227.71,2026-05-03
+TXN100037,Laptop,Electronics,Pune,2,57132.74,2025-02-22
+TXN100700,Almonds 1kg,Grocery,Delhi,10,879.38,2025-01-18
+TXN102410,Kurta Set,Clothing,Chennai,3,2529.95,2026-08-13
+TXN102315,Wireless Earbuds,Electronics,Mumbai,5,3089.13,2026-09-14
+TXN100815,Kurta Set,Clothing,Pune,2,2622.28,2025-08-06
+TXN102630,Cotton Shirt,Clothing,Mumbai,4,1167.95,2025-11-23
+TXN101783,Wireless Earbuds,Electronics,Bengaluru,6,3141.63,2026-10-05
+TXN100912,Cotton Shirt,Clothing,Hyderabad,3,1219.31,31-02-2025
+TXN100308,Kurta Set,Clothing,Chennai,4,2507.88,2026-04-30
+TXN102288,Basmati Rice 5kg,Grocery,Chennai,15,647.71,2026-10-11
+TXN100250,LED Monitor,Electronics,Mumbai,2,12628.13,2025-11-11
+TXN100976,Desk Organizer,Stationery,Mumbai,3,639.04,2026-05-03
+TXN101853,Mixer Grinder,Home Appliances,Chennai,1,3880.83,2026-04-25
+TXN101977,Laptop,Electronics,Kolkata,2,57666.92,2025-03-29
+TXN102664,Notebook Pack,Stationery,Pune,2,338.54,2025-12-31
+TXN100746,Cotton Shirt,Clothing,Delhi,4,1241.04,2026-06-25
+TXN100702,Electric Kettle,Home Appliances,Chennai,3,1462.62,2025-03-19
+TXN100680,Study Table,Furniture,Pune,1,6103.61,2025-08-09
+TXN101706,Running Shoes,Clothing,Delhi,4,3562.45,2026-01-05
+TXN101513,Almonds 1kg,Grocery,Bengaluru,10,861.86,2025-10-21
+TXN100021,Almonds 1kg,Grocery,Hyderabad,15,899.06,2025-07-24
+TXN101335,Kurta Set,Clothing,Hyderabad,2,2580.91,2026-06-11
+TXN102657,Almonds 1kg,Grocery,Pune,15,938.37,2025-01-30
+TXN102961,LED Monitor,Electronics,Delhi,4,12988.75,2026-01-02
+TXN102387,Microwave Oven,Home Appliances,Chennai,1,9620.93,2025-12-14
+TXN101195,Almonds 1kg,Grocery,Delhi,9,913.61,2026-10-04
+TXN102215,Winter Jacket,Clothing,Bengaluru,2,4871.08,2026-10-25
+TXN102842,Backpack,Stationery,Kolkata,2,1774.82,2025-04-13
+TXN102854,Laptop,Electronics,Hyderabad,1,52884.93,2025-12-09
+TXN102107,Notebook Pack,Stationery,Hyderabad,4,357.42,2025-01-23
+TXN102412,Notebook Pack,Stationery,Chennai,4,354.59,2025-01-07
+TXN101253,Basmati Rice 5kg,Grocery,Mumbai,8,682.21,2026-08-25
+TXN102659,Green Tea Box,Grocery,Mumbai,15,327.35,2025-12-23
+TXN101454,Desk Organizer,Stationery,Kolkata,11,642.12,2025-06-28
+TXN100371,Kurta Set,Clothing,Bengaluru,2,2707.99,2026-02-10
+TXN102770,Bookshelf,Furniture,Mumbai,2,8425.34,2025-11-23
+TXN101172,Sofa Set,Furniture,Delhi,1,33023.80,2025-03-03
+TXN100848,Wireless Earbuds,Electronics,Hyderabad,4,3353.66,2025-09-01
+TXN100616,Desk Organizer,Stationery,Chennai,7,670.45,2025-10-05
+TXN101587,Backpack,Stationery,Pune,5,1874.36,2026-07-16
+TXN102740,Running Shoes,Clothing,Bengaluru,5,3512.05,2026-06-15
+TXN102857,Mixer Grinder,Home Appliances,Bengaluru,2,3616.27,2026-05-27
+TXN100762,Winter Jacket,Clothing,Chennai,1,4918.18,2025-05-17
+TXN101517,Vacuum Cleaner,Home Appliances,Hyderabad,1,7599.06,2026-01-17
+TXN100803,LED Monitor,Electronics,Bengaluru,1,11981.51,2026-05-02
+TXN100422,Winter Jacket,Clothing,Mumbai,5,4810.25,2025-11-16
+TXN101647,Basmati Rice 5kg,Grocery,Hyderabad,15,660.08,2026-10-16
+TXN102484,Electric Kettle,Home Appliances,Chennai,3,1340.64,2025-08-03
+TXN100828,Smart Watch,Electronics,Pune,3,8835.26,2025-11-14
+TXN100517,Vacuum Cleaner,Home Appliances,Pune,2,8057.41,2025-11-04
+TXN101004,Wireless Earbuds,Electronics,Chennai,1,3262.02,2025-05-27
+TXN102611,Green Tea Box,Grocery,Chennai,2,313.74,2026-02-08
+TXN101835,Bluetooth Speaker,Electronics,Mumbai,5,2870.75,2025-03-28
+TXN101480,Sofa Set,Furniture,Mumbai,1,31762.48,2025-01-02
+TXN102003,LED Monitor,Electronics,Delhi,1,11903.85,2025-04-17
+TXN100220,Mixer Grinder,Home Appliances,Pune,3,3880.78,2026-02-18
+TXN102072,Gel Pen Box,Stationery,Pune,4,230.30,2026-04-21
+TXN100841,Green Tea Box,Grocery,Delhi,4,311.07,2026-07-19
+TXN101363,Bluetooth Speaker,Electronics,Bengaluru,6,2859.31,2025-06-28
+TXN101205,Notebook Pack,Stationery,Bengaluru,4,341.06,2026-07-23
+TXN102138,Wireless Earbuds,Electronics,Bengaluru,2,3359.13,2025-01-03
+TXN102813,Air Fryer,Home Appliances,Chennai,4,6229.02,2025-01-04
+TXN100555,Olive Oil 1L,Grocery,Pune,8,777.43,2025-05-15
+TXN101483,Green Tea Box,Grocery,Bengaluru,5,320.97,2026-10-26
+TXN102314,Bookshelf,Furniture,Chennai,4,8849.33,2026-03-17
+TXN102632,Almonds 1kg,Grocery,Mumbai,8,893.98,2026-03-08
+TXN100597,Running Shoes,Clothing,Hyderabad,4,3426.31,2026-01-20
+TXN102089,Mixer Grinder,Home Appliances,Pune,3,3677.37,2025-12-18
+TXN100818,Bluetooth Speaker,Electronics,Delhi,6,2867.15,2026-06-12
+TXN101542,Vacuum Cleaner,Home Appliances,Hyderabad,2,8099.16,2025-05-30
+TXN101925,Basmati Rice 5kg,Grocery,Mumbai,10,650.00,2026-06-27
+TXN101866,Notebook Pack,Stationery,Hyderabad,11,342.97,2025-10-29
+TXN101174,Smartphone,Electronics,Hyderabad,2,21335.57,2026-09-30
+TXN102752,Wireless Earbuds,Electronics,Bengaluru,3,3170.29,2025-12-03
+TXN100602,Vacuum Cleaner,Home Appliances,Delhi,4,8181.37,2025-09-16
+TXN100236,Dark Chocolate Pack,Grocery,Pune,3,248.39,2025-07-14
+TXN100488,Office Chair,Furniture,Pune,1,7731.48,2026-01-12
+TXN102733,Bookshelf,Furniture,Chennai,1,8787.39,2025-05-05
+TXN101710,Wireless Earbuds,Electronics,Delhi,3,3055.19,2026-10-20
+TXN101946,Almonds 1kg,Grocery,Hyderabad,5,883.65,2026-07-16
+TXN100061,Electric Kettle,Home Appliances,Mumbai,3,1338.80,2026-02-26
+TXN101845,Wireless Earbuds,Electronics,Hyderabad,6,3209.65,2026-08-11
+TXN100596,Laptop,Electronics,Chennai,1,56706.17,2026-04-28
+TXN102498,Winter Jacket,Clothing,Mumbai,4,4561.27,2026-01-18
+TXN100666,Running Shoes,Clothing,Mumbai,1,3348.59,2025-09-27
+TXN101367,Backpack,Stationery,Hyderabad,3,1834.66,2025-02-08
+TXN100932,Dark Chocolate Pack,Grocery,Delhi,2,242.43,2026-05-14
+TXN101704,Microwave Oven,Home Appliances,Mumbai,4,9402.87,2026-04-19
+TXN100174,Dark Chocolate Pack,Grocery,Bengaluru,3,259.95,2025-05-18
+TXN102385,Green Tea Box,Grocery,Bengaluru,6,325.65,2025-03-11
+TXN100346,Microwave Oven,Home Appliances,Pune,1,9869.94,2025-05-22
+TXN100679,Smartphone,Electronics,Bengaluru,1,22564.15,2025-01-13
+TXN102253,Laptop,Electronics,Delhi,2,52986.47,2026-03-15
+TXN102712,Basmati Rice 5kg,Grocery,Delhi,11,641.50,2025-03-04
+TXN102353,Wireless Earbuds,Electronics,Pune,3,3225.88,2026-08-01
+TXN100993,Dark Chocolate Pack,Grocery,Mumbai,3,238.50,2026-05-12
+TXN100128,Wireless Earbuds,Electronics,Chennai,6,3206.98,2026-08-27
+TXN102599,Almonds 1kg,Grocery,Bengaluru,5,928.61,2025-05-26
+TXN100030,Sofa Set,Furniture,Bengaluru,2,32539.13,2026-10-13
+TXN102704,Cotton Shirt,Clothing,Mumbai,2,1237.62,2025-02-27
+TXN100172,Smartphone,Electronics,Mumbai,2,22141.63,2026-01-31
+TXN101233,Backpack,Stationery,Mumbai,2,1844.66,2025-05-27
+TXN101622,LED Monitor,Electronics,Hyderabad,4,12347.48,2026-03-16
+TXN102641,Vacuum Cleaner,Home Appliances,Kolkata,2,8046.74,2026-08-21
+TXN100140,Backpack,Stationery,Hyderabad,3,1883.51,2026-06-25
+TXN102590,Smartphone,Electronics,Delhi,1,22704.31,2025-02-06
+TXN101635,Gel Pen Box,Stationery,Chennai,3,217.38,2026-01-23
+TXN101370,Bookshelf,Furniture,Bengaluru,3,9027.94,2025-07-31
+TXN101438,Air Fryer,Home Appliances,Mumbai,1,6522.72,2026-10-10
+TXN100142,Mixer Grinder,Home Appliances,Mumbai,2,3689.67,2026-06-05
+TXN100775,Bluetooth Speaker,Electronics,Bengaluru,3,2715.82,2025-04-28
+TXN100408,Sofa Set,Furniture,Pune,2,31300.25,2025-10-21
+TXN102954,Bookshelf,Furniture,Pune,1,8557.78,2026-05-24
+TXN101597,Air Fryer,Home Appliances,Mumbai,4,6731.31,2025-12-05
+TXN101711,LED Monitor,Electronics,Bengaluru,3,13097.51,2025-02-21
+TXN100198,Basmati Rice 5kg,Grocery,Delhi,7,647.66,2025-09-06
+TXN100272,Denim Jeans,Clothing,Bengaluru,5,2101.96,2025-05-10
+TXN101064,Vacuum Cleaner,Home Appliances,Hyderabad,3,7414.32,2025-12-11
+TXN101827,Dark Chocolate Pack,Grocery,Bengaluru,6,248.28,2026-03-05
+TXN102636,Dark Chocolate Pack,Grocery,Chennai,1,247.88,2026-08-02
+TXN101722,Wireless Earbuds,Electronics,Mumbai,2,3283.64,2025-06-25
+TXN100811,Bookshelf,Furniture,Mumbai,2,8532.79,2025-10-04
+TXN101600,Backpack,Stationery,Delhi,4,1828.57,2026-04-10
+TXN100915,Study Table,Furniture,Bengaluru,2,6335.95,2025-08-25
+TXN101915,Office Chair,Furniture,Bengaluru,1,7159.58,2025-09-24
+TXN100202,Kurta Set,Clothing,Mumbai,1,2474.92,2025-03-18
+TXN102886,Green Tea Box,Grocery,Mumbai,3,324.15,2026-08-21
+TXN101129,Winter Jacket,Clothing,Bengaluru,6,4902.30,2025-02-06
+TXN102536,Desk Organizer,Stationery,Delhi,13,653.09,2026-09-01
+TXN102542,Vacuum Cleaner,Home Appliances,Mumbai,2,7863.74,2025-08-12
+TXN102440,Backpack,Stationery,Delhi,1,1875.20,2026-02-01
+TXN101002,Vacuum Cleaner,Home Appliances,Delhi,3,7712.50,2025-08-30
+TXN100443,Wireless Earbuds,Electronics,Delhi,5,3344.21,2025-10-21
+TXN100101,Sofa Set,Furniture,Mumbai,2,30603.52,2025-11-06
+TXN102732,Wireless Earbuds,Electronics,Chennai,5,3102.41,2025-02-11
+TXN101207,Green Tea Box,Grocery,Bengaluru,6,332.14,2025-01-23
+TXN100188,Olive Oil 1L,Grocery,Pune,4,756.34,2025-09-26
+TXN102085,Green Tea Box,Grocery,Kolkata,14,334.68,2025-09-06
+TXN100760,Air Fryer,Home Appliances,Delhi,2,6698.21,2025-10-16
+TXN100015,Desk Organizer,Stationery,Chennai,12,657.95,2026-04-27
+TXN102078,LED Monitor,Electronics,Mumbai,3,12779.78,2026-06-06
+TXN100750,Running Shoes,Clothing,Mumbai,4,3439.07,2025-05-06
+TXN102947,Denim Jeans,Clothing,Delhi,6,2125.85,2025-03-16
+TXN101535,Mixer Grinder,Home Appliances,Hyderabad,1,3897.68,2025-10-20
+TXN101715,Bookshelf,Furniture,Hyderabad,4,8553.57,2026-01-16
+TXN101185,Gel Pen Box,Stationery,Hyderabad,3,227.69,2025-08-21
+TXN100580,Denim Jeans,Clothing,Pune,1,2272.48,2025-08-29
+TXN100676,Electric Kettle,Home Appliances,Delhi,4,1376.13,2025-05-30
+TXN101612,Gel Pen Box,Stationery,Mumbai,12,226.64,2025-03-13
+TXN101927,Kurta Set,Clothing,Mumbai,4,2488.12,2025-10-24
+TXN100777,Almonds 1kg,Grocery,Bengaluru,10,903.39,2025-01-21
+TXN102243,Bookshelf,Furniture,Pune,2,8532.75,2026-07-22
+TXN100415,Office Chair,Furniture,Pune,2,7554.48,2025-06-25
+TXN102091,Cotton Shirt,Clothing,Delhi,1,1200.83,2025-04-28
+TXN101667,Notebook Pack,Stationery,Hyderabad,4,333.88,2026-07-22
+TXN102487,Smart Watch,Electronics,Delhi,3,8273.02,2025-12-05
+TXN100985,Basmati Rice 5kg,Grocery,Bengaluru,12,669.72,2025-04-25
+TXN101405,Wireless Earbuds,Electronics,Mumbai,3,3152.30,2025-03-17
+TXN102439,Microwave Oven,Home Appliances,Bengaluru,1,9187.53,2025-01-08
+TXN100659,Wireless Earbuds,Electronics,Kolkata,6,3072.26,2025-04-29
+TXN102932,LED Monitor,Electronics,Mumbai,3,12079.55,2025-05-22
+TXN101354,Office Chair,Furniture,Delhi,2,7442.62,2026-01-16
+TXN101810,Vacuum Cleaner,Home Appliances,Bengaluru,4,7595.98,2026-02-22
+TXN100962,Bluetooth Speaker,Electronics,Kolkata,1,2924.45,2026-08-22
+TXN101908,Desk Organizer,Stationery,Chennai,-4,660.19,2026-08-23
+TXN102030,Notebook Pack,Stationery,Kolkata,8,354.79,2026-10-02
+TXN101969,Green Tea Box,Grocery,Hyderabad,6,318.90,2025-07-29
+TXN102566,Olive Oil 1L,,Hyderabad,11,764.97,2025-06-15
+TXN100076,Denim Jeans,Clothing,,6,2295.63,2026-07-23
+TXN100724,Cotton Shirt,Clothing,Delhi,5,1184.62,2026-10-23
+TXN101256,Smart Watch,Electronics,Pune,2,8229.44,2026-04-01
+TXN101548,Air Fryer,Home Appliances,Bengaluru,2,6706.07,2025-03-19
+TXN101255,Green Tea Box,Grocery,Delhi,1,334.04,2026-02-18
+TXN102882,Air Fryer,Home Appliances,Hyderabad,2,6790.35,2025-12-02
+TXN100484,Sofa Set,Furniture,Delhi,2,32100.70,2026-05-23
+TXN101739,Notebook Pack,Stationery,Bengaluru,13,342.72,2025-09-21
+TXN102290,Bluetooth Speaker,Electronics,Chennai,4,2909.41,2026-08-04
+TXN101662,Dark Chocolate Pack,Grocery,Bengaluru,6,259.73,2025-09-23
+TXN101389,Smart Watch,Electronics,Mumbai,3,8499.64,2025-04-22
+TXN100435,Microwave Oven,Home Appliances,Bengaluru,1,9188.29,2026-08-02
+TXN101191,Laptop,Electronics,Hyderabad,2,53068.92,2025-02-18
+TXN101971,Bookshelf,Furniture,Kolkata,2,8423.22,2025-08-11
+TXN102432,Basmati Rice 5kg,Grocery,Hyderabad,5,634.42,2025-10-01
+TXN100637,Bluetooth Speaker,Electronics,Kolkata,6,2751.26,2025-12-10
+TXN102208,Mixer Grinder,Home Appliances,Hyderabad,1,3760.22,2025-11-29
+TXN101103,Electric Kettle,Home Appliances,Delhi,5,1388.13,2025-05-15
+TXN101474,Olive Oil 1L,Grocery,Chennai,14,757.22,2026-09-13
+TXN101476,Smartphone,Electronics,Mumbai,2,20910.09,2026-04-15
+TXN101752,Microwave Oven,Home Appliances,Chennai,4,9673.88,2026-03-05
+TXN101873,Sofa Set,Furniture,Bengaluru,2,32876.67,2026-07-25
+TXN101413,Smart Watch,Electronics,Mumbai,2,8761.61,2025-10-29
+TXN100868,Olive Oil 1L,Grocery,Hyderabad,13,746.68,2026-06-25
+TXN101113,Green Tea Box,Grocery,Chennai,5,304.46,2025-02-26
+TXN100931,Sofa Set,Furniture,Hyderabad,2,33246.48,2026-10-15
+TXN101134,Air Fryer,Home Appliances,Hyderabad,3,6198.81,2025-09-17
+TXN100836,Sofa Set,Furniture,Bengaluru,2,32244.53,2025-05-04
+TXN102729,Basmati Rice 5kg,Grocery,Mumbai,6,632.26,2025-01-18
+TXN102677,Running Shoes,Clothing,Kolkata,2,3625.64,2025-04-30
+TXN101955,Almonds 1kg,Grocery,Kolkata,6,919.63,2026-03-16
+TXN100217,Air Fryer,Home Appliances,Bengaluru,4,6648.15,2025-11-01
+TXN100847,Gel Pen Box,Stationery,Delhi,11,216.58,2025-03-01
+TXN102793,Gel Pen Box,Stationery,Chennai,13,215.99,2025-02-18
+TXN101634,Vacuum Cleaner,Home Appliances,Bengaluru,1,7669.70,2026-06-28
+TXN100380,Bookshelf,Furniture,Hyderabad,4,8423.89,2026-10-23
+TXN100328,Laptop,Electronics,Chennai,1,55361.59,2025-10-08
+TXN101470,Laptop,Electronics,Bengaluru,1,57260.61,2026-10-02
+TXN100860,Kurta Set,Clothing,Bengaluru,4,2530.33,2026-01-19
+TXN102347,Winter Jacket,Clothing,Chennai,2,4951.65,2026-05-03
+TXN101760,Running Shoes,Clothing,Pune,6,3473.41,2025-12-25
+TXN100854,Office Chair,Furniture,Pune,3,7217.76,2026-01-21
+TXN101223,Smartphone,Electronics,Mumbai,1,23072.72,2025-04-19
+TXN101496,Air Fryer,Home Appliances,Chennai,4,6499.38,2025-11-15
+TXN102182,LED Monitor,Electronics,Pune,1,12296.88,2025-04-28
+TXN100689,Kurta Set,Clothing,Delhi,1,2706.68,2026-02-07
+TXN102523,Laptop,Electronics,Mumbai,1,57399.23,2026-04-07
+TXN102402,Microwave Oven,Home Appliances,Kolkata,1,9674.16,2025-06-04
+TXN102997,Cotton Shirt,Clothing,Mumbai,4,1241.07,2026-06-10
+TXN101179,Smartphone,Electronics,Hyderabad,2,,2026-06-03
+TXN101707,Winter Jacket,Clothing,Mumbai,3,4839.44,2026-01-03
+TXN101887,Denim Jeans,Clothing,Delhi,3,2207.04,2025-01-30
+TXN102948,Almonds 1kg,Grocery,Mumbai,6,863.55,2026-07-01
+TXN100863,Bookshelf,Furniture,Mumbai,1,8590.26,2025-11-10
+TXN100883,Mixer Grinder,Home Appliances,Mumbai,2,3924.08,2025-08-16
+TXN102031,Cotton Shirt,Clothing,Bengaluru,2,1169.32,2025-04-01
+TXN102217,Electric Kettle,Home Appliances,Mumbai,2,1450.39,2026-05-26
+TXN102731,Backpack,Stationery,Mumbai,6,1831.14,2026-09-27
+TXN101313,Kurta Set,Clothing,Hyderabad,4,2521.40,2025-08-14
+TXN100022,Air Fryer,Home Appliances,Hyderabad,4,6507.32,2026-05-25
+TXN102338,Backpack,Stationery,Delhi,5,1783.96,2025-03-04
+TXN101688,Denim Jeans,Clothing,Hyderabad,4,2225.46,2026-02-04
+TXN101190,Vacuum Cleaner,Home Appliances,Delhi,3,7847.79,2025-06-15
+TXN100179,Olive Oil 1L,Grocery,Delhi,14,807.18,2026-03-05
+TXN101725,Green Tea Box,Grocery,Bengaluru,11,310.07,2026-01-06
+TXN101881,Almonds 1kg,Grocery,Bengaluru,8,862.83,2026-08-04
+TXN101514,Backpack,Stationery,Mumbai,3,1710.66,2025-07-02
+TXN101516,Winter Jacket,Clothing,Kolkata,2,4995.63,2026-02-04
+TXN102505,Air Fryer,Home Appliances,Pune,3,6222.99,2026-05-10
+TXN100906,Basmati Rice 5kg,Grocery,Mumbai,5,628.31,2025-01-15
+TXN102332,Mixer Grinder,Home Appliances,Mumbai,3,3741.95,2026-07-09
+TXN100756,Sofa Set,Furniture,Delhi,2,31551.88,2025-04-09
+TXN101943,Bluetooth Speaker,Electronics,Chennai,5,2752.66,2025-01-28
+TXN102098,Bookshelf,Furniture,Delhi,2,8374.92,2026-04-30
+TXN102135,Backpack,Stationery,Mumbai,1,,2026-05-03
+TXN101036,Bookshelf,Furniture,Bengaluru,4,9193.80,2026-03-21
+TXN102278,Gel Pen Box,Stationery,Delhi,11,217.99,2026-04-20
+TXN100233,Green Tea Box,Grocery,Bengaluru,15,333.11,2025-09-07
+TXN100690,Sofa Set,Furniture,Pune,1,30964.13,2025-09-30
+TXN100920,Bluetooth Speaker,Electronics,Bengaluru,4,2875.11,2025-07-14
+TXN101863,Denim Jeans,Clothing,Mumbai,4,2237.46,2025-02-06
+TXN100751,Air Fryer,Home Appliances,Hyderabad,2,6565.45,2025-01-30
+TXN101373,Smart Watch,Electronics,Delhi,3,8416.22,2025-08-30
+TXN102306,Mixer Grinder,Home Appliances,Bengaluru,4,3979.60,2025-02-03
+TXN102848,Study Table,Furniture,Kolkata,3,6476.59,2026-07-19
+TXN101939,Notebook Pack,Stationery,Bengaluru,11,350.15,2025-07-28
+TXN100560,LED Monitor,Electronics,Delhi,1,13079.41,2025-06-03
+TXN101567,Notebook Pack,Stationery,Pune,11,333.74,2025-10-11
+TXN102921,Olive Oil 1L,Grocery,Mumbai,8,802.66,2025-05-05
+TXN102258,Running Shoes,Clothing,Chennai,5,3567.87,2026-09-27
+TXN101829,Office Chair,Furniture,Delhi,4,7633.75,2025-08-15
+TXN100898,Mixer Grinder,Home Appliances,Delhi,5,3857.74,2026-06-09
+TXN102513,Study Table,Furniture,Hyderabad,3,6012.15,2025-06-17
+TXN101427,Bluetooth Speaker,Electronics,Mumbai,2,2707.21,2026-10-13
+TXN101633,Bookshelf,Furniture,Delhi,3,8620.37,2026-07-31
+TXN100356,Microwave Oven,Home Appliances,Kolkata,1,9399.93,2026-03-01
+TXN101030,Bluetooth Speaker,Electronics,Delhi,5,2875.01,2026-05-04
+TXN102119,Air Fryer,Home Appliances,Delhi,3,6467.23,2025-02-25
+TXN100193,Kurta Set,Clothing,Pune,2,2639.11,2026-05-09
+TXN100088,Basmati Rice 5kg,Grocery,Hyderabad,14,651.51,2026-02-23
+TXN102450,Basmati Rice 5kg,Grocery,Hyderabad,14,655.21,2025-07-14
+TXN101374,LED Monitor,Electronics,Hyderabad,4,12464.54,2025-08-25
+TXN102137,Mixer Grinder,Home Appliances,Hyderabad,5,3823.41,2026-08-23
+TXN102506,Laptop,Electronics,Mumbai,1,53740.53,2026-05-03
+TXN101960,Smartphone,Electronics,Mumbai,1,22165.88,2025-09-23
+TXN102491,LED Monitor,Electronics,Kolkata,3,12458.27,2026-05-23
+TXN100386,Bluetooth Speaker,Electronics,Mumbai,1,2703.82,2025-12-29
+TXN101774,Laptop,Electronics,Bengaluru,2,54647.53,2025-05-10
+TXN100648,LED Monitor,Electronics,Chennai,2,13122.42,2025-11-05
+TXN100495,Kurta Set,Clothing,Bengaluru,6,2701.13,2026-10-18
+TXN102356,Air Fryer,Home Appliances,Delhi,1,6482.14,2025-05-30
+TXN101126,Office Chair,Furniture,Pune,2,7515.33,2026-06-24
+TXN101940,Olive Oil 1L,Grocery,Delhi,8,795.39,2025-11-19
+TXN100986,Denim Jeans,Clothing,Mumbai,1,2133.54,2026-09-06
+TXN100919,Mixer Grinder,Home Appliances,Bengaluru,2,3722.04,2025-08-21
+TXN100436,Air Fryer,Home Appliances,Hyderabad,4,6234.02,2025-01-29
+TXN102596,Mixer Grinder,Home Appliances,Delhi,3,3933.11,2026-04-03
+TXN101055,Running Shoes,Clothing,Delhi,2,3604.86,2025-12-17
+TXN100276,Green Tea Box,Grocery,Pune,9,325.65,2026-03-28
+TXN100556,Green Tea Box,Grocery,Delhi,5,314.47,2026-05-21
+TXN100787,Kurta Set,Clothing,Bengaluru,4,2479.20,2026-02-01
+TXN102365,Winter Jacket,Clothing,Chennai,5,4786.84,2026-07-19
+TXN100467,Cotton Shirt,Clothing,Kolkata,4,1229.90,2025-05-22
+TXN102715,Kurta Set,Clothing,Mumbai,2,2532.04,2025-12-08
+TXN101813,Office Chair,Furniture,Chennai,3,7615.26,2025-10-21
+TXN102640,Electric Kettle,Home Appliances,Mumbai,6,1405.08,2025-07-07
+TXN101060,Study Table,Furniture,Bengaluru,3,5998.64,2025-06-02
+TXN101273,Smartphone,Electronics,Chennai,2,23052.76,2025-12-29
+TXN102254,Kurta Set,Clothing,Delhi,2,2588.50,2025-12-26
+TXN100207,Electric Kettle,Home Appliances,Bengaluru,3,1341.65,2026-08-29
+TXN102299,Microwave Oven,Home Appliances,Mumbai,1,9804.07,2026-05-09
+TXN101825,Kurta Set,Clothing,Kolkata,2,2510.35,2026-09-15
+TXN101895,Green Tea Box,Grocery,Hyderabad,8,316.52,yesterday
+TXN101084,Cotton Shirt,Clothing,Kolkata,6,1147.28,2026-08-23
+TXN100776,Gel Pen Box,Stationery,Mumbai,7,228.90,2025-10-04
+TXN102899,Mixer Grinder,Home Appliances,Mumbai,1,3965.26,2025-01-02
+TXN101579,Winter Jacket,Clothing,Bengaluru,3,4678.42,2026-06-23
+TXN102124,Olive Oil 1L,Grocery,Mumbai,3,799.81,2025-10-13
+TXN100111,Backpack,Stationery,Hyderabad,3,1846.59,2025-12-25
+TXN100723,Desk Organizer,Stationery,Delhi,5,657.98,2026-07-14
+TXN102905,Backpack,Stationery,Bengaluru,4,1823.61,2025-12-04
+TXN102397,Cotton Shirt,Clothing,Mumbai,6,1143.86,2026-07-26
+TXN102256,Denim Jeans,Clothing,Hyderabad,5,2236.93,2026-08-28
+TXN101250,Smart Watch,Electronics,Bengaluru,2,8703.68,2025-01-23
+TXN101211,Vacuum Cleaner,Home Appliances,Pune,4,7682.37,2025-03-16
+TXN102570,Running Shoes,Clothing,Mumbai,1,3514.91,2026-02-17
+TXN101749,Desk Organizer,Stationery,Hyderabad,8,632.08,2026-02-06
+TXN100550,Office Chair,Furniture,Hyderabad,2,7706.19,2026-04-30
+TXN100566,Winter Jacket,Clothing,Hyderabad,4,4788.32,2026-09-10
+TXN101125,Laptop,Electronics,Delhi,1,54947.63,2026-04-21
+TXN102553,Vacuum Cleaner,Home Appliances,Bengaluru,1,8080.33,2025-06-14
+TXN101540,Backpack,Stationery,Mumbai,3,1756.69,2025-07-24
+TXN100935,Smart Watch,Electronics,Hyderabad,4,8359.20,2026-08-05
+TXN100471,Dark Chocolate Pack,Grocery,Hyderabad,1,247.75,2025-10-21
+TXN102649,Gel Pen Box,Stationery,Bengaluru,8,211.64,2025-09-08
+TXN102967,Green Tea Box,Grocery,Bengaluru,8,317.95,2025-11-24
+TXN100595,Denim Jeans,Clothing,Chennai,1,2214.78,2025-10-13
+TXN102251,Desk Organizer,Stationery,Delhi,13,648.98,2025-07-09
+TXN100481,Green Tea Box,Grocery,Pune,2,335.20,2025-07-12
+TXN100869,Green Tea Box,Grocery,Bengaluru,5,306.67,2025-12-24
+TXN101241,,Stationery,Chennai,5,221.71,2025-11-27
+TXN101132,Smartphone,Electronics,Mumbai,2,22384.43,2026-05-06
+TXN100890,Bluetooth Speaker,Electronics,Chennai,6,2889.71,2025-05-29
+TXN102718,Smart Watch,Electronics,Pune,3,8241.29,2025-09-07
+TXN100215,Kurta Set,Clothing,Chennai,4,2622.69,2025-04-09
+TXN101467,Desk Organizer,Stationery,Bengaluru,5,632.70,2026-10-31
+TXN100107,Basmati Rice 5kg,Grocery,Mumbai,13,680.90,2026-05-22
+TXN100771,Smartphone,Electronics,Mumbai,2,21517.23,2025-11-30
+TXN101453,Vacuum Cleaner,Home Appliances,Pune,2,7678.11,2026-05-29
+TXN101329,Basmati Rice 5kg,Grocery,Delhi,7,646.82,2025-10-27
+TXN101628,Electric Kettle,Home Appliances,Delhi,1,1366.97,2025-03-21
+TXN100491,Dark Chocolate Pack,Grocery,Bengaluru,10,251.87,2026-02-17
+TXN100297,Smart Watch,Electronics,Delhi,4,8136.07,2025-11-20
+TXN102342,Backpack,Stationery,Pune,1,1785.46,2025-11-11
+TXN102070,Backpack,Stationery,Chennai,1,1791.92,2026-02-28
+TXN102018,Air Fryer,Home Appliances,Bengaluru,1,6267.58,2025-08-30
+TXN102816,Desk Organizer,Stationery,Mumbai,4,635.10,2025-12-28
+TXN101415,Sofa Set,Furniture,Delhi,2,33475.52,2025-03-11
+TXN101194,Smartphone,Electronics,Kolkata,1,20942.85,2025-12-12
+TXN101400,Microwave Oven,Home Appliances,Hyderabad,3,9358.70,2025-04-07
+TXN102180,Sofa Set,Furniture,Hyderabad,1,31310.91,2025-06-26
+TXN102178,Laptop,Electronics,Kolkata,1,56336.86,2025-12-19
+TXN101864,Green Tea Box,Grocery,Bengaluru,4,334.11,2025-02-04
+TXN100917,Denim Jeans,Clothing,Mumbai,3,2216.33,2025-03-24
+TXN101431,Notebook Pack,Stationery,Kolkata,8,349.96,2025-09-09
+TXN101615,Laptop,Electronics,Hyderabad,2,55614.64,2026-01-23
+TXN101444,Backpack,Stationery,Chennai,2,1878.99,2025-08-01
+TXN102291,Almonds 1kg,Grocery,Hyderabad,4,862.65,2026-02-26
+TXN100544,Kurta Set,Clothing,Mumbai,5,2692.14,2026-09-03
+TXN101608,Microwave Oven,,Bengaluru,3,9354.90,2025-08-12
+TXN100522,Denim Jeans,Clothing,Bengaluru,2,2277.07,2026-04-28
+TXN100692,Office Chair,Furniture,Chennai,4,7555.25,2026-01-04
+TXN100799,Desk Organizer,Stationery,Delhi,2,651.95,2025-08-20
+TXN101747,Notebook Pack,Stationery,Chennai,8,355.72,2025-08-08
+TXN100438,Basmati Rice 5kg,Grocery,Mumbai,3,621.14,2025-10-29
+TXN100058,Smart Watch,Electronics,Pune,2,8165.13,2025-03-03
+TXN100757,Air Fryer,Home Appliances,Delhi,1,6274.24,2025-11-07
+TXN101229,Microwave Oven,Home Appliances,Mumbai,4,9283.32,2026-07-14
+TXN101699,Electric Kettle,Home Appliances,Mumbai,4,1388.19,2025-12-18
+TXN102530,Smart Watch,Electronics,Delhi,3,8541.97,2026-10-12
+TXN100263,Backpack,Stationery,Kolkata,4,1846.02,2026-04-09
+TXN101123,Study Table,Furniture,Delhi,3,6132.31,2025-04-08
+TXN100143,Backpack,Stationery,Bengaluru,5,1748.03,2025-10-05
+TXN100765,Cotton Shirt,Clothing,Delhi,3,1146.02,2026-02-14
+TXN101089,Vacuum Cleaner,Home Appliances,Chennai,4,8040.49,2026-01-08
+TXN100225,Microwave Oven,Home Appliances,Mumbai,3,9060.58,2026-09-29
+TXN102196,Backpack,Stationery,Kolkata,2,1873.86,2026-10-23
+TXN101781,Basmati Rice 5kg,Grocery,Hyderabad,3,626.17,2026-05-11
+TXN101095,Electric Kettle,Home Appliances,Mumbai,6,1331.30,2025-12-14
+TXN100091,Desk Organizer,Stationery,Mumbai,4,672.74,2026-08-20
+TXN102652,Notebook Pack,Stationery,Mumbai,5,365.70,2025-04-08
+TXN102665,Bluetooth Speaker,Electronics,Hyderabad,5,2760.41,2026-05-10
+TXN101050,Kurta Set,Clothing,Mumbai,6,2619.48,2025-08-22
+TXN101961,Laptop,Electronics,Mumbai,2,56911.36,2025-02-18
+TXN100826,Vacuum Cleaner,Home Appliances,Delhi,2,7576.47,2026-10-03
+TXN100196,Air Fryer,Home Appliances,Mumbai,2,6530.84,2026-06-14
+TXN102325,Notebook Pack,Stationery,Mumbai,4,365.47,2026-09-14
+TXN102952,Smartphone,Electronics,Bengaluru,1,22254.24,2025-10-21
+TXN101127,Almonds 1kg,Grocery,Mumbai,14,914.00,2025-12-19
+TXN100655,Desk Organizer,Stationery,Chennai,13,622.85,2025-04-26
+TXN100284,Laptop,Electronics,Kolkata,1,54814.72,2025-03-20
+TXN100877,Sofa Set,Furniture,Chennai,2,33500.91,2026-07-05
+TXN102416,Running Shoes,Clothing,Chennai,2,3406.58,2026-01-10
+TXN101602,Kurta Set,Clothing,Delhi,3,2697.93,2025-07-01
+TXN101310,Microwave Oven,Home Appliances,Bengaluru,4,9181.96,2026-01-08
+TXN100157,Microwave Oven,Home Appliances,Delhi,4,9227.08,2025-06-12
+TXN100502,Sofa Set,Furniture,Delhi,2,30500.21,2026-06-28
+TXN102419,Olive Oil 1L,Grocery,Mumbai,11,773.11,2025-09-29
+TXN100696,Gel Pen Box,Stationery,Bengaluru,13,217.04,2025-00-10
+TXN100535,Microwave Oven,Home Appliances,Mumbai,2,9166.76,2025-12-18
+TXN100897,Mixer Grinder,Home Appliances,Bengaluru,3,3653.94,2025-11-25
+TXN102820,Bluetooth Speaker,Electronics,Chennai,6,2909.24,2025-03-22
+TXN101239,Study Table,Furniture,Pune,4,6448.04,2025-01-15
+TXN102145,Office Chair,Furniture,Delhi,2,7671.81,2025-09-27
+TXN101047,Green Tea Box,Grocery,Bengaluru,11,312.34,2025-06-29
+TXN101544,Running Shoes,Clothing,Chennai,4,3672.39,2026-02-20
+TXN102616,Backpack,Stationery,Bengaluru,2,1797.99,2025-02-04
+TXN100040,Electric Kettle,Home Appliances,Pune,4,1462.83,2026-08-09
+TXN100795,Gel Pen Box,Stationery,Chennai,14,211.28,2026-03-08
+TXN102420,Olive Oil 1L,Grocery,Mumbai,10,774.25,2025-09-15
+TXN100644,Smartphone,Electronics,Delhi,2,22588.86,2026-06-03
+TXN100866,Smart Watch,Electronics,Mumbai,2,8404.82,2025-06-24
+TXN101000,Bluetooth Speaker,Electronics,Hyderabad,6,2736.50,2025-01-09
+TXN102933,Bluetooth Speaker,Electronics,Delhi,2,2833.79,2026-04-20
+TXN102142,Wireless Earbuds,Electronics,Delhi,0,3276.11,2025-02-25
+TXN100891,Basmati Rice 5kg,Grocery,Bengaluru,5,676.82,2025-08-19
+TXN101661,Study Table,Furniture,Bengaluru,2,5979.49,2025-01-09
+TXN101181,Bookshelf,Furniture,Bengaluru,3,8384.69,2026-06-16
+TXN100791,Microwave Oven,Home Appliances,Chennai,2,9565.33,2025-05-28
+TXN102886,Green Tea Box,Grocery,Mumbai,3,324.15,2026-08-21
+TXN101920,Dark Chocolate Pack,Grocery,Delhi,12,244.37,2025-06-05
+TXN101262,Basmati Rice 5kg,Grocery,Bengaluru,14,680.71,2026-08-08
+TXN100748,Office Chair,Furniture,Delhi,4,7190.25,2025-04-18
+TXN101519,Gel Pen Box,Stationery,Bengaluru,12,230.53,2025-08-11
+TXN101632,Microwave Oven,Home Appliances,Hyderabad,1,9246.67,2025-09-06
+TXN102981,Dark Chocolate Pack,Grocery,Kolkata,2,238.20,2026-03-01
+TXN100333,Wireless Earbuds,Electronics,Mumbai,1,3353.65,2025-02-13
+TXN102335,Smart Watch,Electronics,Bengaluru,3,8624.12,2025-01-09
+TXN101921,Gel Pen Box,Stationery,Kolkata,3,229.26,2025-09-23
+TXN101775,Backpack,Stationery,Chennai,6,1719.79,2025-03-16
+TXN100977,Smartphone,Electronics,Bengaluru,2,22693.72,2025-01-17
+TXN101117,Running Shoes,Clothing,Hyderabad,3,3462.29,2025-11-21
+TXN100218,Air Fryer,Home Appliances,Bengaluru,4,6480.17,2025-11-17
+TXN101044,Almonds 1kg,Grocery,Delhi,15,904.36,2025-09-07
+TXN100069,Study Table,Furniture,Delhi,1,6074.10,2026-03-03
+TXN100442,Study Table,Furniture,Bengaluru,3,6085.03,2025-03-14
+TXN101791,Cotton Shirt,Clothing,Mumbai,6,1173.93,2026-08-07
+TXN102939,Cotton Shirt,Clothing,Chennai,6,1164.84,2025-07-16
+TXN102856,Olive Oil 1L,Grocery,Pune,7,792.70,2026-01-17
+TXN102955,Almonds 1kg,Grocery,Delhi,9,867.99,2025-12-17
+TXN102330,Bluetooth Speaker,Electronics,Delhi,4,2704.84,2025-10-05
+TXN100123,Electric Kettle,Home Appliances,Mumbai,2,1419.08,2025-10-03
+TXN100286,Basmati Rice 5kg,Grocery,Chennai,2,635.47,2025-08-13
+TXN101331,Wireless Earbuds,Electronics,Hyderabad,6,3300.40,2026-08-10
+TXN102660,Kurta Set,Clothing,Bengaluru,6,2531.79,2025-10-01
+TXN100612,Bookshelf,Furniture,Bengaluru,3,9011.75,2026-08-10
+TXN102263,Vacuum Cleaner,Home Appliances,Delhi,4,7802.07,2025-12-16
+TXN100465,Air Fryer,Home Appliances,Kolkata,1,6391.66,2025-10-01
+TXN102482,Smart Watch,Electronics,Mumbai,4,8642.36,2025-06-07
+TXN101712,Gel Pen Box,Stationery,Hyderabad,14,222.18,2026-06-19
+TXN101278,Gel Pen Box,Stationery,Mumbai,12,211.69,2026-04-18
+TXN100711,Olive Oil 1L,Grocery,Kolkata,1,767.33,2025-05-29
+TXN100067,Office Chair,Furniture,Delhi,3,7416.79,2025-12-31
+TXN101590,Laptop,Electronics,Bengaluru,1,57248.32,2026-03-17
+TXN100670,Basmati Rice 5kg,Grocery,Chennai,4,639.49,2025-02-02
+TXN100772,Winter Jacket,Clothing,Kolkata,4,5003.98,2026-07-14
+TXN102682,Gel Pen Box,Stationery,Bengaluru,13,221.64,2025-12-29
+TXN101430,LED Monitor,Electronics,Mumbai,3,12024.04,2025-10-24
+TXN101265,Gel Pen Box,Stationery,Delhi,7,226.74,2026-08-23
+TXN101547,Backpack,Stationery,Kolkata,6,1741.98,2025-09-24
+TXN100880,Notebook Pack,Stationery,Chennai,5,362.69,2026-07-11
+TXN101334,Wireless Earbuds,Electronics,Bengaluru,2,3273.64,2026-08-07
+TXN101321,Microwave Oven,Home Appliances,Delhi,1,9854.65,2025-10-02
+TXN101766,Bookshelf,Furniture,Bengaluru,3,8609.26,2026-03-30
+TXN102573,Dark Chocolate Pack,Grocery,Mumbai,7,245.43,2026-06-28
+TXN102713,Notebook Pack,Stationery,Delhi,1,365.39,2026-09-15
+TXN101162,Smart Watch,Electronics,Bengaluru,4,8152.84,2026-07-23
+TXN102992,Running Shoes,Clothing,Delhi,4,3443.23,2025-01-01
+TXN102669,LED Monitor,Electronics,Delhi,,13014.55,2026-02-20
+TXN100844,Kurta Set,Clothing,Pune,4,2471.26,2025-01-12
+TXN102880,Dark Chocolate Pack,Grocery,Kolkata,6,259.90,2025-05-12
+TXN100223,Mixer Grinder,Home Appliances,Chennai,3,3956.55,2026-07-06
+TXN102811,Green Tea Box,Grocery,Kolkata,12,334.23,2025-03-09
+TXN101848,Winter Jacket,Clothing,Hyderabad,4,4925.32,2026-06-22
+TXN100374,Basmati Rice 5kg,Grocery,Bengaluru,8,620.22,2025-06-20
+TXN101396,Bookshelf,Furniture,Chennai,2,8752.97,2026-09-08
+TXN101424,Gel Pen Box,Stationery,Kolkata,5,227.70,2025-12-27
+TXN101525,LED Monitor,Electronics,Mumbai,3,11965.27,2025-08-12
+TXN100105,Dark Chocolate Pack,Grocery,Kolkata,2,251.39,2025-09-10
+TXN102900,Running Shoes,Clothing,Chennai,5,3424.97,2025-11-17
+TXN102118,Olive Oil 1L,Grocery,Kolkata,5,749.42,2026-10-14
+TXN100430,Vacuum Cleaner,Home Appliances,Bengaluru,4,7752.59,2026-10-19
+TXN102471,Wireless Earbuds,Electronics,Kolkata,3,3302.33,2026-07-20
+TXN102623,Bluetooth Speaker,Electronics,Hyderabad,2,2886.53,2026-09-09
+TXN101750,Smartphone,Electronics,Delhi,2,21418.99,2025-07-04
+TXN101186,Olive Oil 1L,Grocery,Bengaluru,7,769.19,2025-05-02
+TXN101109,Green Tea Box,Grocery,Mumbai,10,317.48,2026-08-03
+TXN100019,Cotton Shirt,Clothing,Hyderabad,4,1191.97,2025-10-29
+TXN100864,Backpack,Stationery,Mumbai,4,1753.66,2025-12-29
+TXN101246,Smartphone,Electronics,Delhi,2,21594.78,2026-02-11
+TXN102442,Electric Kettle,Home Appliances,Mumbai,4,1373.28,2025-04-26
+TXN101292,LED Monitor,Electronics,Bengaluru,1,13061.98,2026-07-03
+TXN102503,Vacuum Cleaner,Home Appliances,Bengaluru,1,7776.98,2025-02-10
+TXN100816,LED Monitor,Electronics,Hyderabad,3,12223.28,2026-02-10
+TXN101613,Olive Oil 1L,Grocery,Kolkata,,815.86,2026-09-24
+TXN101243,Green Tea Box,Grocery,Hyderabad,13,307.55,2026-05-13
+TXN100221,Microwave Oven,Home Appliances,Kolkata,3,9182.58,2025-04-14
+TXN102160,Smartphone,Electronics,Hyderabad,1,22501.52,2026-09-03
+TXN101393,Smart Watch,Electronics,Chennai,4,8221.11,2025-12-10
+TXN100240,Electric Kettle,Home Appliances,Delhi,1,1343.54,2025-03-09
+TXN101839,Winter Jacket,Clothing,Delhi,5,4744.03,2025-12-08
+TXN101111,Mixer Grinder,Home Appliances,Bengaluru,5,3869.01,2025-10-04
+TXN101254,Winter Jacket,Clothing,Pune,6,4830.82,2025-07-19
+TXN100194,Smartphone,Electronics,Delhi,1,22334.11,2025-10-13
+TXN100716,Electric Kettle,Home Appliances,Kolkata,6,1452.29,2025-10-20
+TXN100802,Almonds 1kg,Grocery,Chennai,8,907.74,2026-03-12
+TXN102380,Denim Jeans,Clothing,Mumbai,3,2232.54,2026-01-04
+TXN101765,Olive Oil 1L,Grocery,Bengaluru,12,781.22,2026-03-21
+TXN102008,Denim Jeans,Clothing,Hyderabad,5,2258.75,2026-05-09
+TXN102021,Office Chair,Furniture,Pune,3,N/A,2025-11-21
+TXN101903,Gel Pen Box,Stationery,Delhi,5,230.68,2026-09-25
+TXN102702,Bluetooth Speaker,Electronics,Mumbai,3,2807.30,2026-10-12
+TXN101631,Backpack,Stationery,Delhi,2,1866.44,2026-01-16
+TXN101257,Green Tea Box,Grocery,Delhi,8,333.77,2026-10-09
+TXN101214,Green Tea Box,Grocery,Chennai,9,332.87,2025-07-14
+TXN101589,Cotton Shirt,Clothing,Mumbai,3,1224.30,2025-04-13
+TXN100413,Running Shoes,Clothing,Pune,3,3352.92,2025-11-06
+TXN101854,Denim Jeans,Clothing,Delhi,2,2294.69,2026-09-03
+TXN100167,Smart Watch,Electronics,Hyderabad,2,8899.22,2026-04-12
+TXN102517,Kurta Set,Clothing,Kolkata,4,2609.55,2025-04-15
+TXN100382,Basmati Rice 5kg,Grocery,Mumbai,6,653.50,2025-02-06
+TXN101096,Gel Pen Box,Stationery,Bengaluru,10,222.73,2026-05-22
+TXN101058,Bookshelf,Furniture,Mumbai,3,8958.68,2026-05-23
+TXN100260,Winter Jacket,Clothing,Chennai,6,4712.75,2026-10-16
+TXN100591,Bluetooth Speaker,Electronics,Mumbai,2,2768.90,2025-07-10
+TXN102228,Microwave Oven,Home Appliances,Bengaluru,2,9430.85,2025-06-01
+TXN102547,Air Fryer,Home Appliances,Bengaluru,2,6373.53,2025-11-03
+TXN102405,Dark Chocolate Pack,Grocery,Chennai,15,254.52,2026-08-29
+TXN100574,Green Tea Box,Grocery,Pune,7,305.38,2026-03-23
+TXN100793,Dark Chocolate Pack,Grocery,Kolkata,13,260.48,2025-02-19
+TXN101408,Desk Organizer,Stationery,Kolkata,1,668.19,2026-10-13
+TXN101208,Air Fryer,Home Appliances,Bengaluru,3,6257.62,2025-05-11
+TXN101557,Vacuum Cleaner,Home Appliances,Delhi,2,7918.03,2025-01-21
+TXN101718,Bookshelf,Furniture,Pune,4,8571.62,2025-08-06
+TXN100187,LED Monitor,Electronics,Bengaluru,1,12877.17,2026-03-02
+TXN102220,Bookshelf,Furniture,Hyderabad,2,8672.54,2026-09-18
+TXN101312,Notebook Pack,Stationery,Mumbai,9,357.44,2025-10-04
+TXN101171,Backpack,Stationery,Mumbai,6,1757.81,2025-05-29
+TXN101366,Almonds 1kg,Grocery,Chennai,2,872.77,2026-02-15
+TXN100925,Mixer Grinder,Home Appliances,Mumbai,3,3802.79,2025-11-04
+TXN100466,Winter Jacket,Clothing,Bengaluru,6,4741.69,2026-01-10
+TXN100461,Notebook Pack,Stationery,Delhi,4,349.50,2025-08-24
+TXN102768,Almonds 1kg,Grocery,Chennai,1,896.46,2025-03-24
+TXN101546,Wireless Earbuds,Electronics,Mumbai,6,3115.18,2025-07-15
+TXN102454,Desk Organizer,Stationery,Chennai,11,661.19,2025-09-18
+TXN100621,Laptop,Electronics,Delhi,1,52557.79,2025-11-29
+TXN100733,Study Table,Furniture,Hyderabad,3,6328.06,2026-01-27
+TXN101108,Bluetooth Speaker,Electronics,Mumbai,2,2836.03,2025-04-26
+TXN100630,Dark Chocolate Pack,Grocery,Hyderabad,3,259.51,2026-07-01
+TXN102377,Running Shoes,Clothing,Chennai,5,3612.71,2026-09-28
+TXN102328,Smart Watch,Electronics,Delhi,4,8518.53,2026-08-08
+TXN101696,Wireless Earbuds,Electronics,Delhi,2,3320.80,2025-03-11
+TXN101135,Mixer Grinder,Home Appliances,Hyderabad,5,3690.68,2025-10-14
+TXN101114,Wireless Earbuds,Electronics,Pune,1,3174.85,2025-12-21
+TXN102940,Notebook Pack,Stationery,Pune,10,337.42,2026-10-02
+TXN101341,Mixer Grinder,Home Appliances,Pune,4,3926.88,2025-01-27
+TXN100829,Wireless Earbuds,Electronics,Hyderabad,2,3044.05,2026-03-15
+TXN102305,Gel Pen Box,Stationery,Hyderabad,1,210.54,2026-03-04
+TXN102112,Backpack,Stationery,Bengaluru,2,1797.59,2026-05-04
+TXN100857,Almonds 1kg,Grocery,Delhi,4,880.06,2025-09-26
+TXN102864,Cotton Shirt,Clothing,Bengaluru,5,1171.67,2026-02-28
+TXN101792,Denim Jeans,Clothing,Mumbai,1,2103.12,2026-10-20
+TXN100108,Sofa Set,Furniture,Delhi,1,30938.69,2026-03-19
+TXN101656,Electric Kettle,Home Appliances,Mumbai,4,1460.61,2026-10-27
+TXN102656,Kurta Set,Clothing,Delhi,5,2616.21,2026-05-03
+TXN100296,Olive Oil 1L,Grocery,Kolkata,12,749.06,2025-11-11
+TXN102017,Office Chair,Furniture,Mumbai,1,7869.57,2025-12-25
+TXN101844,Notebook Pack,Stationery,Bengaluru,3,335.16,2026-08-04
+TXN101859,Study Table,Furniture,Delhi,1,6076.69,2026-06-18
+TXN100385,Olive Oil 1L,Grocery,Mumbai,4,812.62,2025-01-26
+TXN102464,Olive Oil 1L,Grocery,Mumbai,8,794.85,2026-10-27
+TXN100949,LED Monitor,Electronics,Bengaluru,3,12727.58,2026-08-06
+TXN102592,Almonds 1kg,Grocery,Bengaluru,5,855.92,2025-01-12
+TXN102227,Dark Chocolate Pack,Grocery,Pune,7,245.48,2025-08-23
+TXN102407,Cotton Shirt,Clothing,Chennai,6,1142.68,2025-05-25
+TXN101577,Cotton Shirt,Clothing,Hyderabad,5,1150.92,2025-10-12
+TXN100316,Wireless Earbuds,Electronics,Bengaluru,3,3319.73,2026-09-15
+TXN101298,Gel Pen Box,Stationery,Delhi,6,218.84,2025-12-23
+TXN100342,Cotton Shirt,Clothing,Delhi,1,1145.97,2025-11-09
+TXN102957,Study Table,Furniture,Delhi,2,6138.55,2025-08-25
+TXN100005,Office Chair,Furniture,Delhi,4,7313.63,2026-01-01
+TXN100106,Gel Pen Box,Stationery,Delhi,14,219.03,2026-08-23
+TXN100103,Smart Watch,Electronics,Pune,4,8166.28,2025-03-16
+TXN101019,Air Fryer,Home Appliances,Bengaluru,2,6321.01,2026-10-18
+TXN100708,Office Chair,Furniture,Bengaluru,3,7672.35,2026-04-15
+TXN101619,Green Tea Box,Grocery,Delhi,8,306.21,2025-08-27
+TXN100908,Running Shoes,Clothing,Kolkata,2,3531.77,2025-05-27
+TXN100607,Cotton Shirt,Clothing,Hyderabad,4,1256.87,2025-03-30
+TXN100714,Kurta Set,Clothing,Bengaluru,2,2604.85,2025-11-15
+TXN102685,Dark Chocolate Pack,Grocery,Delhi,4,238.43,2025-02-06
+TXN100109,Cotton Shirt,Clothing,Chennai,3,1248.85,2026-05-21
+TXN100622,Gel Pen Box,Stationery,Mumbai,8,220.29,2026-01-11
+TXN102131,Running Shoes,Clothing,Pune,5,3590.37,2025-07-07
+TXN102633,Wireless Earbuds,Electronics,Kolkata,6,3169.16,2025-06-07
+TXN102604,Bookshelf,Furniture,Bengaluru,4,8372.76,2026-06-06
+TXN101788,Green Tea Box,Grocery,Hyderabad,6,325.52,not available
+TXN100830,Basmati Rice 5kg,Grocery,Chennai,7,634.22,2025-02-20
+TXN102988,Bluetooth Speaker,Electronics,Delhi,3,2844.00,2026-04-12
+TXN100581,Mixer Grinder,Home Appliances,Mumbai,5,3679.85,2025-02-23
+TXN100677,Office Chair,Furniture,Hyderabad,1,7169.83,2025-04-09
+TXN100894,Mixer Grinder,Home Appliances,Kolkata,2,3777.95,2025-11-24
+TXN100979,LED Monitor,Electronics,Bengaluru,3,12932.47,2025-05-27
+TXN102561,Running Shoes,Clothing,Pune,1,3651.34,2026-07-19
+TXN101204,Bookshelf,Furniture,Chennai,3,9149.70,2026-09-13
+TXN100922,Mixer Grinder,Home Appliances,Kolkata,3,3981.96,2026-05-26
+TXN102836,Wireless Earbuds,Electronics,Bengaluru,2,3070.74,2025-02-01
+TXN101383,Smart Watch,Electronics,Delhi,2,8899.63,2025-02-23
+TXN100158,Denim Jeans,Clothing,Pune,4,2248.64,2026-04-16
+TXN101867,Electric Kettle,Home Appliances,Bengaluru,4,1468.51,2026-02-24
+TXN101210,Green Tea Box,Grocery,Mumbai,9,327.15,2025-11-22
+TXN101305,Gel Pen Box,Stationery,Delhi,13,209.78,2025-03-25
+TXN101157,Basmati Rice 5kg,Grocery,Bengaluru,13,636.99,2025-07-15
+TXN100469,Wireless Earbuds,Electronics,Pune,4,3265.65,2025-09-25
+TXN101346,Wireless Earbuds,Electronics,Chennai,5,3195.30,2026-08-11
+TXN101663,Sofa Set,Furniture,Hyderabad,1,31458.03,2026-06-26
+TXN101934,Basmati Rice 5kg,Grocery,Kolkata,2,634.37,2026-05-29
+TXN102226,Kurta Set,Clothing,Mumbai,3,2724.88,2026-07-03
+TXN101682,Vacuum Cleaner,Home Appliances,Mumbai,3,8014.83,2025-07-30
+TXN102126,Smartphone,Electronics,Pune,1,21015.30,2025-06-27
+TXN102972,Air Fryer,Home Appliances,Pune,1,6582.02,2025-08-31
+TXN102671,Cotton Shirt,Clothing,Kolkata,4,1182.88,2026-09-29
+TXN102760,Olive Oil 1L,Grocery,Mumbai,9,812.18,2026-09-23
+TXN100745,Microwave Oven,Home Appliances,Chennai,3,9562.83,2025-11-15
+TXN101762,Study Table,Furniture,Mumbai,1,6060.54,2025-05-16
+TXN101318,Olive Oil 1L,Grocery,Chennai,15,750.99,2026-03-30
+TXN100175,Laptop,Electronics,Mumbai,1,53174.96,2025-09-19
+TXN101094,Denim Jeans,Clothing,Kolkata,2,2156.04,2026-06-15
+TXN101817,Olive Oil 1L,Grocery,Mumbai,14,765.31,2026-06-06
+TXN101231,Sofa Set,Furniture,Mumbai,2,33284.04,2026-06-19
+TXN102087,Denim Jeans,Clothing,Kolkata,3,2173.72,2025-07-07
+TXN102285,Kurta Set,Clothing,Mumbai,4,2699.11,2025-03-24
+TXN102164,Office Chair,Furniture,Mumbai,2,7699.57,2025-01-28
+TXN100503,Smartphone,Electronics,Bengaluru,2,21927.26,2025-12-12
+TXN101811,Winter Jacket,Clothing,Chennai,2,4701.58,2026-09-15
+TXN100926,Smartphone,Electronics,Chennai,1,21550.56,2025-05-15
+TXN102313,Microwave Oven,Home Appliances,Hyderabad,4,9829.23,2025-07-21
+TXN102101,LED Monitor,Electronics,Delhi,1,12574.88,2025-06-26
+TXN100732,Bookshelf,Furniture,Bengaluru,2,8607.23,2025-08-12
+TXN101553,Denim Jeans,Clothing,Chennai,2,2112.09,2025-06-02
+TXN102574,Desk Organizer,Stationery,Mumbai,2,640.11,2025-07-19
+TXN101320,Denim Jeans,Clothing,Hyderabad,3,2173.07,2025-12-08
+TXN102976,Smart Watch,Electronics,Pune,4,8636.65,2026-01-25
+TXN101388,Backpack,Stationery,Kolkata,3,1755.92,2026-02-25
+TXN100939,Bookshelf,Furniture,Bengaluru,2,8874.39,2026-03-21
+TXN100043,Denim Jeans,Clothing,Bengaluru,2,2232.39,2025-06-27
+TXN101726,Green Tea Box,Grocery,Bengaluru,12,328.40,2026-07-06
+TXN102531,Backpack,Stationery,Chennai,5,1824.89,2026-08-30
+TXN101386,LED Monitor,Electronics,Bengaluru,2,12986.73,2026-04-04
+TXN102766,Smart Watch,Electronics,Mumbai,1,8354.86,2025-08-04
+TXN100426,Green Tea Box,Grocery,Pune,7,312.68,2025-06-19
+TXN101570,Kurta Set,Clothing,Pune,3,2547.76,2025-05-08
+TXN102765,Wireless Earbuds,Electronics,Mumbai,6,3237.63,2025-07-02
+TXN102739,Running Shoes,Clothing,Delhi,6,3563.31,2025-10-21
+TXN100312,Smart Watch,Electronics,Mumbai,4,8373.45,2026-02-08
+TXN102541,Air Fryer,Home Appliances,Kolkata,2,6541.75,2026-01-18
+TXN101160,Laptop,Electronics,Chennai,2,57529.84,2026-02-22
+TXN100497,Cotton Shirt,Clothing,Delhi,1,1187.01,2025-07-11
+TXN101865,Gel Pen Box,Stationery,Mumbai,14,213.35,2025-08-11
+TXN100763,Electric Kettle,Home Appliances,Mumbai,3,1396.89,2026-07-01
+TXN100388,Wireless Earbuds,Electronics,Delhi,2,3232.37,2025-09-14
+TXN101242,Dark Chocolate Pack,Grocery,Delhi,5,253.00,2025-02-04
+TXN102424,Backpack,Stationery,Bengaluru,6,1831.15,2025-02-17
+TXN100636,Smartphone,Electronics,Hyderabad,2,22867.89,2025-04-28
+TXN101451,Smart Watch,Electronics,Chennai,3,8403.67,2025-05-26
+TXN100068,Smartphone,Electronics,Hyderabad,2,22832.52,2025-10-16
+TXN102781,Desk Organizer,Stationery,Delhi,8,675.18,2026-03-19
+TXN102598,Electric Kettle,Home Appliances,Chennai,3,1389.78,2025-03-08
+TXN102508,Bookshelf,Furniture,Chennai,3,8666.78,2025-01-30
+TXN100125,Air Fryer,Home Appliances,Chennai,3,6226.34,2025-07-12
+TXN100788,Air Fryer,Home Appliances,Mumbai,4,6199.08,2026-05-17
+TXN101458,,Grocery,Mumbai,2,308.60,2025-11-23
+TXN102852,Vacuum Cleaner,Home Appliances,Chennai,3,7716.09,2026-08-17
+TXN100332,Sofa Set,Furniture,Chennai,1,32763.64,2025-01-01
+TXN102462,Notebook Pack,Stationery,Delhi,15,360.29,2026-08-25
+TXN100394,Desk Organizer,Stationery,Chennai,7,630.81,2026-06-30
+TXN101898,Laptop,Electronics,Hyderabad,2,53293.63,2025-04-20
+TXN101931,Wireless Earbuds,Electronics,Bengaluru,6,3106.85,2026-03-06
+TXN102658,Backpack,Stationery,Chennai,1,1804.93,2025-03-28
+TXN102748,Running Shoes,Clothing,Hyderabad,4,3388.04,2026-04-23
+TXN102024,Denim Jeans,Clothing,Hyderabad,4,2183.72,2025-02-08
+TXN100859,Running Shoes,Clothing,Hyderabad,3,3593.88,2025-03-19
+TXN100729,Smart Watch,Electronics,Chennai,4,8569.94,2025-01-12
+TXN101686,Denim Jeans,Clothing,Chennai,5,2102.48,2025-10-30
+TXN100459,Denim Jeans,Clothing,Chennai,5,2271.63,2025-03-02
+TXN100273,Smart Watch,Electronics,Kolkata,2,8174.07,2025-03-10
+TXN102723,Sofa Set,Furniture,Hyderabad,1,32281.86,2025-01-05
+TXN102082,Smart Watch,Electronics,Pune,2,8332.72,2025-03-03
+TXN102534,Bookshelf,Furniture,Pune,2,8499.05,2026-08-03
+TXN101818,Denim Jeans,Clothing,Bengaluru,1,2142.82,2025-04-07
+TXN101226,Winter Jacket,Clothing,Kolkata,4,4985.25,2025-01-03
+TXN100561,Desk Organizer,Stationery,Mumbai,11,639.50,2026-02-13
+TXN102455,Winter Jacket,Clothing,Bengaluru,2,4865.93,2025-08-29
+TXN101192,Bluetooth Speaker,Electronics,Kolkata,2,N/A,2025-06-08
+TXN101657,Microwave Oven,Home Appliances,Bengaluru,3,9333.54,2026-01-30
+TXN101959,Smartphone,Electronics,Hyderabad,2,22989.82,2025-11-07
+TXN102054,Backpack,Stationery,Delhi,5,1737.60,2026-06-24
+TXN101390,Smart Watch,Electronics,Mumbai,2,8148.65,2025-06-18
+TXN101042,Running Shoes,Clothing,Delhi,6,3431.01,2025-05-04
+TXN101569,Wireless Earbuds,Electronics,Hyderabad,4,3060.42,2026-10-16
+TXN100244,Basmati Rice 5kg,Grocery,Delhi,8,647.81,2025-04-12
+TXN102804,Notebook Pack,Stationery,Delhi,13,357.18,2025-06-02
+TXN102555,Dark Chocolate Pack,Grocery,Chennai,11,260.83,2025-11-12
+TXN101693,LED Monitor,Electronics,Hyderabad,4,12094.85,2026-10-06
+TXN102977,Wireless Earbuds,Electronics,Mumbai,1,3079.78,2025-04-13
+TXN100213,Laptop,Electronics,Chennai,2,53061.98,2025-09-16
+TXN100576,Air Fryer,Home Appliances,Mumbai,3,6495.15,2025-07-12
+TXN100306,Notebook Pack,Stationery,Bengaluru,14,359.21,2026-10-14
+TXN101201,Notebook Pack,Stationery,Pune,5,333.59,2026-10-10
+TXN101735,Basmati Rice 5kg,Grocery,Delhi,11,627.65,2025-04-19
+TXN102378,Backpack,Stationery,Chennai,3,1795.21,2026-09-13
+TXN101674,Cotton Shirt,Clothing,Bengaluru,1,1155.30,2026-02-16
+TXN100553,Electric Kettle,Home Appliances,Hyderabad,4,1335.00,2026-04-28
+TXN100472,LED Monitor,Electronics,Bengaluru,4,12681.44,2026-07-08
+TXN100593,Olive Oil 1L,Grocery,Kolkata,10,778.54,2026-01-22
+TXN101381,Vacuum Cleaner,Home Appliances,Pune,2,7862.76,2026-09-21
+TXN102710,Almonds 1kg,Grocery,Delhi,3,918.99,2025-09-05
+TXN100178,Dark Chocolate Pack,Grocery,Delhi,12,259.92,2025-09-06
+TXN102426,Olive Oil 1L,Grocery,Bengaluru,13,757.03,2025-03-29
+TXN101975,Wireless Earbuds,Electronics,Hyderabad,3,3343.18,2026-10-28
+TXN101139,Air Fryer,Home Appliances,Hyderabad,4,6627.33,2026-09-26
+TXN101043,Study Table,Furniture,Kolkata,3,6020.65,2026-10-25
+TXN100190,Air Fryer,Home Appliances,Mumbai,1,6317.06,2026-10-09
+TXN100364,Bookshelf,Furniture,Delhi,4,8503.56,2025-08-18
+TXN102260,Bookshelf,Furniture,Kolkata,4,8914.45,2026-10-25
+TXN102157,Winter Jacket,Clothing,Delhi,1,4950.41,2025-08-25
+TXN100903,Backpack,Stationery,Mumbai,2,1735.69,2025-06-22
+TXN102370,Wireless Earbuds,Electronics,Mumbai,5,3127.32,2026-04-05
+TXN102662,Air Fryer,Home Appliances,Delhi,2,6243.47,2026-09-07
+TXN101933,Study Table,Furniture,Hyderabad,4,5981.73,2025-11-27
+TXN102843,Dark Chocolate Pack,Grocery,Kolkata,7,256.08,2025-04-28
+TXN100490,Denim Jeans,Clothing,Mumbai,4,2173.33,2026-06-10
+TXN100843,Study Table,Furniture,Bengaluru,3,6047.40,2025-12-09
+TXN102020,Bluetooth Speaker,Electronics,Hyderabad,3,2744.99,2026-04-19
+TXN102428,Vacuum Cleaner,Home Appliances,Bengaluru,3,7415.30,2026-09-22
+TXN100774,Dark Chocolate Pack,Grocery,Delhi,5,250.56,2025-07-22
+TXN102413,Vacuum Cleaner,Home Appliances,Mumbai,4,7636.29,2025-02-09
+TXN101026,Basmati Rice 5kg,Grocery,Hyderabad,4,671.23,2025-01-08
+TXN100674,Smartphone,Electronics,Hyderabad,2,21528.75,2026-01-08
+TXN100470,Laptop,Electronics,Chennai,2,52697.62,2026-01-16
+TXN100605,Denim Jeans,Clothing,Kolkata,3,2137.41,2025-04-24
+TXN102500,Sofa Set,Furniture,Hyderabad,1,33414.68,2026-01-05
+TXN102845,Olive Oil 1L,Grocery,Bengaluru,13,801.56,2026-03-25
+TXN101809,Denim Jeans,Clothing,Hyderabad,4,2127.24,2025-03-02
+TXN101787,Backpack,Stationery,Mumbai,1,1854.38,2025-11-30
+TXN100377,Bluetooth Speaker,Electronics,Bengaluru,4,2903.90,2025-11-25
+TXN101098,Desk Organizer,Stationery,Hyderabad,14,625.10,2026-08-10
+TXN101899,Notebook Pack,Stationery,Chennai,5,345.50,2025-09-23
+TXN100089,Notebook Pack,Stationery,Mumbai,3,335.45,2026-01-17
+TXN102421,Air Fryer,Home Appliances,Delhi,4,6420.38,2025-11-13
+TXN100825,Electric Kettle,Home Appliances,Chennai,-4,1412.35,2026-07-13
+TXN101671,Air Fryer,Home Appliances,Delhi,4,6589.18,2025-04-25
+TXN102679,Basmati Rice 5kg,Grocery,Bengaluru,4,655.40,2026-04-04
+TXN101120,Denim Jeans,Clothing,Bengaluru,6,2246.44,2025-11-27
+TXN102549,Wireless Earbuds,Electronics,Delhi,1,3114.70,2026-02-16
+TXN102884,Winter Jacket,Clothing,Hyderabad,2,4893.58,2026-06-21
+TXN102473,Dark Chocolate Pack,Grocery,Delhi,7,256.65,2026-01-06
+TXN102219,Microwave Oven,Home Appliances,Kolkata,4,9791.73,2025-12-31
+TXN100534,Study Table,Furniture,Mumbai,3,6213.38,2026-06-20
+TXN100266,Laptop,Electronics,Delhi,2,52492.11,2025-01-24
+TXN102499,Basmati Rice 5kg,Grocery,Mumbai,10,666.40,2026-10-28
+TXN101995,Laptop,Electronics,Mumbai,1,53340.60,2025-06-24
+TXN101700,Winter Jacket,Clothing,Bengaluru,2,4773.67,2026-04-24
+TXN102814,Desk Organizer,Stationery,Mumbai,7,635.41,2025-12-29
+TXN101066,Laptop,Electronics,Hyderabad,1,55888.56,2025-06-10
+TXN100464,Desk Organizer,Stationery,Pune,3,634.96,2025-11-07
+TXN100300,Laptop,Electronics,Mumbai,2,53361.34,2026-10-04
+TXN102340,Backpack,Stationery,Delhi,3,1859.08,2026-05-27
+TXN102666,Basmati Rice 5kg,Grocery,Mumbai,4,621.72,2025-02-17
+TXN100861,Desk Organizer,Stationery,Delhi,7,634.05,2025-07-20
+TXN101745,Basmati Rice 5kg,Grocery,Chennai,13,669.60,2026-07-19
+TXN102594,Notebook Pack,Stationery,Bengaluru,10,345.72,2025-03-22
+TXN101017,Smart Watch,Electronics,Hyderabad,3,8639.99,2025-06-01
+TXN102798,Vacuum Cleaner,Home Appliances,Pune,1,7545.88,2025-06-01
+TXN102980,Running Shoes,Clothing,Chennai,2,3382.01,2026-03-26
+TXN102844,Dark Chocolate Pack,Grocery,Hyderabad,15,255.74,2025-03-21
+TXN102019,Kurta Set,Clothing,Bengaluru,3,2608.43,2025-08-11
+TXN102771,Almonds 1kg,Grocery,Chennai,1,877.09,2026-02-21
+TXN102200,Sofa Set,Furniture,Bengaluru,2,31819.72,2025-09-28
+TXN102595,Kurta Set,Clothing,Bengaluru,5,2525.97,2026-07-21
+TXN100476,Olive Oil 1L,Grocery,Mumbai,15,802.03,2026-06-16
+TXN101151,Vacuum Cleaner,Home Appliances,Chennai,4,7637.41,2025-12-20
+TXN102775,Mixer Grinder,Home Appliances,Mumbai,4,3709.06,2026-05-30
+TXN100169,Electric Kettle,Home Appliances,Hyderabad,6,1341.04,2026-04-25
+TXN102831,Gel Pen Box,Stationery,Hyderabad,3,230.06,2026-01-19
+TXN101980,Basmati Rice 5kg,Grocery,Delhi,1,631.21,2025-06-03
+TXN102059,Air Fryer,Home Appliances,Hyderabad,1,6387.38,2025-04-14
+TXN101738,Wireless Earbuds,Electronics,Hyderabad,5,3308.95,2025-09-02
+TXN100285,Basmati Rice 5kg,Grocery,Bengaluru,2,673.23,2025-01-11
+TXN102802,Microwave Oven,Home Appliances,Chennai,4,9865.50,2025-10-31
+TXN101797,LED Monitor,Electronics,Bengaluru,2,12103.98,2025-11-01
+TXN101679,Smartphone,Electronics,Bengaluru,2,21661.65,2025-07-28
+TXN100789,Backpack,Stationery,Delhi,3,1713.56,2025-03-31
+TXN100046,Kurta Set,Clothing,Bengaluru,5,2702.60,2025-05-22
+TXN101717,Bluetooth Speaker,Electronics,Bengaluru,3,2672.27,2025-02-22
+TXN100255,Cotton Shirt,Clothing,Mumbai,4,1170.37,2026-07-23
+TXN101102,Vacuum Cleaner,Home Appliances,Chennai,2,8043.38,2025-12-03
+TXN102049,Bluetooth Speaker,Electronics,Hyderabad,3,2854.07,2025-10-04
+TXN100004,Wireless Earbuds,Electronics,Mumbai,1,3183.89,2026-05-18
+TXN102297,Basmati Rice 5kg,Grocery,Delhi,10,644.86,2025-04-21
+TXN101877,Study Table,Furniture,Pune,4,6073.27,2025-07-03
+TXN101296,Bookshelf,Furniture,Kolkata,3,8392.02,2026-05-19
+TXN102002,Running Shoes,Clothing,Kolkata,-3,3422.14,2025-09-27
+TXN102612,Backpack,Stationery,Hyderabad,2,1888.13,2026-09-17
+TXN100186,Running Shoes,Clothing,Delhi,2,3530.30,2026-07-22
+TXN102550,Study Table,Furniture,Mumbai,4,5975.31,2025-08-28
+TXN101581,Green Tea Box,Grocery,Bengaluru,11,331.60,2025-07-25
+TXN101200,Backpack,Stationery,Mumbai,5,1827.59,2025-08-17
+TXN102892,Electric Kettle,Home Appliances,Mumbai,2,1395.75,2025-05-27
+TXN100126,Denim Jeans,Clothing,Hyderabad,1,2124.28,2025-08-13
+TXN101947,Smartphone,Electronics,Hyderabad,1,21716.34,2025-10-24
+TXN100879,Denim Jeans,Clothing,Mumbai,2,2122.93,2025-11-24
+TXN100007,Bookshelf,Furniture,Delhi,3,8613.09,2025-05-25
+TXN102011,Denim Jeans,Clothing,Bengaluru,5,2298.29,2026-09-27
+TXN100083,Office Chair,Furniture,Bengaluru,2,7820.42,2026-02-13
+TXN100330,Sofa Set,Furniture,Bengaluru,2,32972.75,2026-02-12
+TXN101119,Study Table,Furniture,Bengaluru,2,6038.28,2025-12-28
+TXN102860,Running Shoes,Clothing,Chennai,1,3501.67,2025-06-08
+TXN101629,Running Shoes,Clothing,Mumbai,3,3474.78,2025-10-21
+TXN100719,Running Shoes,Clothing,Bengaluru,6,3337.93,2025-06-13
+TXN102248,Office Chair,Furniture,Hyderabad,1,7563.21,2026-07-29
+TXN101378,Dark Chocolate Pack,Grocery,Chennai,2,252.13,2025-12-24
+TXN100378,Smartphone,Electronics,Mumbai,2,21162.19,2025-02-24
+TXN102132,Basmati Rice 5kg,Grocery,Kolkata,11,637.36,2026-08-08
+TXN102678,Wireless Earbuds,Electronics,Bengaluru,3,3085.27,2025-05-07
+TXN101472,Almonds 1kg,Grocery,Pune,13,928.23,2026-06-29
+TXN102697,Bluetooth Speaker,Electronics,Pune,1,2812.40,2025-01-25
+TXN101006,Bookshelf,Furniture,Delhi,1,9188.02,2025-05-12
+TXN101106,Microwave Oven,Home Appliances,Mumbai,1,9531.95,2026-08-25
+TXN100641,Bluetooth Speaker,Electronics,Pune,4,2759.52,2025-05-18
+TXN102950,Green Tea Box,Grocery,Chennai,14,305.73,2025-03-09
+TXN102815,Sofa Set,Furniture,Delhi,2,32922.59,2026-06-07
+TXN100833,Desk Organizer,Stationery,Mumbai,5,642.19,2026-02-28
+TXN101838,Almonds 1kg,Grocery,Bengaluru,4,860.41,2025-05-22
+TXN102434,Dark Chocolate Pack,Grocery,Delhi,12,254.48,2026-05-23
+TXN101350,Laptop,Electronics,Kolkata,1,54779.37,2025-06-07
+TXN100355,Electric Kettle,Home Appliances,Delhi,3,1337.91,2026-02-09
+TXN101967,Dark Chocolate Pack,Grocery,Delhi,7,253.76,2026-01-01
+TXN102470,Green Tea Box,Grocery,Mumbai,11,325.25,2025-06-05
+TXN100446,Laptop,Electronics,Bengaluru,2,56167.51,2025-11-28
+TXN101665,Gel Pen Box,Stationery,Mumbai,2,225.89,2025-02-13
+TXN100968,Wireless Earbuds,Electronics,Hyderabad,1,3221.76,2026-10-09
+TXN100176,Laptop,Electronics,Pune,1,56389.18,2026-06-18
+TXN101018,Backpack,Stationery,Hyderabad,2,1874.16,2026-09-15
+TXN102270,Notebook Pack,Stationery,Chennai,3,N/A,2025-12-19
+TXN102103,Green Tea Box,Grocery,Mumbai,8,322.24,2025-05-19
+TXN100681,Dark Chocolate Pack,Grocery,Chennai,15,239.94,2025-04-09
+TXN101966,Gel Pen Box,Stationery,Mumbai,12,219.66,2026-08-24
+TXN101957,Air Fryer,Home Appliances,Mumbai,2,6822.37,2026-05-31
+TXN100631,Study Table,Furniture,Bengaluru,2,5912.59,2025-10-01
+TXN102210,Office Chair,Furniture,Chennai,3,7723.60,2025-03-04
+TXN100226,Gel Pen Box,Stationery,Mumbai,3,227.65,2026-08-18
+TXN102343,Kurta Set,Clothing,Mumbai,4,2620.60,2025-02-26
+TXN101342,Green Tea Box,Grocery,Kolkata,7,328.89,2025-01-24
+TXN100519,Desk Organizer,Stationery,Hyderabad,15,650.62,2026-10-15
+TXN101397,Microwave Oven,Home Appliances,Bengaluru,4,9966.42,2025-03-27
+TXN100288,Smart Watch,Electronics,Kolkata,1,8661.25,2026-04-21
+TXN102779,Denim Jeans,Clothing,Mumbai,3,2248.80,2025-05-07
+TXN101212,Gel Pen Box,Stationery,Kolkata,10,227.35,2025-12-30
+TXN101166,Denim Jeans,Clothing,Pune,5,2144.21,2025-07-01
+TXN102736,Green Tea Box,,Bengaluru,10,324.44,2025-06-12
+TXN100180,Smartphone,Electronics,Bengaluru,1,21864.75,2025-04-27
+TXN102970,LED Monitor,Electronics,Delhi,3,12966.22,2026-02-22
+TXN100515,Air Fryer,Home Appliances,Kolkata,1,6367.25,2025-02-10
+TXN101416,Smart Watch,Electronics,Chennai,3,8493.78,2026-08-16
+TXN101282,Backpack,Stationery,Mumbai,4,1789.97,2025-01-16
+TXN100513,Basmati Rice 5kg,Grocery,Mumbai,13,675.80,2026-05-15
+TXN102268,Smartphone,Electronics,Pune,1,22258.95,2025-02-26
+TXN102518,Dark Chocolate Pack,Grocery,Bengaluru,1,254.24,2026-07-10
+TXN102673,Green Tea Box,Grocery,Mumbai,2,330.38,2025-01-10
+TXN102872,Mixer Grinder,Home Appliances,Delhi,2,3903.79,2025-07-22
+TXN100102,Mixer Grinder,Home Appliances,Bengaluru,5,3841.81,2025-05-10
+TXN101801,Wireless Earbuds,Electronics,Mumbai,4,3357.87,2026-10-12
+TXN100934,Desk Organizer,Stationery,Mumbai,8,658.13,2025-11-15
+TXN102122,Desk Organizer,Stationery,Mumbai,4,657.86,2025-06-07
+TXN101523,Mixer Grinder,Home Appliances,Delhi,2,3936.64,2026-04-29
+TXN102863,Laptop,Electronics,Hyderabad,2,56846.02,2026-06-11
+TXN101463,Laptop,Electronics,Pune,2,52416.35,2026-04-24
+TXN102312,Gel Pen Box,Stationery,Mumbai,11,211.93,2026-05-27
+TXN102477,Dark Chocolate Pack,Grocery,Pune,10,248.04,2026-02-16
+TXN101462,Basmati Rice 5kg,Grocery,Delhi,5,631.85,2025-09-28
+TXN102352,Office Chair,Furniture,Chennai,3,7259.43,2025-05-15
+TXN101484,Office Chair,Furniture,Delhi,1,7831.40,2025-08-02
+TXN102866,Gel Pen Box,Stationery,Pune,3,210.19,2025-12-24
+TXN102007,Microwave Oven,Home Appliances,Delhi,2,9830.94,2025-12-11
+TXN101718,Bookshelf,Furniture,Pune,4,8571.62,2025-08-06
+TXN100741,Mixer Grinder,Home Appliances,Delhi,6,3985.31,2026-07-31
+TXN100792,Microwave Oven,Home Appliances,Chennai,1,9218.15,2025-03-14
+TXN102772,Notebook Pack,Stationery,Chennai,6,347.73,2026-08-27
+TXN102603,Sofa Set,Furniture,Mumbai,1,31743.25,2026-07-04
+TXN101061,Basmati Rice 5kg,Grocery,Mumbai,11,620.29,2025-02-05
+TXN101049,Olive Oil 1L,Grocery,Mumbai,15,741.99,2026-10-18
+TXN101449,Vacuum Cleaner,Home Appliances,Mumbai,4,7808.49,2025-01-30
+TXN100967,Running Shoes,Clothing,Bengaluru,5,3583.16,2026-07-26
+TXN101419,Office Chair,Furniture,Delhi,4,7634.87,2026-09-24
+TXN100475,Study Table,Furniture,Mumbai,3,6175.33,2026-03-31
+TXN102252,Cotton Shirt,Clothing,Hyderabad,1,1144.06,2026-07-24
+TXN102756,Sofa Set,Furniture,Delhi,1,33488.32,2025-07-03
+TXN101009,Microwave Oven,Home Appliances,Hyderabad,3,9810.20,2025-09-04
+TXN100096,Vacuum Cleaner,Home Appliances,Bengaluru,3,7514.52,2026-02-02
+TXN100402,Wireless Earbuds,Electronics,Delhi,2,3165.21,2025-02-22
+TXN102417,Laptop,Electronics,Delhi,1,56278.73,2025-04-08
+TXN101923,Kurta Set,Clothing,Mumbai,5,2718.55,2025-10-29
+TXN101976,Gel Pen Box,Stationery,Hyderabad,14,209.02,2026-01-22
+TXN100457,Basmati Rice 5kg,Grocery,Delhi,14,665.99,2026-10-05
+TXN100698,Vacuum Cleaner,Home Appliances,Delhi,2,7667.23,2026-09-25
+TXN102231,Study Table,Furniture,Kolkata,4,5984.20,2025-09-11
+TXN102853,Dark Chocolate Pack,Grocery,Mumbai,1,262.41,2025-06-26
+TXN101905,Green Tea Box,Grocery,Bengaluru,13,326.22,2025-12-12
+TXN100749,Laptop,Electronics,Mumbai,1,57213.29,2025-10-05
+TXN101183,Laptop,Electronics,Mumbai,1,54503.57,2026-10-21
+TXN102479,Olive Oil 1L,Grocery,Bengaluru,11,741.03,2026-09-21
+TXN101554,Dark Chocolate Pack,Grocery,Hyderabad,1,257.14,2025-10-17
+TXN102803,Denim Jeans,Clothing,Hyderabad,6,2241.19,2025-06-27
+TXN101815,Bluetooth Speaker,Electronics,Bengaluru,3,2891.75,2025-01-07
+TXN102833,Dark Chocolate Pack,Grocery,Delhi,15,260.69,2026-08-27
+TXN101875,Gel Pen Box,Stationery,Bengaluru,10,226.58,2025-09-27
+TXN101855,Air Fryer,Home Appliances,Mumbai,3,6699.09,2026-10-09
+TXN102394,Electric Kettle,Home Appliances,Kolkata,3,1352.91,2025-12-13
+TXN102038,Bookshelf,Furniture,Chennai,2,8571.19,2026-01-05
+TXN102846,Smart Watch,Electronics,Chennai,4,8310.10,2026-02-18
+TXN102991,Basmati Rice 5kg,Grocery,Chennai,10,647.77,2026-09-16
+TXN101510,Kurta Set,Clothing,Pune,3,2544.48,2026-10-17
+TXN100744,Backpack,Stationery,Mumbai,4,1765.98,2026-04-21
+TXN102507,Dark Chocolate Pack,Grocery,Bengaluru,15,250.21,2025-05-03
+TXN100246,Wireless Earbuds,Electronics,Mumbai,4,3175.37,2025-03-06
+TXN100590,Bookshelf,Furniture,Bengaluru,1,8405.55,2025-03-29
+TXN102028,Green Tea Box,Grocery,Pune,3,321.23,2025-01-11
+TXN102648,Denim Jeans,Clothing,Kolkata,1,2246.19,2025-12-01
+TXN100842,Olive Oil 1L,Grocery,Chennai,5,756.85,2026-08-31
+TXN101087,Desk Organizer,Stationery,Bengaluru,7,622.09,2025-02-16
+TXN100121,Air Fryer,Home Appliances,Chennai,3,6259.89,2026-08-16
+TXN101287,Smartphone,Electronics,Mumbai,2,22157.91,2025-04-12
+TXN100747,Smart Watch,Electronics,Chennai,1,8191.77,2026-03-15
+TXN102996,Dark Chocolate Pack,Grocery,Kolkata,14,246.95,2026-10-23
+TXN101495,Air Fryer,Home Appliances,Hyderabad,4,6541.92,2025-06-25
+TXN102282,Smart Watch,Electronics,Hyderabad,4,8386.43,2026-10-08
+TXN101751,Air Fryer,Home Appliances,Chennai,3,6624.39,2026-04-03
+TXN102063,Gel Pen Box,Stationery,Mumbai,8,209.39,2026-05-12
+TXN100705,Kurta Set,Clothing,Mumbai,6,2558.43,2026-03-18
+TXN102588,Smartphone,Electronics,Pune,1,22550.07,2026-07-04
+TXN102667,Denim Jeans,Clothing,Kolkata,3,2112.27,2026-05-17
+TXN100373,Olive Oil 1L,Grocery,Chennai,3,748.32,2026-06-26
+TXN100347,Green Tea Box,Grocery,Bengaluru,9,326.54,2025-06-03
+TXN101466,Backpack,Stationery,Mumbai,6,1781.12,2025-06-11
+TXN102280,Backpack,Stationery,Chennai,4,1754.10,2025-10-01
+TXN101641,Sofa Set,Furniture,Chennai,2,31074.52,2026-02-16
+TXN102923,Green Tea Box,Grocery,Mumbai,11,335.45,2026-09-14
+TXN101529,Sofa Set,Furniture,Mumbai,2,32598.02,2026-02-27
+TXN101459,Basmati Rice 5kg,Grocery,Hyderabad,3,656.26,2026-04-09
+TXN100453,Running Shoes,Clothing,Hyderabad,3,3574.27,2025-10-20
+TXN100647,Bluetooth Speaker,Electronics,Bengaluru,1,2670.45,2025-02-18
+TXN100327,Electric Kettle,Home Appliances,Pune,3,1415.98,2025-10-04
+TXN102445,Air Fryer,Home Appliances,Chennai,2,6721.81,2025-08-14
+TXN101822,Smart Watch,Electronics,Mumbai,2,8454.09,2026-04-13
+TXN100095,Vacuum Cleaner,Home Appliances,Mumbai,2,7536.52,2025-10-27
+TXN100189,Sofa Set,Furniture,Hyderabad,2,33318.94,2025-03-28
+TXN100764,Winter Jacket,Clothing,Bengaluru,6,4973.35,2025-09-22
+TXN100165,Bookshelf,Furniture,Delhi,1,8779.39,2026-04-17
+TXN100486,Vacuum Cleaner,Home Appliances,Mumbai,2,8184.91,2025-01-14
+TXN100712,Green Tea Box,Grocery,Delhi,2,327.88,2025-02-25
+TXN100113,Almonds 1kg,Grocery,Hyderabad,11,921.25,2026-03-18
+TXN102177,Bluetooth Speaker,Electronics,Chennai,1,2836.34,2025-01-29
+TXN100051,Smart Watch,Electronics,Bengaluru,3,8768.73,2025-08-08
+TXN102051,Denim Jeans,Clothing,Delhi,4,2274.83,2025-10-12
+TXN100688,Kurta Set,Clothing,Chennai,5,2580.14,2025-12-04
+TXN102191,Kurta Set,Clothing,Bengaluru,2,2685.49,2025-10-17
+TXN101457,Smartphone,Electronics,Bengaluru,1,21769.03,2025-06-01
+TXN101224,Desk Organizer,Stationery,Mumbai,4,626.80,2026-09-09
+TXN101149,Olive Oil 1L,Grocery,Kolkata,8,746.70,2026-03-14
+TXN100933,Vacuum Cleaner,Home Appliances,Mumbai,1,8165.24,2025-11-20
+TXN102146,Sofa Set,Furniture,Bengaluru,1,30410.04,2025-12-20
+TXN101761,Electric Kettle,Home Appliances,Hyderabad,2,1346.45,2026-04-21
+TXN102953,Almonds 1kg,Grocery,Kolkata,1,858.27,2025-08-13
+TXN100331,Laptop,Electronics,Mumbai,1,55649.71,2026-02-18
+TXN102609,Dark Chocolate Pack,Grocery,Bengaluru,9,246.32,2026-09-06
+TXN101045,Dark Chocolate Pack,Grocery,Mumbai,1,242.02,2026-09-17
+TXN101391,Backpack,Stationery,Bengaluru,6,1803.73,2026-05-10
+TXN101644,Kurta Set,Clothing,Chennai,3,2670.64,2025-03-15
+TXN100474,Wireless Earbuds,Electronics,Bengaluru,1,3335.29,2025-08-16
+TXN102163,Winter Jacket,Clothing,Kolkata,4,4841.06,2026-07-14
+TXN101083,Running Shoes,Clothing,Delhi,3,3431.04,2026-05-16
+TXN102792,Microwave Oven,Home Appliances,Pune,1,9633.97,2025-03-24
+TXN102111,Smart Watch,Electronics,Bengaluru,2,8510.46,2026-04-26
+TXN102209,Wireless Earbuds,Electronics,Hyderabad,1,3106.39,2026-04-22
+TXN102388,Notebook Pack,Stationery,Delhi,8,350.81,2026-02-15
+TXN102486,Backpack,Stationery,Delhi,6,1742.65,2025-05-30
+TXN100878,Denim Jeans,Clothing,Bengaluru,3,2109.15,2026-06-15
+TXN101392,Study Table,Furniture,Mumbai,1,6099.69,2025-04-18
+TXN101249,Microwave Oven,Home Appliances,Delhi,3,9793.60,2025-10-22
+TXN101337,Backpack,Stationery,Mumbai,2,1870.47,2025-06-03
+TXN101097,Notebook Pack,Stationery,Pune,12,357.69,2025-02-01
+TXN100269,Backpack,Stationery,Pune,3,1710.40,2025-08-12
+TXN101473,Bluetooth Speaker,Electronics,Hyderabad,6,2684.54,2026-07-03
+TXN101452,Gel Pen Box,Stationery,Mumbai,15,224.37,2026-05-19
+TXN100617,Mixer Grinder,Home Appliances,Delhi,5,3643.79,2026-03-30
+TXN100662,Kurta Set,Clothing,Mumbai,3,2597.01,2026-06-18
+TXN101263,Sofa Set,Furniture,Hyderabad,2,32967.29,2026-02-02
+TXN101477,LED Monitor,Electronics,Pune,2,12124.56,2025-05-18
+TXN102544,Electric Kettle,Home Appliances,Hyderabad,4,1419.06,2026-02-16
+TXN102999,Microwave Oven,Home Appliances,Hyderabad,4,9383.71,2025-11-18
+TXN101533,Laptop,Electronics,Delhi,2,53798.19,2026-08-22
+TXN101882,Microwave Oven,Home Appliances,Delhi,4,9957.77,2025-03-19
+TXN102363,Office Chair,Furniture,Kolkata,3,7505.17,2026-03-28
+TXN102903,Running Shoes,Clothing,Delhi,1,3394.11,2025-12-14
+TXN100562,Almonds 1kg,Grocery,Hyderabad,6,914.49,2025-06-07
+TXN100025,Air Fryer,Home Appliances,Bengaluru,2,6803.72,2026-05-06
+TXN100428,Almonds 1kg,Grocery,Chennai,2,880.79,2026-01-17
+TXN102515,Smart Watch,Electronics,Bengaluru,2,8374.58,2026-08-16
+TXN102716,Microwave Oven,Home Appliances,Bengaluru,1,9635.59,2025-05-25
+TXN100904,Bookshelf,Furniture,Mumbai,2,8896.06,2026-05-09
+TXN100995,Mixer Grinder,Home Appliances,Chennai,5,3860.74,2026-05-19
+TXN102322,Gel Pen Box,Stationery,Hyderabad,4,215.66,2025-07-25
+TXN101594,Denim Jeans,Clothing,Mumbai,2,2097.46,2026-09-08
+TXN102016,Air Fryer,Home Appliances,Mumbai,2,6274.62,2026-09-21
+TXN100229,Electric Kettle,Home Appliances,Chennai,4,1361.62,2026-10-07
+TXN100835,Mixer Grinder,Home Appliances,Delhi,1,3909.63,2025-04-08
+TXN102634,Desk Organizer,Stationery,Kolkata,12,658.11,2025-04-14
+TXN102058,Cotton Shirt,Clothing,Chennai,3,1235.73,2025-03-17
+TXN100070,Electric Kettle,Home Appliances,Chennai,1,1405.90,2025-12-17
+TXN100368,Electric Kettle,Home Appliances,Mumbai,5,1337.64,2025-04-18
+TXN101046,Microwave Oven,Home Appliances,Mumbai,4,9141.04,2025-04-16
+TXN102115,Sofa Set,Furniture,Pune,2,33022.04,2025-02-25
+TXN100313,Desk Organizer,Stationery,Hyderabad,11,626.10,2025-07-23
+TXN101498,Office Chair,Furniture,Delhi,4,7226.68,2026-04-02
+TXN101878,Backpack,Stationery,Delhi,4,1733.05,2026-03-28
+TXN102819,Basmati Rice 5kg,Grocery,Mumbai,5,644.81,2025-06-08
+TXN102647,Vacuum Cleaner,Home Appliances,Mumbai,4,7633.06,2026-05-05
+TXN100320,Wireless Earbuds,Electronics,Bengaluru,2,3270.97,2025-08-19
+TXN100752,Kurta Set,Clothing,Chennai,3,2493.02,2026-07-30
+TXN101616,Notebook Pack,Stationery,Delhi,6,353.19,2025-04-28
+TXN101917,LED Monitor,Electronics,Bengaluru,2,12347.17,2025-02-12
+TXN100425,Mixer Grinder,Home Appliances,Mumbai,4,3904.96,2025-10-07
+TXN101240,Bluetooth Speaker,Electronics,Mumbai,4,2790.97,2025-01-26
+TXN100923,Denim Jeans,Clothing,Kolkata,4,2090.05,2026-07-11
+TXN100310,Smart Watch,Electronics,Delhi,2,8434.27,2026-10-23
+TXN100628,Smartphone,Electronics,Bengaluru,2,23063.75,2026-05-27
+TXN100421,Backpack,Stationery,Bengaluru,1,1823.12,2026-03-11
+TXN102456,Winter Jacket,Clothing,Mumbai,2,4925.99,2026-10-31
+TXN100264,Running Shoes,Clothing,Delhi,4,3450.39,2025-12-31
+TXN102754,Green Tea Box,Grocery,Mumbai,4,330.01,2025-02-08
+TXN100410,Desk Organizer,Stationery,Delhi,3,619.23,2026-03-04
+TXN102276,Microwave Oven,Home Appliances,Mumbai,4,9234.39,2026-03-16
+TXN102897,Backpack,Stationery,Delhi,3,1889.68,2026-02-22
+TXN100029,Winter Jacket,Clothing,Hyderabad,2,4617.99,2025-02-15
+TXN102367,Bluetooth Speaker,Electronics,Chennai,2,2845.50,2025-12-29
+TXN101091,LED Monitor,Electronics,Mumbai,1,12892.28,2026-01-02
+TXN100011,Green Tea Box,Grocery,Bengaluru,13,331.74,2026-05-18
+TXN102902,Green Tea Box,Grocery,Bengaluru,15,331.50,2025-08-01
+TXN101698,Basmati Rice 5kg,Grocery,Bengaluru,9,667.21,2025-01-09
+TXN102074,Mixer Grinder,Home Appliances,Delhi,1,3866.84,2026-06-11
+TXN100528,Dark Chocolate Pack,Grocery,Hyderabad,1,262.40,2026-01-05
+TXN100706,Kurta Set,Clothing,Hyderabad,1,2531.52,2026-01-23
+TXN100754,Vacuum Cleaner,Home Appliances,Delhi,4,7425.11,2025-03-22
+TXN102264,Bookshelf,Furniture,Chennai,4,8797.72,2026-02-26
+TXN100645,Sofa Set,Furniture,Bengaluru,1,31919.88,2026-01-20
+TXN100984,Smartphone,Electronics,Chennai,2,21865.91,2025-01-30
+TXN100865,Dark Chocolate Pack,Grocery,Kolkata,11,241.50,2026-04-29
+TXN101165,Denim Jeans,Clothing,Mumbai,6,2157.74,2026-09-13
+TXN102261,Wireless Earbuds,Electronics,Delhi,3,3298.81,2026-04-07
+TXN100957,Dark Chocolate Pack,Grocery,Chennai,8,252.02,2026-01-27
+TXN101611,Study Table,Furniture,Bengaluru,1,5951.13,2026-06-19
+TXN101782,Smartphone,Electronics,Bengaluru,1,21818.07,2026-01-20
+TXN100369,Microwave Oven,Home Appliances,Delhi,2,9350.77,2025-07-02
+TXN102116,Denim Jeans,Clothing,Delhi,2,2250.23,2025-12-12
+TXN102805,Microwave Oven,Home Appliances,Delhi,3,9073.67,2026-01-21
+TXN101623,Kurta Set,Clothing,Delhi,4,2636.83,2025-08-05
+TXN101953,Mixer Grinder,Home Appliances,Pune,1,3641.36,2026-01-14
+TXN102688,Smart Watch,Electronics,Delhi,2,8797.87,2025-05-08
+TXN100259,Smart Watch,Electronics,Kolkata,0,8076.65,2025-07-22
+TXN102212,Almonds 1kg,Grocery,Pune,7,922.28,2025-09-07
+TXN101785,Basmati Rice 5kg,Grocery,Kolkata,6,637.49,2026-04-13
+TXN102587,Almonds 1kg,Grocery,Chennai,4,885.94,2026-07-24
+TXN102774,Smartphone,Electronics,Delhi,2,20901.13,2026-10-28
+TXN100730,Study Table,Furniture,Mumbai,4,6421.29,2025-05-25
+TXN102925,Olive Oil 1L,Grocery,Pune,9,766.20,2026-02-16
+TXN102626,Cotton Shirt,Clothing,Hyderabad,1,1192.10,2026-01-11
+TXN100743,Olive Oil 1L,Grocery,Hyderabad,8,796.17,2026-07-12
+TXN102050,Office Chair,Furniture,Bengaluru,1,7466.29,2025-05-03
+TXN102737,Laptop,Electronics,Mumbai,1,52496.44,2025-08-07
+TXN101228,Cotton Shirt,Clothing,Bengaluru,2,1166.55,2026-03-28
+TXN101805,Olive Oil 1L,Grocery,Pune,5,754.24,2026-05-10
+TXN102502,Almonds 1kg,Grocery,Delhi,5,883.80,2026-08-17
+TXN102187,Gel Pen Box,Stationery,Pune,4,216.99,2026-04-29
+TXN102123,Notebook Pack,Stationery,Mumbai,2,352.82,2025-09-25
+TXN102102,Laptop,Electronics,Bengaluru,1,53386.88,2025-04-26
+TXN102982,Smartphone,Electronics,Delhi,1,22187.36,2025-01-01
+TXN101759,Office Chair,Furniture,Mumbai,1,7568.08,2025-01-24
+TXN100693,Kurta Set,Clothing,Mumbai,5,2541.38,2025-10-29
+TXN102154,Almonds 1kg,Grocery,Mumbai,1,896.03,2025-02-17
+TXN102563,Basmati Rice 5kg,Grocery,Hyderabad,15,656.11,2025-02-09
+TXN100130,Smartphone,Electronics,Mumbai,1,23074.48,2026-04-28
+TXN102693,Office Chair,Furniture,Chennai,4,7670.04,2025-06-16
+TXN102403,Air Fryer,Home Appliances,Mumbai,1,6454.04,2025-11-02
+TXN101681,Air Fryer,Home Appliances,Mumbai,2,6675.56,2026-01-25
+TXN102556,Vacuum Cleaner,Home Appliances,Pune,4,8144.31,2025-12-10
+TXN102084,LED Monitor,Electronics,Kolkata,2,11974.24,2026-08-15
+TXN101918,Dark Chocolate Pack,Grocery,Hyderabad,11,243.91,2026-05-10
+TXN102788,LED Monitor,Electronics,Bengaluru,1,12984.90,2026-06-16
+TXN101445,Air Fryer,Home Appliances,Bengaluru,2,6590.25,2026-02-20
+TXN102927,Denim Jeans,Clothing,Mumbai,5,2245.02,2026-07-17
+TXN102183,Green Tea Box,Grocery,Chennai,9,332.25,2026-03-24
+TXN100248,Smartphone,Electronics,Bengaluru,2,22308.65,2025-09-19
+TXN100832,Dark Chocolate Pack,Grocery,Kolkata,5,238.45,2025-09-30
+TXN101022,Almonds 1kg,Grocery,Bengaluru,8,937.42,2026-07-24
+TXN101893,Vacuum Cleaner,Home Appliances,Mumbai,4,7961.30,2026-09-10
+TXN102179,Smart Watch,Electronics,Bengaluru,4,8639.14,2025-05-01
+TXN101871,Running Shoes,Clothing,Chennai,1,3672.33,2025-09-14
+TXN102190,Laptop,Electronics,Mumbai,1,57437.24,2025-09-13
+TXN102583,Smart Watch,Electronics,Bengaluru,3,8909.27,2026-08-21
+TXN100237,Basmati Rice 5kg,Grocery,Mumbai,2,681.32,2025-04-30
+TXN101247,Laptop,Electronics,Bengaluru,2,53753.94,2026-06-01
+TXN100372,Study Table,Furniture,Mumbai,2,5949.21,2026-08-26
+TXN102359,Office Chair,Furniture,Bengaluru,3,7343.76,2025-01-07
+TXN102597,Smartphone,Electronics,Delhi,1,21334.72,2025-04-15
+TXN102300,LED Monitor,Electronics,Bengaluru,2,12997.42,2026-10-07
+TXN100038,Gel Pen Box,Stationery,Delhi,6,229.56,2025-01-27
+TXN102139,Olive Oil 1L,Grocery,Hyderabad,6,812.88,2025-11-21
+TXN100153,Bluetooth Speaker,Electronics,Kolkata,2,2860.15,2025-02-11
+TXN100533,Backpack,Stationery,Delhi,3,1790.91,2025-07-02
+TXN102620,LED Monitor,Electronics,Hyderabad,2,12107.32,2025-07-16
+TXN100441,Vacuum Cleaner,Home Appliances,Delhi,4,8080.75,2025-02-05
+TXN102562,Notebook Pack,Stationery,Bengaluru,7,,2026-02-20
+TXN100604,Running Shoes,Clothing,Bengaluru,4,3477.68,2025-09-08
+TXN101494,Sofa Set,Furniture,Bengaluru,1,32335.40,2025-05-10
+TXN100397,Cotton Shirt,Clothing,Hyderabad,3,1221.52,2025-09-20
+TXN100945,Kurta Set,Clothing,Mumbai,3,N/A,2026-01-31
+TXN100280,Gel Pen Box,Stationery,Bengaluru,11,222.99,2025-01-01
+TXN102155,Green Tea Box,Grocery,Chennai,3,322.07,2026-06-29
+TXN101199,Mixer Grinder,Home Appliances,Kolkata,1,3835.69,2025-08-23
+TXN101164,Green Tea Box,Grocery,Mumbai,8,304.42,2025-10-29
+TXN102705,Smartphone,Electronics,Kolkata,1,22321.61,2026-03-21
+TXN101303,LED Monitor,Electronics,Delhi,3,12319.12,2026-07-17
+TXN102399,Microwave Oven,Home Appliances,Hyderabad,1,9263.09,2026-01-16
+TXN102839,Bluetooth Speaker,Electronics,Kolkata,2,2876.95,2025-12-18
+TXN102010,Dark Chocolate Pack,Grocery,Hyderabad,2,247.56,2025-11-02
+TXN101266,Bookshelf,Furniture,Hyderabad,1,8784.60,2025-11-05
+TXN102871,Bookshelf,Furniture,Mumbai,1,8881.19,2025-05-11
+TXN102427,Mixer Grinder,Home Appliances,Mumbai,3,3769.57,2026-08-20
+TXN102698,Air Fryer,Home Appliances,Delhi,4,6491.40,2025-07-27
+TXN100115,Air Fryer,Home Appliances,Mumbai,3,6327.29,2025-05-27
+TXN102519,Kurta Set,Clothing,Bengaluru,2,2505.77,2026-10-12
+TXN100329,Sofa Set,Furniture,Bengaluru,2,33548.53,2025-03-18
+TXN100673,Cotton Shirt,Clothing,Delhi,1,1249.77,2025-11-15
+TXN102692,Olive Oil 1L,Grocery,Delhi,7,796.18,2026-07-16
+TXN102564,Running Shoes,Clothing,Bengaluru,5,3444.45,2026-10-30
+TXN101714,Wireless Earbuds,Electronics,Chennai,2,3215.01,2026-03-17
+TXN102606,Kurta Set,Clothing,Hyderabad,5,2606.74,2025-10-01
+TXN101840,Gel Pen Box,Stationery,Mumbai,12,229.10,2025-02-28
+TXN102068,Kurta Set,Clothing,Pune,2,2483.77,2025-08-30
+TXN100629,Backpack,Stationery,Kolkata,1,1732.76,2025-08-30
+TXN101509,LED Monitor,Electronics,Delhi,3,12861.23,2026-08-31
+TXN101742,Air Fryer,Home Appliances,Delhi,2,6781.09,2025-02-25
+TXN100549,Laptop,Electronics,Delhi,2,52537.93,2025-04-27
+TXN100738,Green Tea Box,Grocery,Chennai,3,314.60,2026-08-10
+TXN101054,Backpack,Stationery,Chennai,4,1865.17,2026-01-27
+TXN102827,Olive Oil 1L,Grocery,Bengaluru,5,773.81,2026-02-08
+TXN102964,Bookshelf,Furniture,Chennai,3,8506.42,2026-07-22
+TXN102105,Denim Jeans,Clothing,Hyderabad,5,2098.94,2026-07-21
+TXN101756,Sofa Set,Furniture,Bengaluru,2,31152.71,2025-08-10
+TXN101894,Bookshelf,Furniture,Pune,1,8476.15,2026-08-05
+TXN101414,Running Shoes,Clothing,Chennai,1,3578.02,2026-03-09
+TXN100341,Basmati Rice 5kg,Grocery,Mumbai,1,629.57,2025-09-09
+TXN102979,Smartphone,Electronics,Chennai,2,21876.75,2025-05-22
+TXN101884,Study Table,Furniture,Delhi,2,5934.25,2026-03-22
+TXN101870,Notebook Pack,Stationery,Bengaluru,11,361.20,2025-07-25
+TXN100960,Green Tea Box,Grocery,Hyderabad,3,306.73,2026-04-01
+TXN100277,Mixer Grinder,Home Appliances,Pune,4,3728.42,2025-10-01
+TXN100887,Gel Pen Box,Stationery,Pune,two,210.78,2026-07-27
+TXN100812,Electric Kettle,Home Appliances,Kolkata,3,1468.97,2025-11-19
+TXN101062,Bluetooth Speaker,Electronics,Bengaluru,6,2924.31,2025-09-24
+TXN101143,Office Chair,Furniture,Mumbai,1,7481.87,2026-01-18
+TXN101857,Air Fryer,Home Appliances,Kolkata,3,6755.29,2026-09-28
+TXN100685,Running Shoes,Clothing,Hyderabad,6,3355.83,2025-07-13
+TXN102488,Notebook Pack,Stationery,Kolkata,7,338.12,2025-02-25
+TXN100210,Laptop,Electronics,Pune,2,57311.34,2025-06-29
+TXN102646,LED Monitor,Electronics,Chennai,3,11973.86,2025-05-12
+TXN101979,Olive Oil 1L,Grocery,Hyderabad,9,790.05,2025-02-28
+TXN102535,LED Monitor,Electronics,Kolkata,1,12786.84,2025-06-01
+TXN102293,Gel Pen Box,Stationery,Kolkata,14,229.65,2025-12-30
+TXN100722,Denim Jeans,Clothing,Delhi,4,2106.84,2025-02-17
+TXN100423,LED Monitor,Electronics,Pune,2,11938.98,2026-01-24
+TXN101596,Dark Chocolate Pack,Grocery,Hyderabad,4,254.33,2025-06-25
+TXN102106,Kurta Set,Clothing,Delhi,2,2709.45,2026-03-22
+TXN101252,Smart Watch,Electronics,Mumbai,2,8674.61,2025-09-10
+TXN101814,Winter Jacket,Clothing,Kolkata,1,4677.05,2025-12-04
+TXN101733,Mixer Grinder,Home Appliances,Chennai,1,3674.93,2026-03-21
+TXN102778,Smartphone,Electronics,Pune,1,22176.41,2025-11-23
+TXN101275,Basmati Rice 5kg,Grocery,Mumbai,6,651.61,2026-08-30
+TXN102722,Notebook Pack,Stationery,Chennai,4,347.10,2026-10-31
+TXN102233,Microwave Oven,Home Appliances,Chennai,1,9222.43,2025-03-18
+TXN100710,Notebook Pack,Stationery,Kolkata,13,336.46,2026-04-17
+TXN101220,Bookshelf,Furniture,Mumbai,1,8748.12,2025-09-14
+TXN101422,Sofa Set,Furniture,Mumbai,1,,2026-09-12
+TXN102331,Denim Jeans,Clothing,Delhi,4,2134.99,2025-02-16
+TXN102504,Winter Jacket,Clothing,Bengaluru,5,4575.58,2026-08-22
+TXN102396,Dark Chocolate Pack,Grocery,Chennai,12,248.76,2025-03-10
+TXN102571,Denim Jeans,Clothing,Hyderabad,2,2100.35,2026-06-08
+TXN101790,Almonds 1kg,Grocery,Delhi,10,907.83,2026-05-16
+TXN100558,Air Fryer,Home Appliances,Delhi,1,,2025-04-15
+TXN100017,Kurta Set,Clothing,Hyderabad,6,2592.05,2026-07-13
+TXN101653,Almonds 1kg,Grocery,Delhi,6,917.95,2026-09-13
+TXN100951,Smart Watch,Electronics,Chennai,2,8371.38,2026-06-22
+TXN101221,Green Tea Box,Grocery,Mumbai,3,305.39,2026-10-06
+TXN101076,Backpack,Stationery,,4,1760.29,2026-04-26
+TXN102267,Desk Organizer,Stationery,Delhi,4,630.79,2026-06-09
+TXN100523,Wireless Earbuds,Electronics,Pune,3,3261.78,2025-06-03
+TXN102148,LED Monitor,Electronics,Bengaluru,2,12629.53,2025-03-09
+TXN102173,Laptop,Electronics,Bengaluru,1,52298.69,2026-02-04
+TXN102524,Green Tea Box,Grocery,Mumbai,5,325.31,2026-02-26
+TXN100573,Desk Organizer,Stationery,Mumbai,7,637.91,2026-08-14
+TXN102837,Basmati Rice 5kg,Grocery,Kolkata,5,662.95,2025-04-04
+TXN101188,Sofa Set,Furniture,Kolkata,2,33183.50,2025-09-21
+TXN100667,Dark Chocolate Pack,Grocery,Bengaluru,10,257.47,2025-05-11
+TXN102575,Olive Oil 1L,Grocery,Delhi,8,779.15,2025-10-30
+TXN102129,Smartphone,Electronics,Delhi,2,20904.57,2026-02-28
+TXN100321,Vacuum Cleaner,Home Appliances,Chennai,4,8066.51,2025-02-13
+TXN101041,Green Tea Box,Grocery,Delhi,1,320.03,2025-06-09
+TXN102887,Desk Organizer,Stationery,Bengaluru,6,665.85,2025-11-19
+TXN102198,Gel Pen Box,Stationery,Pune,6,221.42,2026-06-02
+TXN100660,Desk Organizer,Stationery,Pune,7,653.28,2025-10-18
+TXN102602,Mixer Grinder,Home Appliances,Delhi,6,3798.49,2025-10-28
+TXN100902,Denim Jeans,Clothing,Mumbai,4,2127.58,2026-10-31
+TXN101724,Office Chair,Furniture,Bengaluru,2,7595.32,2026-09-01
+TXN102930,Wireless Earbuds,Electronics,Hyderabad,2,3213.45,2025-11-04
+TXN101586,Dark Chocolate Pack,Grocery,Chennai,4,257.92,2026-06-07
+TXN100717,Backpack,Stationery,Mumbai,4,1770.54,2026-01-07
+TXN100034,Desk Organizer,Stationery,Hyderabad,5,622.99,2025-06-13
+TXN102204,Gel Pen Box,Stationery,Bengaluru,8,226.53,2026-06-06
+TXN101149,Olive Oil 1L,Grocery,Kolkata,8,746.70,2026-03-14
+TXN101067,Desk Organizer,Stationery,Bengaluru,4,628.97,2026-02-11
+TXN102265,Bookshelf,Furniture,Bengaluru,1,9113.32,2026-05-20
+TXN102308,Cotton Shirt,Clothing,Kolkata,1,1194.22,2026-01-05
+TXN101315,Kurta Set,Clothing,Kolkata,2,2708.84,2025-05-06
+TXN101412,Olive Oil 1L,Grocery,Bengaluru,7,744.41,2025-12-26
+TXN100736,Backpack,Stationery,Hyderabad,4,1758.05,2025-05-28
+TXN100365,Almonds 1kg,Grocery,Hyderabad,,925.58,2026-09-01
+TXN101664,Green Tea Box,Grocery,Mumbai,10,320.35,2026-10-24
+TXN100978,Dark Chocolate Pack,Grocery,Delhi,8,251.30,2026-05-02
+TXN100767,Denim Jeans,Clothing,Delhi,1,2230.71,2026-06-15
+TXN102141,Study Table,Furniture,Delhi,4,6206.41,2025-08-24
+TXN102234,Smartphone,Electronics,Hyderabad,1,21570.70,2026-09-09
+TXN100668,Smartphone,Electronics,Pune,2,22766.49,2025-10-18
+TXN102431,Basmati Rice 5kg,Grocery,Hyderabad,5,645.76,2026-03-25
+TXN100796,Office Chair,Furniture,Bengaluru,2,7213.82,2026-08-29
+TXN102865,Olive Oil 1L,Grocery,Bengaluru,12,761.09,2026-09-11
+TXN102423,Bluetooth Speaker,Electronics,Bengaluru,5,2852.32,2025-12-21
+TXN102383,Notebook Pack,Stationery,Hyderabad,11,357.16,2025-07-09
+TXN102532,Notebook Pack,Stationery,Bengaluru,10,345.94,2026-09-17
+TXN101290,Laptop,Electronics,Bengaluru,2,52639.48,2025-04-20
+TXN101163,Smart Watch,Electronics,Bengaluru,3,8705.68,2026-06-25
+TXN102143,Sofa Set,Furniture,Chennai,1,32661.31,2026-04-26
+TXN100065,Winter Jacket,Clothing,Chennai,6,4855.27,2026-02-18
+TXN101754,Dark Chocolate Pack,Grocery,Delhi,2,252.96,2026-10-25
+TXN100293,Winter Jacket,Clothing,Pune,5,4583.62,2026-07-23
+TXN101888,Air Fryer,Home Appliances,Delhi,3,6582.05,2026-07-15
+TXN100427,Kurta Set,Clothing,Delhi,4,2651.73,2026-03-27
+TXN100657,Electric Kettle,Home Appliances,Delhi,1,1428.83,2026-02-24
+TXN101385,Green Tea Box,Grocery,Mumbai,6,309.56,2026-02-27
+TXN100782,Smartphone,Electronics,Bengaluru,1,21484.62,2025-04-27
+TXN100867,Dark Chocolate Pack,Grocery,Mumbai,-3,256.90,2025-11-13
+TXN101648,Wireless Earbuds,Electronics,Kolkata,2,3093.07,2025-02-16
+TXN101144,Gel Pen Box,Stationery,Mumbai,15,225.75,2025-04-06
+TXN101034,Office Chair,Furniture,Hyderabad,1,7141.18,2026-09-29
+TXN101375,Office Chair,Furniture,Hyderabad,1,7766.17,2025-05-26
+TXN102320,Air Fryer,Home Appliances,Hyderabad,3,6394.62,2026-01-07
+TXN100824,Sofa Set,Furniture,Mumbai,1,32843.40,2025-12-16
+TXN102744,Winter Jacket,Clothing,Chennai,3,4898.14,2025-10-07
+TXN100081,Kurta Set,Clothing,Bengaluru,6,2552.55,2025-01-12
+TXN100661,Basmati Rice 5kg,Grocery,Delhi,11,678.46,2025-09-19
+TXN101357,Electric Kettle,Home Appliances,Bengaluru,2,1450.88,2025-09-08
+TXN102629,Denim Jeans,Clothing,Kolkata,1,2235.84,2026-01-09
+TXN101536,Denim Jeans,Clothing,Hyderabad,1,2163.48,2025-02-26
+TXN102311,Gel Pen Box,Stationery,Kolkata,8,224.66,2025-05-24
+TXN102734,Microwave Oven,Home Appliances,Delhi,1,9133.99,2025-09-02
+TXN101770,Bluetooth Speaker,Electronics,Bengaluru,1,2780.60,2026-09-07
+TXN101027,Almonds 1kg,Grocery,Hyderabad,14,926.58,2025-11-04
+TXN101031,Smartphone,Electronics,Bengaluru,2,23086.46,2025-13-45
+TXN100132,Dark Chocolate Pack,Grocery,Delhi,15,245.68,2025-09-14
+TXN101456,Smartphone,Electronics,Mumbai,1,22697.90,2025-08-09
+TXN101531,Desk Organizer,Stationery,Bengaluru,9,618.02,2025-09-10
+TXN100414,Denim Jeans,Clothing,Mumbai,5,2205.28,2025-02-15
+TXN102655,Backpack,Stationery,Chennai,5,1860.95,2025-09-10
+TXN101598,Bluetooth Speaker,Electronics,Kolkata,4,2798.73,2025-02-17
+TXN102645,Electric Kettle,Home Appliances,Bengaluru,6,1413.15,2025-08-14
+TXN101491,Olive Oil 1L,Grocery,Mumbai,9,783.08,2025-10-25
+TXN102337,LED Monitor,Electronics,Chennai,1,13066.56,2026-10-01
+TXN100445,Gel Pen Box,Stationery,Chennai,5,216.24,2025-02-17
+TXN101105,LED Monitor,Electronics,Mumbai,4,13003.02,2025-12-20
+TXN101673,Denim Jeans,Clothing,Bengaluru,5,2297.11,2026-04-21
+TXN102511,Cotton Shirt,Clothing,Delhi,1,1176.59,2026-03-13
+TXN101983,Basmati Rice 5kg,Grocery,Bengaluru,5,641.59,2025-09-06
+TXN102376,Denim Jeans,Clothing,Delhi,6,2258.09,2026-04-04
+TXN102437,Notebook Pack,Stationery,Bengaluru,3,360.41,2025-01-29
+TXN100586,Gel Pen Box,Stationery,Chennai,2,218.99,2026-03-06
+TXN102425,Desk Organizer,Stationery,Delhi,2,625.10,2026-05-30
+TXN102993,Denim Jeans,Clothing,Pune,2,2136.47,2025-09-12
+TXN100653,Backpack,Stationery,Bengaluru,5,1862.63,2025-11-29
+TXN100551,Olive Oil 1L,Grocery,Mumbai,6,759.60,2026-07-25
+TXN102995,Dark Chocolate Pack,Grocery,Mumbai,10,249.21,2026-05-14
+TXN102151,Kurta Set,Clothing,Bengaluru,4,2621.32,2025-04-25
+TXN101786,Dark Chocolate Pack,Grocery,Mumbai,3,256.10,2026-05-24
+TXN102006,Bluetooth Speaker,Electronics,Chennai,6,2867.25,2025-01-30
+TXN102548,LED Monitor,Electronics,Delhi,1,13044.16,2026-09-09
+TXN101592,Bookshelf,Furniture,Pune,1,8683.03,2025-10-31
+TXN101640,Basmati Rice 5kg,Grocery,Bengaluru,13,633.58,2026-06-24
+TXN101033,Electric Kettle,Home Appliances,Chennai,1,1452.64,2026-09-08
+TXN101676,Desk Organizer,Stationery,,14,638.38,2025-06-24
+TXN102607,Green Tea Box,Grocery,Kolkata,9,327.25,2026-10-31
+TXN102100,Microwave Oven,Home Appliances,Mumbai,2,9881.18,2026-10-23
+TXN102786,Laptop,Electronics,Kolkata,2,56776.96,2025-03-27
+TXN100663,Sofa Set,Furniture,Mumbai,1,32378.20,2025-08-13
+TXN102150,Olive Oil 1L,Grocery,Hyderabad,6,808.72,2026-07-09
+TXN101222,Kurta Set,Clothing,Mumbai,6,2685.20,2026-04-29
+TXN100508,Electric Kettle,Home Appliances,Hyderabad,6,1368.49,2025-11-24
+TXN101121,Desk Organizer,Stationery,Mumbai,13,619.66,2025-11-24
+TXN102294,Bookshelf,Furniture,Hyderabad,1,8850.43,2025-09-14
+TXN101508,,Clothing,Delhi,6,2478.91,2026-07-07
+TXN100303,Microwave Oven,Home Appliances,Mumbai,4,9914.67,2026-05-16
+TXN100354,Dark Chocolate Pack,Grocery,Pune,11,247.57,2025-12-15
+TXN102873,Office Chair,Furniture,Hyderabad,4,7537.30,2025-11-28
+TXN102614,Cotton Shirt,Clothing,Delhi,5,1162.40,2026-03-26
+TXN100907,Gel Pen Box,Stationery,Hyderabad,8,219.22,2026-01-08
+TXN102075,Notebook Pack,Stationery,Chennai,4,337.10,2025-09-16
+TXN101872,Microwave Oven,Home Appliances,Mumbai,2,9593.23,2026-07-13
+TXN102213,Microwave Oven,Home Appliances,Bengaluru,1,9629.00,2025-04-10
+TXN102095,Air Fryer,Home Appliances,Chennai,2,6309.47,2025-02-11
+TXN101784,Denim Jeans,Clothing,Bengaluru,3,2136.02,2025-04-07
+TXN102184,Denim Jeans,Clothing,Hyderabad,3,2113.24,2026-01-04
+TXN102230,Sofa Set,Furniture,Mumbai,1,32401.72,2026-01-07
+TXN102974,Microwave Oven,Home Appliances,Bengaluru,1,9602.63,2026-05-20
+TXN100119,Office Chair,Furniture,Kolkata,2,7443.33,2026-10-26
+TXN101763,Microwave Oven,Home Appliances,Delhi,4,9244.24,2026-10-21
+TXN101911,Backpack,Stationery,Hyderabad,2,1854.78,2026-05-25
+TXN101124,Gel Pen Box,Stationery,Mumbai,11,212.30,2026-09-05
+TXN100054,Basmati Rice 5kg,Grocery,Kolkata,6,654.03,2026-08-10
+TXN100375,Bluetooth Speaker,Electronics,Delhi,4,2938.83,2026-08-17
+TXN102593,Winter Jacket,Clothing,Bengaluru,3,4800.76,2025-02-13
+TXN102159,Bookshelf,Furniture,Mumbai,1,9060.92,2026-05-14
+TXN102229,Kurta Set,Clothing,Bengaluru,1,2482.46,2026-02-25
+TXN102707,Air Fryer,Home Appliances,Delhi,3,6207.56,2025-07-11
+TXN100542,Vacuum Cleaner,Home Appliances,Chennai,1,7878.84,2026-08-02
+TXN100599,Winter Jacket,Clothing,Mumbai,3,4774.20,2026-07-19
+TXN101345,Green Tea Box,Grocery,Mumbai,9,N/A,2026-09-20
+TXN101830,Cotton Shirt,Clothing,Bengaluru,2,1146.02,2026-05-06
+TXN100191,Notebook Pack,Stationery,Hyderabad,2,363.98,2026-07-17
+TXN100728,Winter Jacket,Clothing,Hyderabad,1,4585.18,2025-12-15
+TXN100268,Smart Watch,Electronics,Hyderabad,4,8297.38,2025-11-04
+TXN101806,Olive Oil 1L,Grocery,Bengaluru,13,780.29,2026-10-10
+TXN102283,Smartphone,Electronics,Mumbai,2,21192.08,2025-05-19
+TXN101521,Winter Jacket,Clothing,Kolkata,4,4978.91,2026-08-04
+TXN100314,Study Table,Furniture,Chennai,2,6080.80,2026-03-18
+TXN102037,Notebook Pack,Stationery,Hyderabad,2,344.46,2025-11-15
+TXN101992,Backpack,Stationery,Kolkata,6,1715.38,2025-07-08
+TXN101954,Gel Pen Box,Stationery,Hyderabad,0,214.33,2026-07-27
+TXN101218,Dark Chocolate Pack,Grocery,Mumbai,13,259.81,2025-07-24
+TXN101187,Denim Jeans,Clothing,Delhi,5,2097.56,2026-07-27
+TXN101962,Olive Oil 1L,Grocery,Bengaluru,1,799.04,2025-12-03
+TXN102286,Green Tea Box,Grocery,Delhi,10,312.27,2026-05-25
+TXN100319,Denim Jeans,Clothing,Mumbai,2,2252.73,2025-07-11
+TXN101560,Laptop,Electronics,Mumbai,2,53247.19,2026-10-18
+TXN100855,Basmati Rice 5kg,Grocery,Delhi,3,650.49,2025-10-12
+TXN101148,Kurta Set,Clothing,Delhi,3,2539.91,2025-01-25
+TXN102192,Microwave Oven,Home Appliances,Delhi,1,9946.29,2025-08-06
+TXN101028,Gel Pen Box,Stationery,Mumbai,3,209.18,2025-02-16
+TXN100020,Gel Pen Box,Stationery,Delhi,1,212.30,2026-09-04
+TXN100697,Winter Jacket,Clothing,Mumbai,5,4678.90,2025-08-08
+TXN102610,Study Table,Furniture,Delhi,3,6317.95,2025-04-01
+TXN100212,Sofa Set,Furniture,Pune,2,30762.03,2025-05-11
+TXN100965,Basmati Rice 5kg,Grocery,Hyderabad,7,638.92,2026-10-13
+TXN101922,Winter Jacket,Clothing,Mumbai,1,4816.95,2026-10-22
+TXN100283,Bluetooth Speaker,Electronics,Delhi,2,2873.63,2025-10-30
+TXN101996,Kurta Set,Clothing,Hyderabad,3,2490.27,2025-12-01
+TXN103000,Cotton Shirt,Clothing,Delhi,4,1150.72,2025-09-20
+TXN102934,Denim Jeans,Clothing,Bengaluru,4,2205.32,2025-06-03
+TXN101702,Dark Chocolate Pack,Grocery,Mumbai,15,244.71,2026-05-09
+TXN102001,Laptop,Electronics,Bengaluru,2,55282.36,2025-05-19
+TXN100654,Mixer Grinder,Home Appliances,Mumbai,3,3747.33,2025-05-01
+TXN101890,Air Fryer,Home Appliances,Mumbai,2,6631.30,2026-07-01
+TXN102128,Smartphone,Electronics,Delhi,2,22781.77,2025-06-23
+TXN102554,Wireless Earbuds,Electronics,Delhi,3,3050.45,2025-07-13
+TXN102642,Sofa Set,Furniture,Mumbai,2,30717.45,2026-06-03
+TXN100163,Mixer Grinder,Home Appliances,Kolkata,4,3621.59,2025-05-29
+TXN102758,Bookshelf,Furniture,Mumbai,4,8695.63,2025-01-09
+TXN100261,Smart Watch,Electronics,Chennai,4,8624.91,2026-09-19
+TXN100282,Mixer Grinder,Home Appliances,Delhi,6,3785.56,2026-09-29
+TXN101486,Vacuum Cleaner,Home Appliances,Bengaluru,3,7420.29,2026-01-16
+TXN101901,Microwave Oven,Home Appliances,Hyderabad,4,9309.50,2025-04-24
+TXN100362,Laptop,Electronics,Pune,1,52331.58,2025-05-18
+TXN101588,LED Monitor,Electronics,Mumbai,3,13085.82,2026-08-16
+TXN101609,Backpack,Stationery,Kolkata,1,1808.79,2026-01-01
+TXN102619,Olive Oil 1L,Grocery,Pune,3,781.52,2026-03-03
+TXN100624,Dark Chocolate Pack,Grocery,Kolkata,14,255.77,2026-01-16
+TXN102876,Winter Jacket,Clothing,Bengaluru,6,4659.33,2026-08-18
+TXN100701,Basmati Rice 5kg,Grocery,Mumbai,12,631.48,2025-04-16
+TXN102404,Smart Watch,Electronics,Chennai,1,8584.82,2025-09-12
+TXN101919,Smartphone,Electronics,Delhi,1,-874.00,2025-03-01
+TXN100606,,Furniture,Chennai,1,6069.38,2025-02-18
+TXN100514,Dark Chocolate Pack,Grocery,Mumbai,3,255.71,2025-10-05
+TXN102965,Running Shoes,Clothing,Mumbai,4,3375.99,2025-01-24
+TXN102986,Backpack,Stationery,Delhi,6,1887.43,2025-04-17
+TXN100783,Winter Jacket,Clothing,Mumbai,6,4982.19,2025-06-27
+TXN102099,Air Fryer,Home Appliances,Bengaluru,1,6687.63,2025-10-08
+TXN101100,Backpack,Stationery,Kolkata,2,1839.91,2025-11-21
+TXN100726,Mixer Grinder,Home Appliances,Chennai,5,3982.06,2026-09-25
+TXN101167,Bluetooth Speaker,Electronics,Pune,3,2710.53,2026-01-29
+TXN100813,Air Fryer,Home Appliances,Delhi,3,6373.98,2025-11-28
+TXN100077,Olive Oil 1L,Grocery,Kolkata,13,752.52,2025-01-24
+TXN100299,Sofa Set,Furniture,Bengaluru,1,32493.33,2026-07-08
+TXN100026,Wireless Earbuds,Electronics,Chennai,4,3158.44,2025-07-19
+TXN100008,Desk Organizer,Stationery,Chennai,12,655.03,2025-01-26
+TXN100135,Cotton Shirt,Clothing,Kolkata,4,1176.49,2026-08-19
+TXN100801,Green Tea Box,Grocery,Delhi,3,306.29,2025-05-31
+TXN102093,Denim Jeans,Clothing,Chennai,,2207.61,2026-03-11
+TXN101485,Sofa Set,Furniture,Hyderabad,1,33464.54,2026-08-30
+TXN102088,Air Fryer,Home Appliances,Bengaluru,3,6557.78,2026-04-04
+TXN102696,Dark Chocolate Pack,Grocery,Delhi,7,245.17,2026-10-24
+TXN101440,Wireless Earbuds,Electronics,Hyderabad,3,3250.76,2026-01-23
+TXN102047,Notebook Pack,Stationery,Mumbai,15,359.94,2025-05-22
+TXN101972,Denim Jeans,Clothing,Mumbai,1,2140.55,2026-05-26
+TXN100431,Basmati Rice 5kg,Grocery,Kolkata,2,652.07,2026-08-29
+TXN102242,Electric Kettle,Home Appliances,Kolkata,2,1419.98,2026-09-16
+TXN102683,Winter Jacket,Clothing,Bengaluru,2,5038.20,2025-06-27
+TXN101924,Green Tea Box,Grocery,Mumbai,8,322.82,2025-09-16
+TXN102572,Winter Jacket,Clothing,Mumbai,2,4679.27,2026-04-13
+TXN101202,Microwave Oven,Home Appliances,Delhi,1,9856.51,2025-08-09
+TXN101874,Mixer Grinder,Home Appliances,Chennai,4,3617.35,2025-07-28
+TXN101198,Bluetooth Speaker,Electronics,Kolkata,1,2661.12,2025-12-21
+TXN102354,Mixer Grinder,Home Appliances,Delhi,1,3962.55,2026-02-04
+TXN102080,Air Fryer,Home Appliances,Mumbai,3,6532.16,2025-09-25
+TXN102763,Vacuum Cleaner,Home Appliances,Hyderabad,4,7751.73,2026-08-11
+TXN101299,Basmati Rice 5kg,Grocery,Mumbai,2,659.58,2026-07-15
+TXN100585,Study Table,Furniture,Hyderabad,3,6320.60,2025-07-25
+TXN102989,Microwave Oven,Home Appliances,Mumbai,4,9464.02,2025-10-12
+TXN100571,Microwave Oven,Home Appliances,Bengaluru,1,9467.91,2026-04-11
+TXN100211,Study Table,Furniture,Bengaluru,1,6040.45,2026-04-28
+TXN100363,Study Table,Furniture,Hyderabad,2,6281.43,2025-01-28
+TXN101732,Sofa Set,Furniture,Delhi,1,32043.55,2025-05-04
+TXN100781,Air Fryer,Home Appliances,Delhi,1,6313.19,2026-05-22
+TXN102189,Smart Watch,Electronics,Mumbai,3,8413.21,2025-09-15
+TXN101387,Smart Watch,Electronics,Hyderabad,2,8848.41,2026-01-03
+TXN101638,Green Tea Box,Grocery,Bengaluru,7,329.69,2026-06-26
+TXN101562,Sofa Set,Furniture,Pune,2,32564.52,2025-10-27
+TXN102829,Smartphone,Electronics,Hyderabad,1,22081.58,2026-04-05
+TXN100252,Basmati Rice 5kg,Grocery,Pune,2,644.18,2026-10-11
+TXN100518,Gel Pen Box,Stationery,Delhi,6,221.68,2026-06-09
+TXN100862,Mixer Grinder,Home Appliances,Pune,5,3722.21,2025-08-16
+TXN101965,Mixer Grinder,Home Appliances,Pune,3,3938.82,2025-07-26
+TXN101040,Winter Jacket,Clothing,Mumbai,3,4851.22,2025-11-28
+TXN102749,Wireless Earbuds,Electronics,Mumbai,1,3081.43,2026-08-25
+TXN101053,Microwave Oven,Home Appliances,Pune,3,9160.36,2025-12-24
+TXN102560,Desk Organizer,Stationery,Mumbai,13,678.79,2025-12-08
+TXN101141,Olive Oil 1L,Grocery,Kolkata,6,776.26,2025-01-01
+TXN101772,Laptop,Electronics,Chennai,1,57377.48,2025-08-16
+TXN100579,Laptop,Electronics,Pune,2,53663.22,2025-04-08
+TXN100969,Wireless Earbuds,Electronics,Hyderabad,4,-681.00,2025-07-29
+TXN101843,Office Chair,Furniture,Chennai,3,7335.26,2025-01-25
+TXN100424,Bookshelf,Furniture,Pune,2,8603.34,2025-09-30
+TXN101978,LED Monitor,Electronics,Mumbai,4,12880.49,2025-08-01
+TXN100956,Smartphone,Electronics,Mumbai,1,21184.14,2026-05-24
+TXN102894,Office Chair,Furniture,Delhi,3,7468.77,2026-01-23
+TXN100045,Mixer Grinder,Home Appliances,Bengaluru,6,3943.57,2025-05-13
+TXN102096,Kurta Set,Clothing,Pune,1,2498.39,2026-07-31
+TXN102708,Office Chair,Furniture,Bengaluru,-2,7269.24,2026-04-09
+TXN101556,Olive Oil 1L,Grocery,Chennai,9,805.08,2026-09-03
+TXN102579,Green Tea Box,Grocery,Kolkata,7,325.27,2026-02-17
+TXN102929,Olive Oil 1L,Grocery,Delhi,2,801.04,2026-05-22
+TXN102699,Running Shoes,Clothing,Mumbai,3,3588.00,2026-09-20
+TXN100199,Smartphone,Electronics,Mumbai,2,22122.94,2026-03-28
+TXN102661,Running Shoes,Clothing,Mumbai,2,3578.04,2026-02-18
+TXN102375,Notebook Pack,Stationery,Delhi,3,347.10,2026-08-09
+TXN101380,Notebook Pack,Stationery,Pune,4,350.29,2026-06-06
+TXN102624,Smartphone,Electronics,Hyderabad,2,22173.56,2025-01-03
+TXN100047,LED Monitor,Electronics,Chennai,2,12362.46,2026-03-12
+TXN101630,Sofa Set,Furniture,Mumbai,1,30509.43,2025-11-05
+TXN101434,Laptop,Electronics,Kolkata,2,52566.46,2026-06-13
+TXN102218,Cotton Shirt,Clothing,Delhi,6,1255.43,2025-10-20
+TXN100224,Olive Oil 1L,Grocery,Hyderabad,6,808.52,2026-04-09
+TXN100016,Bluetooth Speaker,Electronics,Bengaluru,2,2897.90,2025-05-05
+TXN100384,Laptop,Electronics,Hyderabad,2,53645.40,2025-04-21
+TXN100948,Smart Watch,Electronics,Delhi,4,8665.99,2026-04-28
+TXN101988,Notebook Pack,Stationery,Pune,8,342.78,2025-08-24
+TXN100098,Kurta Set,Clothing,Bengaluru,4,2562.47,2026-07-05
+TXN101744,Green Tea Box,Grocery,Kolkata,7,320.95,2025-10-10
+TXN102650,Wireless Earbuds,Electronics,Delhi,6,3188.03,2025-05-10
+TXN100929,Smartphone,Electronics,Delhi,2,21352.25,2025-09-26
+TXN102627,Office Chair,Furniture,Mumbai,4,7143.64,2026-09-16
+TXN102166,Backpack,Stationery,Delhi,4,1751.41,2026-07-31
+TXN101206,Olive Oil 1L,Grocery,Delhi,8,780.89,2026-04-24
+TXN102176,Mixer Grinder,Home Appliances,Chennai,1,3974.94,2026-10-07
+TXN100270,Smartphone,Electronics,Mumbai,1,21009.40,2026-01-11
+TXN100991,Mixer Grinder,Home Appliances,Hyderabad,6,3762.77,2025-09-16
+TXN100892,Mixer Grinder,Home Appliances,Delhi,3,3741.64,2026-10-22
+TXN100093,Notebook Pack,Stationery,Chennai,3,366.28,2025-04-18
+TXN101338,Bluetooth Speaker,Electronics,Kolkata,2,2805.26,2025-08-25
+TXN101478,Laptop,Electronics,Bengaluru,2,56651.59,2026-08-08
+TXN102152,LED Monitor,Electronics,Delhi,3,12152.25,2025-10-07
+TXN101317,Laptop,Electronics,Pune,2,53957.57,2026-05-05
+TXN100496,Green Tea Box,Grocery,Bengaluru,9,321.48,2026-05-21
+TXN101344,Cotton Shirt,Clothing,Delhi,2,1228.07,2025-02-01
+TXN100600,Vacuum Cleaner,Home Appliances,Chennai,1,7797.68,2026-07-18
+TXN101361,Desk Organizer,Stationery,Hyderabad,8,654.37,2026-01-29
+TXN102782,Dark Chocolate Pack,Grocery,Mumbai,11,260.31,2025-05-13
+TXN100055,Notebook Pack,Stationery,Bengaluru,2,354.23,2025-10-15
+TXN101677,Bookshelf,Furniture,Hyderabad,2,8427.03,2025-03-07
+TXN102289,Laptop,Electronics,Mumbai,1,54558.31,2026-04-17
+TXN102032,Electric Kettle,Home Appliances,Mumbai,1,1460.90,2026-04-28
+TXN101488,Basmati Rice 5kg,Grocery,Bengaluru,3,625.34,2026-04-05
+TXN101606,Running Shoes,Clothing,Bengaluru,2,3598.99,2025-09-18
+TXN101868,Study Table,Furniture,Hyderabad,1,6452.37,2025-02-28
+TXN101156,Office Chair,Furniture,Kolkata,2,7810.48,2026-01-01
+TXN101118,Air Fryer,Home Appliances,Pune,3,6382.36,2026-04-23
+TXN101779,Electric Kettle,Home Appliances,Chennai,1,1365.92,2026-04-09
+TXN100052,Microwave Oven,Home Appliances,Mumbai,1,9859.69,2026-10-24
+TXN102136,Electric Kettle,Home Appliances,Bengaluru,2,1415.87,2025-07-24
+TXN101575,Backpack,Stationery,Kolkata,2,1811.49,2025-09-02
+TXN100018,Air Fryer,Home Appliances,Chennai,3,6531.30,2026-10-25
+TXN100758,Vacuum Cleaner,Home Appliances,Mumbai,2,7476.25,00-00-0000
+TXN101605,Sofa Set,Furniture,Chennai,1,33338.12,2025-07-19
+TXN101856,LED Monitor,Electronics,Chennai,3,12157.25,2026-09-16
+TXN102149,Running Shoes,Clothing,Hyderabad,6,3585.82,2026-09-11
+TXN100572,Study Table,Furniture,Bengaluru,1,6007.29,2025-10-24
+TXN101812,Backpack,Stationery,Chennai,5,1761.82,2025-09-29
+TXN100494,Green Tea Box,Grocery,Bengaluru,12,315.91,2025-10-26
+TXN102232,Mixer Grinder,Home Appliances,Chennai,4,0.00,2025-04-12
+TXN100814,Microwave Oven,Home Appliances,Mumbai,2,9032.21,2025-11-05
+TXN101768,Kurta Set,Clothing,Bengaluru,5,2562.01,2026-03-29
+TXN101795,Smart Watch,Electronics,Bengaluru,3,8911.35,2026-10-08
+TXN101729,Dark Chocolate Pack,Grocery,Mumbai,7,244.71,2025-07-08
+TXN102447,Backpack,Stationery,Delhi,5,1731.64,2025-03-24
+TXN102167,Electric Kettle,Home Appliances,Delhi,1,1400.36,2025-01-21
+TXN102809,Bluetooth Speaker,Electronics,Hyderabad,5,2895.76,2025-03-17
+TXN102245,Dark Chocolate Pack,Grocery,Bengaluru,2,242.62,2025-07-18
+TXN100099,LED Monitor,Electronics,Hyderabad,1,12099.53,2026-07-07
+TXN102943,Olive Oil 1L,Grocery,Delhi,15,750.14,2026-04-20
+TXN101987,Notebook Pack,Stationery,Kolkata,5,361.36,2026-09-12
+TXN101099,Dark Chocolate Pack,Grocery,Chennai,12,244.31,2026-03-11
+TXN102746,Laptop,Electronics,Delhi,2,54747.02,2026-04-02
+TXN101465,LED Monitor,Electronics,Delhi,1,12936.30,2026-04-16
+TXN102890,Microwave Oven,Home Appliances,Bengaluru,2,9645.01,2025-12-23
+TXN100434,Running Shoes,Clothing,Mumbai,2,3487.93,2025-04-02
+TXN102092,Winter Jacket,Clothing,Delhi,1,4970.02,2026-02-24
+TXN101990,Running Shoes,Clothing,Hyderabad,3,3452.68,2026-04-07
+TXN102235,Running Shoes,Clothing,Chennai,1,3350.14,2026-10-02
+TXN100239,Cotton Shirt,Clothing,Pune,6,1151.82,2025-08-29
+TXN100584,Green Tea Box,Grocery,Chennai,8,304.69,2026-05-30
+TXN102014,Winter Jacket,Clothing,Bengaluru,4,4764.30,2025-10-09
+TXN102334,Bookshelf,Furniture,Mumbai,4,8511.56,2025-05-24
+TXN100350,LED Monitor,Electronics,Delhi,1,12793.42,2025-07-14
+TXN100048,Denim Jeans,Clothing,Bengaluru,1,2174.30,2025-07-11
+TXN101343,Vacuum Cleaner,Home Appliances,Mumbai,4,7887.43,2026-05-21
+TXN101276,Electric Kettle,Home Appliances,Delhi,2,1360.55,2025-12-03
+TXN100964,Smart Watch,Electronics,Bengaluru,4,8531.18,2025-10-19
+TXN100249,Study Table,Furniture,Bengaluru,2,6153.26,2025-12-25
+TXN102174,Smartphone,Electronics,Pune,two,23076.79,2025-06-28
+TXN101794,Cotton Shirt,Clothing,Mumbai,3,1216.52,2026-04-16
+TXN101851,Gel Pen Box,Stationery,Bengaluru,12,209.45,2025-03-03
+TXN101161,LED Monitor,Electronics,Bengaluru,4,11894.32,2026-08-04
+TXN102901,Olive Oil 1L,Grocery,Delhi,3,791.19,2025-11-13
+TXN101203,Office Chair,Furniture,Chennai,2,7800.54,2025-08-16
+TXN101796,Electric Kettle,Home Appliances,Bengaluru,4,1441.24,2025-09-15
+TXN102559,Sofa Set,Furniture,Chennai,1,30431.77,2026-07-14
+TXN100027,Bookshelf,Furniture,Kolkata,2,8755.47,2025-01-15
+TXN101468,Gel Pen Box,Stationery,Mumbai,6,211.94,2026-10-26
+TXN102674,LED Monitor,Electronics,Kolkata,3,12060.42,2026-09-03
+TXN100387,Gel Pen Box,Stationery,Mumbai,6,230.51,2025-05-01
+TXN101260,Almonds 1kg,Grocery,Bengaluru,6,861.59,2026-09-04
+TXN101232,Basmati Rice 5kg,Grocery,Mumbai,14,660.14,2025-11-29
+TXN101505,Denim Jeans,Clothing,Bengaluru,1,2194.86,2025-05-22
+TXN101251,Study Table,Furniture,Kolkata,1,5998.25,2025-11-22
+TXN100401,Olive Oil 1L,Grocery,Bengaluru,5,805.75,2026-04-24
+TXN101012,Bluetooth Speaker,Electronics,Mumbai,1,2782.65,2026-03-08
+TXN102022,Electric Kettle,Home Appliances,Delhi,2,1384.86,2026-06-22
+TXN100761,LED Monitor,Electronics,Chennai,3,12401.07,2026-05-15
+TXN101209,Backpack,Stationery,Delhi,1,1871.66,2025-01-06
+TXN101471,Olive Oil 1L,Grocery,Chennai,14,797.23,2026-05-12
+TXN100118,Office Chair,Furniture,Bengaluru,1,7634.38,2026-05-22
+TXN100510,Kurta Set,Clothing,Bengaluru,2,2575.08,2026-05-08
+TXN101512,Winter Jacket,Clothing,Mumbai,6,4790.13,2025-11-29
+TXN101571,Wireless Earbuds,Electronics,Chennai,2,3091.63,2025-06-18
+TXN100208,Laptop,Electronics,Chennai,1,52885.70,2025-09-08
+TXN102436,Basmati Rice 5kg,Grocery,Mumbai,10,651.02,2025-07-24
+TXN100166,Desk Organizer,Stationery,Delhi,6,649.23,2025-05-22
+TXN101831,Green Tea Box,Grocery,Mumbai,10,332.25,2026-02-04
+TXN101821,Kurta Set,Clothing,Mumbai,6,2614.71,2025-06-20
+TXN100511,Sofa Set,Furniture,Hyderabad,2,31945.53,2025-11-11
+TXN102885,Air Fryer,Home Appliances,Hyderabad,3,6805.28,2025-03-22
+TXN101799,Kurta Set,Clothing,Mumbai,1,2643.30,2025-10-01
+TXN101159,Air Fryer,Home Appliances,Delhi,4,6793.00,2025-07-25
+TXN101731,Microwave Oven,Home Appliances,Delhi,1,9428.03,2026-10-05
+TXN100874,Dark Chocolate Pack,Grocery,Hyderabad,14,256.28,2026-10-17
+TXN101595,Laptop,Electronics,Mumbai,1,52353.35,2026-01-22
+TXN100546,Sofa Set,Furniture,Hyderabad,2,30691.88,2025-07-15
+TXN102004,LED Monitor,Electronics,Hyderabad,1,12969.05,2026-09-18
+TXN100611,Office Chair,Furniture,Bengaluru,1,7463.98,2026-06-02
+TXN101932,Desk Organizer,Stationery,Hyderabad,12,663.96,2025-02-24
+TXN101591,Desk Organizer,Stationery,Hyderabad,12,618.84,2026-09-29
+TXN101539,Winter Jacket,Clothing,Bengaluru,6,4901.11,2025-08-10
+TXN101356,Cotton Shirt,Clothing,Chennai,6,1175.46,2025-11-05
+TXN101115,Running Shoes,Clothing,Kolkata,2,3441.15,2025-01-01
+TXN101748,Denim Jeans,Clothing,Delhi,6,2254.19,2025-11-22
+TXN101524,LED Monitor,Electronics,Chennai,3,12161.58,2025-09-03
+TXN102720,Green Tea Box,Grocery,Hyderabad,5,319.92,2025-07-08
+TXN100884,Wireless Earbuds,Electronics,Chennai,3,3280.57,2026-04-30
+TXN100309,Olive Oil 1L,Grocery,Mumbai,15,791.35,2025-12-31
+TXN102525,Electric Kettle,Home Appliances,Mumbai,3,1349.29,2025-09-28
+TXN102586,LED Monitor,Electronics,Pune,4,12453.59,2026-04-25
+TXN102909,Cotton Shirt,Clothing,Mumbai,6,1173.50,2025-10-03
+TXN100092,Vacuum Cleaner,Home Appliances,Chennai,4,7706.85,2026-06-13
+TXN100858,Cotton Shirt,Clothing,Chennai,1,1160.39,2025-07-28
+TXN101789,Smart Watch,Electronics,Pune,3,8807.15,2026-01-03
+TXN101802,Denim Jeans,Clothing,Delhi,1,2091.44,2026-10-07
+TXN102497,Running Shoes,Clothing,Pune,3,3515.11,2025-05-21
+TXN101150,Kurta Set,Clothing,Kolkata,6,2584.00,2025-02-26
+TXN102591,Cotton Shirt,Clothing,Bengaluru,4,1249.05,2025-06-16
+TXN100295,Kurta Set,Clothing,Pune,3,2509.48,2026-04-11
+TXN101227,Dark Chocolate Pack,Grocery,Bengaluru,5,261.62,2025-02-21
+TXN101753,Bluetooth Speaker,Electronics,Kolkata,1,2810.15,2026-05-28
+TXN100267,Backpack,Stationery,Hyderabad,5,1885.61,2025-02-25
+TXN101942,Kurta Set,Clothing,Delhi,5,2557.84,2025-02-07
+TXN102711,Denim Jeans,Clothing,Pune,3,2171.72,2025-05-04
+TXN100650,Electric Kettle,Home Appliances,Pune,6,,2025-04-17
+TXN102896,LED Monitor,Electronics,Delhi,4,12417.67,2026-02-09
+TXN101936,Microwave Oven,Home Appliances,Delhi,4,9265.89,2025-04-16
+TXN100141,Cotton Shirt,Clothing,Kolkata,6,1152.76,2026-09-16
+TXN100988,Bookshelf,Furniture,Delhi,1,9160.69,2025-04-08
+TXN102618,Running Shoes,Clothing,Bengaluru,4,3630.77,2025-02-01
+TXN101077,Smart Watch,Electronics,Bengaluru,1,8172.14,2025-03-01
+TXN101500,Study Table,Furniture,Kolkata,4,6348.59,2026-07-07
+TXN102071,Almonds 1kg,Grocery,Hyderabad,10,908.81,2026-06-03
+TXN102537,Electric Kettle,Home Appliances,Mumbai,1,1375.08,2025-08-27
+TXN102998,Mixer Grinder,Home Appliances,Chennai,4,3947.81,2026-07-19
+TXN102067,Smart Watch,Electronics,Bengaluru,3,8877.28,2025-08-24
+TXN101285,Desk Organizer,Stationery,Delhi,4,672.70,2025-01-13
+TXN101245,Smartphone,Electronics,Delhi,1,22158.04,2025-03-31
+TXN101998,Vacuum Cleaner,Home Appliances,Delhi,1,7743.63,2026-09-25
+TXN100060,Cotton Shirt,Clothing,Delhi,5,1240.49,2025-10-26
+TXN102307,Smartphone,Electronics,Hyderabad,1,22148.19,2026-10-15
+TXN100613,Office Chair,Furniture,Kolkata,3,7646.14,2025-05-11
+TXN101559,Gel Pen Box,Stationery,Bengaluru,3,216.07,2026-04-19
+TXN100578,Green Tea Box,Grocery,Pune,7,325.95,2025-07-13
+TXN101417,Olive Oil 1L,Grocery,Pune,8,811.87,2025-06-12
+TXN100391,Olive Oil 1L,Grocery,Hyderabad,2,805.44,2026-01-19
+TXN102457,Winter Jacket,Clothing,Pune,5,4704.85,2025-08-18
+TXN101896,Desk Organizer,Stationery,Chennai,5,678.41,2025-12-30
+TXN102097,Notebook Pack,Stationery,Chennai,12,353.58,2025-08-05
+TXN100197,Running Shoes,Clothing,Bengaluru,4,3612.07,2026-07-09
+TXN102601,Backpack,Stationery,Hyderabad,6,1781.68,2025-10-13
+TXN101507,Notebook Pack,Stationery,Mumbai,14,367.14,2025-09-24
+TXN101683,Air Fryer,Home Appliances,Chennai,4,6554.19,2025-10-29
+TXN101056,Smartphone,Electronics,Hyderabad,1,21657.81,2025-03-06
+TXN100554,Mixer Grinder,Home Appliances,Mumbai,1,3826.26,2026-07-05
+TXN102738,Winter Jacket,Clothing,Kolkata,6,4595.45,2025-12-29
+TXN100448,Mixer Grinder,Home Appliances,Hyderabad,1,3913.86,2026-01-17
+TXN102446,Notebook Pack,Stationery,Hyderabad,11,332.52,2025-10-03
+TXN101652,Olive Oil 1L,Grocery,Chennai,10,764.18,2026-01-31
+TXN102521,Smartphone,Electronics,Delhi,2,21444.39,2025-11-21
+TXN102449,Winter Jacket,Clothing,Pune,5,4801.03,2025-04-02
+TXN100370,Olive Oil 1L,Grocery,Chennai,15,799.07,2025-07-19
+TXN100516,Running Shoes,Clothing,Hyderabad,3,3385.54,2025-06-13
+TXN100780,Office Chair,Furniture,Mumbai,1,7398.08,2026-04-22
+TXN100315,Vacuum Cleaner,Home Appliances,Bengaluru,4,7843.84,2025-07-25
+TXN102362,Denim Jeans,Clothing,Delhi,5,2134.86,2025-05-25
+TXN100298,Vacuum Cleaner,Home Appliances,Delhi,1,8132.25,2025-10-26
+TXN102653,LED Monitor,Electronics,Delhi,3,12679.39,2026-05-15
+TXN101369,Bluetooth Speaker,Electronics,Mumbai,3,2778.44,2026-05-15
+TXN102045,Gel Pen Box,Stationery,Delhi,7,229.97,2026-10-31
+TXN101069,Kurta Set,Clothing,Delhi,5,2651.68,2025-04-30
+TXN101425,Mixer Grinder,Home Appliances,Kolkata,5,3744.42,2026-08-15
+TXN102321,Gel Pen Box,Stationery,Delhi,1,230.08,2025-03-04
+TXN102046,Green Tea Box,Grocery,Delhi,2,332.62,2026-06-21
+TXN102069,Olive Oil 1L,Grocery,Delhi,9,788.97,2026-05-05
+TXN102761,Dark Chocolate Pack,Grocery,Hyderabad,1,262.02,2025-10-25
+TXN100609,Office Chair,Furniture,Chennai,1,7422.79,2025-05-18
+TXN102675,Bookshelf,Furniture,Kolkata,4,9020.45,2025-09-06
+TXN101155,Mixer Grinder,Home Appliances,Chennai,6,3900.92,2025-08-30
+TXN102690,Smartphone,Electronics,Bengaluru,2,22658.85,2026-07-26
+TXN102369,Smart Watch,Electronics,Delhi,4,8293.50,2025-05-21
+TXN101175,Almonds 1kg,Grocery,Bengaluru,12,876.29,2026-09-20
+TXN100241,Sofa Set,Furniture,Delhi,1,31874.97,2026-02-28
+TXN101216,Bluetooth Speaker,Electronics,Delhi,6,2822.19,2025-08-26
+TXN102273,Gel Pen Box,Stationery,Bengaluru,13,215.64,2026-08-10
+TXN100876,Bluetooth Speaker,Electronics,Pune,1,2704.58,2025-05-12
+TXN101032,Notebook Pack,Stationery,Mumbai,2,351.42,2026-07-10
+TXN101336,Almonds 1kg,Grocery,Chennai,3,868.54,2025-12-13
+TXN102622,Kurta Set,Clothing,Hyderabad,3,2513.04,2026-01-04
+TXN100538,Backpack,Stationery,Hyderabad,6,1850.93,2026-03-11
+TXN100028,Wireless Earbuds,Electronics,Mumbai,5,3214.91,2025-03-27
+TXN100452,Green Tea Box,Grocery,Mumbai,1,306.25,2025-04-28
+TXN102451,LED Monitor,Electronics,Hyderabad,4,11968.48,2025-10-18
+TXN101088,Sofa Set,Furniture,Bengaluru,1,31813.29,2025-05-02
+TXN101035,Vacuum Cleaner,Home Appliances,Pune,2,7957.35,2025-08-21
+TXN101769,Smart Watch,Electronics,Chennai,3,8111.41,2026-07-03
+TXN101122,Electric Kettle,Home Appliances,Bengaluru,2,1440.60,2025-08-19
+TXN100231,Vacuum Cleaner,Home Appliances,Hyderabad,3,8058.71,2025-12-26
+TXN101578,Backpack,Stationery,Delhi,5,1784.82,2026-10-03
+TXN101146,Wireless Earbuds,Electronics,Chennai,2,3096.03,2025-07-28
+TXN100785,Backpack,Stationery,Delhi,2,1862.62,2025-06-24
+TXN102064,Almonds 1kg,Grocery,Chennai,13,915.34,2025-01-09
+TXN100291,Kurta Set,Clothing,Bengaluru,2,2518.79,2025-07-02
+TXN102773,Kurta Set,Clothing,Pune,4,2643.84,2026-10-26
+TXN100536,Air Fryer,Home Appliances,Chennai,1,6512.63,2026-06-19
+TXN100831,Vacuum Cleaner,Home Appliances,Bengaluru,4,8104.37,2025-04-03
+TXN101258,Cotton Shirt,Clothing,Delhi,1,1179.72,2026-02-25
+TXN102188,Smartphone,Electronics,Mumbai,2,21889.92,2026-01-14
+TXN101340,Vacuum Cleaner,Home Appliances,Mumbai,3,7862.92,2025-07-13
+TXN100615,Kurta Set,Clothing,Delhi,2,2665.27,2025-03-28
+TXN100972,Green Tea Box,Grocery,Delhi,12,326.83,2025-04-28
+TXN102510,Denim Jeans,Clothing,Mumbai,5,2291.81,2025-04-27
+TXN100323,Smartphone,Electronics,Delhi,2,21639.51,2025-03-10
+TXN100526,LED Monitor,Electronics,Bengaluru,3,12551.46,2026-01-03
+TXN102197,Mixer Grinder,Home Appliances,Chennai,4,3868.33,2025-08-12
+TXN102408,Study Table,Furniture,Pune,3,6382.90,2025-06-12
+TXN100582,Electric Kettle,Home Appliances,Delhi,6,1434.11,2026-10-18
+TXN100537,LED Monitor,Electronics,Delhi,3,12136.17,2025-12-15
+TXN102680,Basmati Rice 5kg,Grocery,Bengaluru,13,632.68,2026-08-01
+TXN101406,Bluetooth Speaker,Electronics,Pune,5,2789.09,2026-05-06
+TXN100937,Running Shoes,Clothing,Delhi,3,3449.99,2026-02-21
+TXN100598,Desk Organizer,Stationery,Mumbai,5,640.78,2026-10-20
+TXN102458,Microwave Oven,Home Appliances,Delhi,3,9443.66,2025-03-22
+TXN101068,Study Table,Furniture,Chennai,3,6178.80,2026-05-27
+TXN100151,Dark Chocolate Pack,Grocery,Kolkata,1,245.02,2026-06-11
+TXN101984,Study Table,Furniture,Hyderabad,4,5944.64,2025-09-03
+TXN100881,Winter Jacket,Clothing,Delhi,3,4701.03,2025-04-28
+TXN100632,Basmati Rice 5kg,Grocery,Kolkata,4,630.60,2025-03-11
+TXN102386,Electric Kettle,Home Appliances,Delhi,3,1386.43,2025-12-15
+TXN101727,Basmati Rice 5kg,Grocery,Kolkata,4,633.08,2025-05-26
+TXN101639,Microwave Oven,Home Appliances,Kolkata,4,9123.36,2025-06-18
+TXN101377,LED Monitor,Electronics,Chennai,4,12818.03,2025-01-26
+TXN101703,Almonds 1kg,Grocery,Bengaluru,14,896.11,2025-02-13
+TXN101293,,Clothing,Mumbai,4,4688.04,2026-05-25
+TXN101326,Almonds 1kg,Grocery,Mumbai,11,880.19,2026-05-30
+TXN102062,Electric Kettle,Home Appliances,Hyderabad,6,1460.77,2025-12-27
+TXN102910,Air Fryer,Home Appliances,Delhi,1,6365.83,2026-01-31
+TXN100694,Microwave Oven,Home Appliances,Pune,1,9711.91,2026-05-26
+TXN100707,Backpack,Stationery,Delhi,3,1762.33,2025-06-04
+TXN100940,Vacuum Cleaner,Home Appliances,Bengaluru,2,7834.28,2026-10-08
+TXN102676,Mixer Grinder,Home Appliances,Delhi,2,3778.46,2025-08-07
+TXN102406,Air Fryer,Home Appliances,Hyderabad,4,6731.84,2025-12-15
+TXN100150,Sofa Set,Furniture,Mumbai,1,31724.54,2026-09-30
+TXN102366,Kurta Set,Clothing,Mumbai,1,2700.19,2026-01-29
+TXN100450,Study Table,Furniture,Kolkata,4,6207.15,2025-03-15
+TXN101302,Wireless Earbuds,Electronics,Chennai,6,3180.75,2025-10-01
+TXN101885,Mixer Grinder,Home Appliances,Mumbai,2,3988.17,2025-01-09
+TXN101912,Cotton Shirt,Clothing,Mumbai,1,1224.09,2025-05-05
+TXN102625,Denim Jeans,Clothing,Kolkata,2,2179.71,2025-10-14
+TXN102033,Smartphone,Electronics,Delhi,2,21763.23,2026-03-17
+TXN102576,Running Shoes,Clothing,Bengaluru,1,3579.00,2025-12-19
+TXN102056,Laptop,Electronics,Bengaluru,1,56893.03,2025-04-03
+TXN101436,Winter Jacket,Clothing,Delhi,1,4856.57,2025-08-18
+TXN102108,Air Fryer,Home Appliances,Pune,2,6529.10,2026-01-24
+TXN101360,Vacuum Cleaner,Home Appliances,Hyderabad,3,7494.30,2025-03-24
+TXN102207,Backpack,Stationery,Chennai,5,1859.02,2025-11-24
+TXN101291,Mixer Grinder,Home Appliances,Delhi,2,3906.80,2026-06-26
+TXN101147,Sofa Set,Furniture,Chennai,2,33367.29,2025-06-21
+TXN102287,LED Monitor,Electronics,Hyderabad,2,12373.59,2025-05-31
+TXN101914,Olive Oil 1L,Grocery,Bengaluru,14,752.52,2026-05-06
+TXN100238,Mixer Grinder,Home Appliances,Bengaluru,4,3838.57,2026-10-14
+TXN102221,Air Fryer,Home Appliances,Pune,3,6263.35,2026-05-07
+TXN100256,Winter Jacket,Clothing,Delhi,4,4699.27,2025-09-24
+TXN101861,Bluetooth Speaker,Electronics,Mumbai,6,2791.43,2026-02-25
+TXN100085,Electric Kettle,Home Appliances,Kolkata,3,1380.28,2026-10-15
+TXN100338,Vacuum Cleaner,Home Appliances,Bengaluru,4,7760.13,2026-06-26
+TXN101238,Air Fryer,Home Appliances,Kolkata,3,6452.11,2025-12-02
+TXN100810,Laptop,Electronics,Hyderabad,1,55816.77,2025-06-03
+TXN102759,Microwave Oven,Home Appliances,Delhi,3,9477.81,2026-10-27
+TXN100455,Dark Chocolate Pack,,Delhi,11,243.68,2026-10-10
+TXN100114,Air Fryer,Home Appliances,Delhi,1,6383.02,2026-04-01
+TXN102847,Notebook Pack,Stationery,Chennai,14,350.12,2025-01-18
+TXN101237,Smartphone,Electronics,Chennai,1,22824.15,2026-03-18
+TXN102390,Green Tea Box,Grocery,Delhi,1,310.42,2026-07-12
+TXN101469,Almonds 1kg,Grocery,Delhi,14,927.90,2025-05-23
+TXN102077,Green Tea Box,Grocery,Delhi,3,314.23,2026-08-06
+TXN102326,Wireless Earbuds,Electronics,Bengaluru,1,3332.02,2026-10-18
+TXN101364,Air Fryer,Home Appliances,Delhi,2,6673.05,2025-12-20
+TXN101583,Microwave Oven,Home Appliances,Delhi,1,-588.00,2026-08-02
+TXN102302,Bluetooth Speaker,Electronics,Delhi,4,2814.72,2026-02-02
+TXN102310,Office Chair,Furniture,Chennai,3,7760.81,2026-09-11
+TXN102381,,Home Appliances,Delhi,4,8163.98,2026-04-27
+TXN102807,Kurta Set,Clothing,Bengaluru,5,2550.94,2025-04-19
+TXN101999,Green Tea Box,Grocery,Chennai,5,306.48,2026-08-22
+TXN101437,Gel Pen Box,Stationery,Mumbai,11,225.02,2026-02-03
+TXN101997,Winter Jacket,Clothing,Chennai,3,4918.88,2025-07-13
+TXN101642,Smart Watch,Electronics,Bengaluru,3,8810.11,2025-11-17
+TXN102185,Bluetooth Speaker,Electronics,Kolkata,2,2727.69,2025-04-04
+TXN100041,Winter Jacket,Clothing,Hyderabad,2,4843.81,2025-07-31
+TXN102796,Bluetooth Speaker,Electronics,Bengaluru,1,2890.23,2026-01-25
+TXN100063,Smartphone,Electronics,Mumbai,1,21581.82,2025-04-07
+TXN100643,Smart Watch,Electronics,Mumbai,4,8634.99,2025-06-27
+TXN102036,LED Monitor,Electronics,Delhi,1,12034.57,2026-04-11
+TXN100351,Mixer Grinder,Home Appliances,Bengaluru,2,3986.17,2025-04-14
+TXN100928,Almonds 1kg,Grocery,Bengaluru,3,888.13,2025-10-23
+TXN101793,Running Shoes,Clothing,Mumbai,3,3508.29,2026-07-10
+TXN100216,Microwave Oven,Home Appliances,Kolkata,4,9794.22,2026-01-30
+TXN102605,Desk Organizer,Stationery,Pune,8,630.66,2026-06-08
+TXN100039,Laptop,Electronics,Bengaluru,2,56005.37,2026-04-06
+TXN102747,Mixer Grinder,Home Appliances,Pune,5,3721.29,2025-01-09
+TXN100395,Almonds 1kg,Grocery,Bengaluru,1,881.02,2025-01-13
+TXN101645,Dark Chocolate Pack,Grocery,Chennai,3,256.42,2026-01-07
+TXN101411,Denim Jeans,Clothing,Mumbai,4,2285.92,2026-06-01
+TXN102392,Green Tea Box,Grocery,Chennai,7,310.14,2025-11-02
+TXN100635,Smartphone,Electronics,Pune,1,21081.67,2026-10-04
+TXN100201,Mixer Grinder,Home Appliances,Bengaluru,3,-204.00,2026-10-24
+TXN101956,Bluetooth Speaker,Electronics,Delhi,6,2885.35,2026-05-05
+TXN100090,Denim Jeans,Clothing,Hyderabad,2,2247.24,2025-04-14
+TXN100112,Green Tea Box,Grocery,Kolkata,10,316.21,2025-06-08
+TXN100936,Notebook Pack,Stationery,Hyderabad,14,335.75,2025-09-23
+TXN100389,Gel Pen Box,Stationery,Mumbai,9,230.69,2025-10-23
+TXN101439,Basmati Rice 5kg,Grocery,Kolkata,11,657.44,2026-03-16
+TXN100626,Smartphone,Electronics,Hyderabad,1,22010.39,2025-02-15
+TXN100980,Mixer Grinder,Home Appliances,Chennai,2,3699.52,2025-06-02
+TXN102409,Almonds 1kg,Grocery,Pune,6,912.11,2026-03-18
+TXN100779,Desk Organizer,Stationery,Pune,9,644.21,2025-03-29
+TXN100531,Cotton Shirt,Clothing,Delhi,1,1257.41,2026-10-05
+TXN100504,Study Table,Furniture,Delhi,4,6253.82,2025-01-31
+TXN102570,Running Shoes,Clothing,Mumbai,1,3514.91,2026-02-17
+TXN101780,Almonds 1kg,Grocery,Hyderabad,1,927.12,2025-04-26
+TXN101398,Study Table,Furniture,Mumbai,1,5972.63,2026-07-09
+TXN102250,Running Shoes,Clothing,Chennai,6,3392.96,2025-11-19
+TXN100035,Bluetooth Speaker,Electronics,Hyderabad,5,2745.68,2026-02-26
+TXN102172,Winter Jacket,Clothing,Chennai,3,4740.31,2025-07-19
+TXN101734,Green Tea Box,Grocery,Bengaluru,9,312.44,2025-09-06
+TXN102238,Air Fryer,Home Appliances,Hyderabad,3,6462.15,2026-09-17
+TXN100164,Kurta Set,Clothing,Kolkata,6,2675.26,2025-10-22
+TXN100419,Cotton Shirt,Clothing,Chennai,4,1188.91,2025-01-23
+TXN101883,Laptop,Electronics,Mumbai,1,52321.07,2026-10-23
+TXN101941,Winter Jacket,Clothing,Hyderabad,2,4826.79,2025-04-26
+TXN101721,Almonds 1kg,Grocery,Chennai,12,935.09,2025-02-06
+TXN101808,Office Chair,Furniture,Delhi,4,7581.71,2025-05-24
+TXN100478,Vacuum Cleaner,Home Appliances,Hyderabad,3,7468.54,2026-03-18
+TXN102395,Study Table,Furniture,Delhi,3,6151.13,2026-01-12
+TXN101048,Green Tea Box,Grocery,Bengaluru,4,323.21,2025-01-29
+TXN101985,Notebook Pack,Stationery,Bengaluru,10,351.46,2026-01-09
+TXN100170,Basmati Rice 5kg,Grocery,Bengaluru,13,651.65,2026-06-28
+TXN100683,LED Monitor,Electronics,Mumbai,3,12910.94,2026-08-13
+TXN101072,Kurta Set,Clothing,Delhi,6,2620.99,2026-08-05
+TXN100122,Kurta Set,Clothing,Chennai,4,2691.35,2026-05-10
+TXN100901,Desk Organizer,Stationery,Kolkata,13,648.70,2025-09-11
+TXN100893,Backpack,Stationery,Bengaluru,1,1847.38,2026-04-19
+TXN101193,Sofa Set,Furniture,Delhi,2,32217.66,2025-08-14
+TXN100909,Bookshelf,Furniture,Kolkata,1,9209.83,2025-02-13
+TXN102468,Almonds 1kg,Grocery,Kolkata,5,887.03,2025-07-06
+TXN102368,Smartphone,Electronics,Mumbai,2,21667.34,2026-04-17
+TXN100888,Wireless Earbuds,Electronics,Pune,1,3350.12,2026-02-11
+TXN100271,Backpack,Stationery,Pune,5,1792.10,2026-09-20
+TXN102951,Bluetooth Speaker,Electronics,Kolkata,5,2849.81,2025-03-31
+TXN100583,Vacuum Cleaner,Home Appliances,Chennai,3,7579.18,2025-04-16
+TXN101549,Almonds 1kg,Grocery,Pune,11,894.82,2025-01-24
+TXN101322,Wireless Earbuds,Electronics,Mumbai,5,3245.67,2025-03-12
+TXN101493,Study Table,Furniture,Mumbai,3,6007.00,2026-01-04
+TXN101574,Denim Jeans,Clothing,Mumbai,1,2173.06,2026-08-24
+TXN101277,Bluetooth Speaker,Electronics,Mumbai,5,2929.25,2025-05-31
+TXN102824,Mixer Grinder,Home Appliances,Pune,5,3745.17,2026-08-11
+TXN100664,Bookshelf,Furniture,Pune,3,8553.94,2026-08-28
+TXN100521,Backpack,Stationery,Hyderabad,3,1723.19,2025-12-01
+TXN101448,Laptop,Electronics,Mumbai,1,52679.60,2025-05-27
+TXN101889,Microwave Oven,Home Appliances,Hyderabad,3,9071.79,2026-03-12
+TXN101289,Air Fryer,Home Appliances,Mumbai,3,6444.82,2025-12-18
+TXN102344,Microwave Oven,Home Appliances,Kolkata,2,9758.81,2026-05-29
+TXN101059,Cotton Shirt,Clothing,Hyderabad,1,1179.62,2026-01-09
+TXN102275,Green Tea Box,Grocery,Bengaluru,8,330.04,2025-11-07
+TXN100420,Laptop,Electronics,Mumbai,1,53169.19,2025-01-13
+TXN100837,Sofa Set,Furniture,Hyderabad,1,32450.24,2026-03-17
+TXN100311,Mixer Grinder,Home Appliances,Delhi,2,3784.86,2025-01-10
+TXN101902,Air Fryer,Home Appliances,Mumbai,1,6246.20,2026-04-25
+TXN102789,Notebook Pack,Stationery,Chennai,12,355.91,2025-02-07
+TXN100483,Bookshelf,Furniture,Bengaluru,1,8809.82,2026-04-03
+TXN101010,Smart Watch,Electronics,Hyderabad,1,8415.00,2026-07-11
+TXN100290,Denim Jeans,Clothing,Delhi,1,2175.88,2026-08-26
+TXN100265,Olive Oil 1L,Grocery,Hyderabad,13,760.58,2026-05-07
+TXN100036,Olive Oil 1L,Grocery,Hyderabad,9,803.94,2026-01-21
+TXN102240,Olive Oil 1L,Grocery,Bengaluru,5,798.55,2025-08-31
+TXN101490,Electric Kettle,Home Appliances,Delhi,6,1362.81,2026-10-17
+TXN102035,Smartphone,Electronics,Pune,2,22028.90,2026-02-04
+TXN100245,Denim Jeans,Clothing,Hyderabad,4,2255.79,2025-05-15
+TXN102130,LED Monitor,Electronics,Hyderabad,1,12757.38,2026-05-14
+TXN100805,Smart Watch,Electronics,Mumbai,2,8593.94,2026-01-19
+TXN101093,Smartphone,Electronics,Hyderabad,-2,23037.05,2025-12-14
+TXN100013,Dark Chocolate Pack,Grocery,Bengaluru,13,238.13,2025-08-18
+TXN100432,Running Shoes,Clothing,Mumbai,2,3400.76,2025-03-16
+TXN100173,Notebook Pack,Stationery,Chennai,10,366.08,2026-09-21
+TXN100672,Bluetooth Speaker,Electronics,Mumbai,2,2839.81,2026-02-14
+TXN100392,Notebook Pack,Stationery,Mumbai,2,364.15,2025-05-14
+TXN101584,Desk Organizer,Stationery,Bengaluru,6,653.76,2026-07-26
+TXN100056,Denim Jeans,Clothing,Hyderabad,6,2137.18,2025-10-29
+TXN101565,Cotton Shirt,Clothing,Chennai,1,1162.77,2026-06-04
+TXN101168,Backpack,Stationery,Delhi,4,1822.24,2025-09-14
+TXN100171,Smart Watch,Electronics,Hyderabad,3,8106.65,2026-08-28
+TXN102701,Basmati Rice 5kg,Grocery,Bengaluru,7,651.13,2026-02-20
+TXN101433,Vacuum Cleaner,Home Appliances,Delhi,1,8183.95,2026-04-07
+TXN100281,Vacuum Cleaner,Home Appliances,Hyderabad,1,8031.08,2026-03-17
+TXN102042,Wireless Earbuds,Electronics,Hyderabad,3,3234.52,2026-06-15
+TXN102501,Smart Watch,Electronics,Chennai,2,8580.80,2026-08-10
+TXN100806,Bookshelf,Furniture,Bengaluru,1,8822.74,2026-04-19
+TXN100895,Gel Pen Box,Stationery,Chennai,15,218.35,2025-05-20
+TXN102987,Olive Oil 1L,Grocery,Hyderabad,15,773.56,2025-03-23
+TXN101736,Almonds 1kg,Grocery,Delhi,14,879.70,2026-09-23
+TXN100053,Electric Kettle,Home Appliances,Bengaluru,6,1355.54,2025-01-28
+TXN101219,Notebook Pack,Stationery,Bengaluru,4,361.44,2026-08-20
+TXN101428,Denim Jeans,Clothing,Hyderabad,5,2185.30,2026-06-29
+TXN102272,Bookshelf,Furniture,Kolkata,4,9003.95,2025-08-17
+TXN101461,Kurta Set,Clothing,Delhi,2,2486.69,2025-08-05
+TXN100117,Kurta Set,Clothing,Bengaluru,1,2612.93,2025-12-04
+TXN102818,Bluetooth Speaker,Electronics,Kolkata,6,2880.15,2025-11-13
+TXN101352,Office Chair,Furniture,Kolkata,4,7769.21,2025-01-24
+TXN101008,Smart Watch,Electronics,Mumbai,3,8200.91,2026-02-13
+TXN100339,Study Table,Furniture,Hyderabad,4,6489.15,2026-02-14
+TXN102266,Smartphone,Electronics,Hyderabad,2,22812.75,2026-05-18
+TXN102567,Mixer Grinder,Home Appliances,Mumbai,4,3912.89,2025-02-20
+TXN100396,Basmati Rice 5kg,Grocery,Delhi,3,636.10,2026-02-01
+TXN101235,Wireless Earbuds,Electronics,Mumbai,5,3330.44,2026-04-19
+TXN102743,Gel Pen Box,Stationery,Chennai,2,228.93,2025-02-12
+TXN102490,Olive Oil 1L,Grocery,Hyderabad,14,770.53,2026-06-23
+TXN101891,Olive Oil 1L,Grocery,Kolkata,5,746.95,2026-04-09
+TXN102941,Office Chair,Furniture,Mumbai,1,7465.02,2025-12-08
+TXN102924,Office Chair,Furniture,Bengaluru,1,7282.30,2026-08-06
+TXN102762,Air Fryer,Home Appliances,Kolkata,4,6296.53,2025-08-23
+TXN102686,Air Fryer,Home Appliances,Kolkata,4,6781.49,2026-06-14
+TXN100097,Mixer Grinder,Home Appliances,Pune,6,3613.59,2026-09-13
+TXN101178,Mixer Grinder,Home Appliances,Bengaluru,4,3711.01,2026-10-22
+TXN102714,Basmati Rice 5kg,Grocery,Pune,8,668.06,2025-04-26
+TXN101601,Electric Kettle,Home Appliances,Delhi,1,1374.46,2025-01-11
+TXN101614,Office Chair,Furniture,Delhi,1,7415.00,2025-05-27
+TXN102539,Air Fryer,Home Appliances,Pune,2,6569.43,2025-02-16
+TXN102700,Running Shoes,Clothing,Hyderabad,6,3647.99,2026-06-08
+TXN100411,Denim Jeans,Clothing,Delhi,2,2271.82,2026-02-03
+TXN100242,Smart Watch,Electronics,Chennai,2,8818.05,2026-07-22
+TXN100734,Electric Kettle,Home Appliances,Pune,6,1388.69,2025-02-02
+TXN100999,Dark Chocolate Pack,Grocery,Bengaluru,1,252.09,2025-07-06
+TXN102767,Office Chair,Furniture,Delhi,4,7515.60,2025-01-28
+TXN102726,Kurta Set,Clothing,Mumbai,2,2683.60,2025-10-25
+TXN101450,Backpack,Stationery,Hyderabad,3,1739.81,2025-06-02
+TXN102415,Gel Pen Box,Stationery,Bengaluru,5,224.07,2026-06-09
+TXN100853,Microwave Oven,Home Appliances,Kolkata,2,9046.95,2026-03-25
+TXN102801,Notebook Pack,Stationery,Mumbai,1,353.25,2025-03-05
+TXN102161,Mixer Grinder,Home Appliances,Hyderabad,6,3692.64,2026-09-14
+TXN102790,Smartphone,Electronics,Mumbai,1,23073.39,2026-03-12
+TXN101003,Cotton Shirt,Clothing,Hyderabad,2,1141.88,2025-01-14
+TXN101348,Winter Jacket,Clothing,Bengaluru,3,5020.75,2026-06-20
+TXN100500,Smartphone,Electronics,Kolkata,1,20928.76,2026-08-04
+TXN100404,Basmati Rice 5kg,Grocery,Pune,1,654.60,2025-02-19
+TXN100131,Office Chair,Furniture,Chennai,3,7385.56,2026-09-14
+TXN101024,Electric Kettle,Home Appliances,Delhi,3,1449.99,2026-04-10
+TXN102079,Wireless Earbuds,Electronics,Mumbai,2,3260.33,2026-05-28
+TXN102868,Cotton Shirt,Clothing,Mumbai,1,1253.56,2025-08-07
+TXN101455,Green Tea Box,Grocery,Delhi,6,334.05,2025-10-05
+TXN102463,Office Chair,Furniture,Delhi,3,7214.88,2025-02-11
+TXN100137,Office Chair,Furniture,Bengaluru,3,7860.77,2026-09-24
+TXN100507,Mixer Grinder,Home Appliances,Mumbai,1,3972.62,2025-10-15
+TXN100243,Backpack,Stationery,Bengaluru,5,1742.60,2025-03-30
+TXN101116,Gel Pen Box,Stationery,Chennai,6,209.08,2025-11-27
+TXN102869,,Grocery,Hyderabad,1,671.33,2025-08-26
+TXN101538,Smart Watch,Electronics,Chennai,4,8573.89,2025-10-19
+TXN100640,Wireless Earbuds,Electronics,Delhi,3,3182.70,2025-03-07
+TXN100352,Cotton Shirt,Clothing,Bengaluru,3,1206.97,2025-05-03
+TXN100473,Office Chair,Furniture,Mumbai,3,7617.44,2025-09-10
+TXN101687,Sofa Set,Furniture,Bengaluru,2,32623.35,2026-03-27
+TXN100251,Air Fryer,Home Appliances,Hyderabad,4,6685.83,2025-08-20
+TXN102512,Almonds 1kg,Grocery,Mumbai,6,915.09,2026-07-30
+TXN100545,Desk Organizer,Stationery,Pune,9,623.14,2025-02-16
+TXN100634,Backpack,Stationery,Delhi,4,1781.70,2025-01-17
+TXN100961,Cotton Shirt,Clothing,Chennai,4,1243.26,2025-03-10
+TXN102985,Sofa Set,Furniture,Delhi,2,31341.34,2026-07-01
+TXN100289,Denim Jeans,Clothing,Delhi,2,2127.58,2025-07-18
+TXN102578,Winter Jacket,Clothing,Bengaluru,3,4655.67,2025-03-25
+TXN102114,Notebook Pack,Stationery,Hyderabad,1,358.28,2026-07-01
+TXN102912,Green Tea Box,Grocery,Bengaluru,,323.84,2025-07-18
+TXN102341,Winter Jacket,Clothing,Hyderabad,4,4805.69,2026-06-06
+TXN102223,Almonds 1kg,Grocery,Delhi,9,925.21,2025-05-29
+TXN100870,Notebook Pack,Stationery,Kolkata,14,359.15,2026-10-22
+TXN101137,Dark Chocolate Pack,Grocery,Pune,10,261.07,2025-03-13
+TXN102496,Sofa Set,Furniture,Bengaluru,2,30815.72,2026-05-10
+TXN102039,Study Table,Furniture,Delhi,2,6226.18,2026-02-14
+TXN100697,Winter Jacket,Clothing,Mumbai,5,4678.90,2025-08-08
+TXN100570,Desk Organizer,Stationery,Delhi,8,656.15,2026-06-08
+TXN102009,Electric Kettle,Home Appliances,Bengaluru,5,1394.33,2025-09-22
+TXN102336,Olive Oil 1L,Grocery,Delhi,6,756.48,2025-09-21
+TXN100506,LED Monitor,Electronics,Pune,2,12799.61,2026-06-28
+TXN101930,Cotton Shirt,Clothing,Chennai,4,1165.26,2026-10-15
+TXN100116,Denim Jeans,Clothing,Hyderabad,3,2154.56,2026-04-15
+TXN100451,Winter Jacket,Clothing,Delhi,6,4933.60,2026-09-29
+TXN101362,Wireless Earbuds,Electronics,Delhi,1,3343.88,2026-03-02
+TXN102840,Olive Oil 1L,Grocery,Hyderabad,10,816.57,2026-03-19
+TXN101599,Office Chair,Furniture,Delhi,4,7849.58,2026-08-31
+TXN100072,Winter Jacket,Clothing,Mumbai,1,4620.33,2025-12-29
+TXN102730,Kurta Set,Clothing,Hyderabad,1,2516.12,2025-05-20
+TXN100675,Bluetooth Speaker,Electronics,Delhi,4,2893.93,2025-01-24
+TXN102121,Office Chair,Furniture,Bengaluru,4,7351.50,2026-07-11
+TXN102303,Almonds 1kg,Grocery,Pune,4,942.11,2025-11-16
+TXN102086,Smart Watch,Electronics,Bengaluru,1,8505.71,2026-05-16
+TXN100087,Vacuum Cleaner,Home Appliances,Mumbai,4,7529.95,2025-01-06
+TXN100139,Electric Kettle,Home Appliances,Chennai,3,1355.36,2026-07-30
+TXN102920,Air Fryer,Home Appliances,Mumbai,1,6299.81,2025-09-30
+TXN101668,Olive Oil 1L,Grocery,Delhi,2,804.78,2026-10-03
+TXN102162,Electric Kettle,Home Appliances,Mumbai,2,1371.06,2026-05-09
+TXN101402,Office Chair,Furniture,Hyderabad,4,7414.54,2025-09-08
+TXN100808,Gel Pen Box,Stationery,Mumbai,13,230.05,2025-12-16
+TXN100651,Laptop,Electronics,Pune,1,57174.92,2025-12-07
+TXN102060,Notebook Pack,Stationery,Chennai,3,345.24,2026-07-26
+TXN100639,Bluetooth Speaker,Electronics,Delhi,1,2798.12,2025-02-18
+TXN100440,Mixer Grinder,Home Appliances,Bengaluru,4,3875.02,2025-08-11
+TXN100619,Winter Jacket,Clothing,Chennai,3,4744.92,2025-04-13
+TXN101158,Olive Oil 1L,Grocery,Delhi,10,788.46,2025-05-07
+TXN101152,Running Shoes,Clothing,Kolkata,3,3344.00,2025-03-08
+TXN100703,Smartphone,Electronics,Mumbai,2,23050.48,2025-02-06
+TXN102938,Smart Watch,Electronics,Kolkata,4,8540.27,2026-03-25
+TXN101281,Bluetooth Speaker,Electronics,Mumbai,2,2668.58,2025-10-29
+TXN102076,Bluetooth Speaker,Electronics,Pune,2,2782.55,2026-10-25
+TXN100433,Bluetooth Speaker,Electronics,Hyderabad,6,2770.91,2026-03-03
+TXN102832,Basmati Rice 5kg,Grocery,Bengaluru,2,659.93,2026-03-16
+TXN100656,Green Tea Box,Grocery,Bengaluru,12,308.48,2026-10-11
+TXN100152,Basmati Rice 5kg,Grocery,Kolkata,2,647.77,2026-02-21
+TXN102271,Air Fryer,Home Appliances,Hyderabad,2,6806.63,2025-09-29
+TXN101011,Air Fryer,Home Appliances,Pune,4,6325.35,2025-10-08
+TXN100003,Sofa Set,Furniture,Hyderabad,2,31167.79,2026-09-21
+TXN101555,Notebook Pack,Stationery,Delhi,9,345.98,2026-10-25
+TXN100012,Olive Oil 1L,Grocery,Pune,5,806.87,2026-08-01
+TXN101092,Running Shoes,Clothing,Mumbai,2,3606.09,2026-09-25
+TXN100669,Bookshelf,Furniture,Hyderabad,1,9219.27,2025-01-24
+TXN102936,Wireless Earbuds,Electronics,Mumbai,1,3346.88,2026-05-28
+TXN100254,Backpack,Stationery,Chennai,5,1765.94,2026-09-12
+TXN101351,Almonds 1kg,Grocery,Chennai,15,910.18,2025-11-19
+TXN102895,Denim Jeans,Clothing,Bengaluru,1,2128.14,2025-01-03
+TXN102489,Smartphone,Electronics,Chennai,1,21884.80,2026-06-05
+TXN101550,Green Tea Box,Grocery,Pune,1,317.87,2025-06-28
+TXN101862,Denim Jeans,Clothing,Hyderabad,4,2160.34,2026-03-11
+TXN102453,Microwave Oven,Home Appliances,Mumbai,4,9685.38,2026-08-23
+TXN102360,Green Tea Box,Grocery,Bengaluru,9,328.29,2025-07-03
+TXN101702,Dark Chocolate Pack,Grocery,Mumbai,15,244.71,2026-05-09
+TXN101506,Kurta Set,Clothing,Hyderabad,3,2633.92,2025-08-31
+TXN102429,Smart Watch,Electronics,Delhi,4,8126.88,2025-08-09
+TXN102247,Cotton Shirt,Clothing,Hyderabad,4,1178.31,2025-12-27
+TXN102373,Microwave Oven,Home Appliances,Pune,1,9938.77,2025-08-21
+TXN101284,Sofa Set,Furniture,Delhi,2,30932.46,2026-06-21
+TXN100185,Laptop,Electronics,Delhi,1,57492.49,2025-05-06
+TXN100379,Green Tea Box,Grocery,Mumbai,15,327.02,2025-03-14
+TXN100850,Mixer Grinder,Home Appliances,Pune,6,3763.67,2026-04-10
+TXN102830,Dark Chocolate Pack,Grocery,Mumbai,9,246.11,2025-06-11
+TXN102709,Wireless Earbuds,Electronics,Delhi,4,3159.02,2026-04-12
+TXN100482,Gel Pen Box,Stationery,Chennai,14,227.07,2025-10-10
+TXN102750,Desk Organizer,Stationery,Chennai,4,661.41,2026-08-23
+TXN102224,LED Monitor,Electronics,Delhi,3,13077.45,2026-09-22
+TXN102339,Backpack,Stationery,Mumbai,2,1845.45,2026-10-25
+TXN101993,Air Fryer,Home Appliances,Hyderabad,1,6617.08,2025-03-02
+TXN100834,Basmati Rice 5kg,Grocery,Delhi,7,650.12,2026-05-23
+TXN102509,Vacuum Cleaner,Home Appliances,Chennai,1,8035.74,2025-12-10
+TXN102195,Smartphone,Electronics,Bengaluru,2,22084.09,2025-11-27
+TXN102361,Laptop,Electronics,Mumbai,1,57359.59,2026-09-07
+TXN101311,,Electronics,Chennai,2,56854.75,2025-04-12
+TXN101081,Study Table,Furniture,Delhi,4,6313.93,2025-03-25
+TXN102638,Electric Kettle,Home Appliances,Mumbai,3,1368.27,2025-04-18
+TXN100755,Running Shoes,Clothing,Bengaluru,4,3483.62,2026-06-06
+TXN101395,Electric Kettle,Home Appliances,Hyderabad,1,1428.02,2025-04-12
+TXN100192,Office Chair,Furniture,Mumbai,4,7755.67,2026-06-12
+TXN102400,Study Table,Furniture,Kolkata,2,6159.19,2025-05-05
+TXN100524,Laptop,Electronics,Hyderabad,2,55743.09,2026-02-09
+TXN101324,Vacuum Cleaner,Home Appliances,Chennai,2,7802.69,2025-04-05
+TXN102672,Basmati Rice 5kg,Grocery,Mumbai,9,620.14,2025-11-25
+TXN102384,LED Monitor,Electronics,Hyderabad,3,12994.38,2025-11-23
+TXN101603,Office Chair,Furniture,Kolkata,4,7493.72,2025-06-20
+TXN102350,Wireless Earbuds,Electronics,Kolkata,1,3134.67,2025-12-24
+TXN102557,Office Chair,Furniture,Delhi,2,7614.75,2026-03-10
+TXN100849,Kurta Set,Clothing,Mumbai,4,2637.50,2025-09-13
+TXN100460,Vacuum Cleaner,Home Appliances,Chennai,3,7604.70,2025-03-19
+TXN100797,Kurta Set,Clothing,Hyderabad,3,2470.99,2025-08-04
+TXN102877,LED Monitor,Electronics,Pune,1,12169.22,2025-01-30
+TXN101379,Air Fryer,Home Appliances,Bengaluru,1,6325.14,2025-08-18
+TXN101057,Backpack,Stationery,Bengaluru,6,1881.13,2025-04-18
+TXN102065,LED Monitor,Electronics,Mumbai,1,13082.52,2025-12-10
+TXN102090,Denim Jeans,Clothing,Bengaluru,1,2244.26,2025-06-04
+TXN101963,Smart Watch,Electronics,Mumbai,2,8702.49,2026-02-13
+TXN100950,Microwave Oven,Home Appliances,Mumbai,4,9594.19,2025-12-24
+TXN101576,Bookshelf,Furniture,Chennai,2,8532.80,2026-02-27
+TXN101669,Olive Oil 1L,Grocery,Mumbai,4,751.72,2026-01-10
+TXN100287,Mixer Grinder,Home Appliances,Delhi,1,3725.38,2026-07-30
+TXN101038,Sofa Set,Furniture,Mumbai,2,32150.29,2026-04-21
+TXN100398,Bluetooth Speaker,Electronics,Hyderabad,4,2735.31,2025-03-14
+TXN101052,Sofa Set,Furniture,Bengaluru,2,31910.39,2026-06-13
+TXN100872,LED Monitor,Electronics,Bengaluru,1,12527.28,2026-02-19
+TXN101355,Denim Jeans,Clothing,Chennai,3,2161.14,2026-06-23
+TXN100145,Basmati Rice 5kg,Grocery,Pune,7,652.13,2026-07-07
+TXN101353,Air Fryer,Home Appliances,Bengaluru,3,6669.33,2025-09-25
+TXN101530,LED Monitor,Electronics,Delhi,3,12063.35,2026-10-25
+TXN100955,Study Table,Furniture,Hyderabad,3,6314.71,2026-09-30
+TXN101288,Gel Pen Box,Stationery,Chennai,7,209.67,2026-09-19
+TXN100195,,Home Appliances,Mumbai,5,3855.61,2026-04-28
+TXN101435,Basmati Rice 5kg,Grocery,Mumbai,3,679.37,2025-10-12
+TXN100258,Basmati Rice 5kg,Grocery,Hyderabad,5,679.42,2025-11-15
+TXN102244,Denim Jeans,Clothing,Hyderabad,5,2134.96,2026-10-11
+TXN101837,Bookshelf,Furniture,Delhi,1,8457.40,2025-09-14
+TXN101404,Winter Jacket,Clothing,Delhi,3,4741.56,2025-04-28
+TXN102430,Microwave Oven,Home Appliances,Kolkata,3,9305.65,2025-09-20
+TXN102255,Olive Oil 1L,Grocery,Mumbai,11,787.67,2026-08-26
+TXN102628,Denim Jeans,Clothing,Bengaluru,6,2234.65,2025-04-08
+TXN102222,Bookshelf,Furniture,Delhi,3,8839.73,2026-04-28
+TXN100110,Olive Oil 1L,Grocery,Delhi,4,803.90,2025-08-14
+TXN102165,Cotton Shirt,Clothing,Bengaluru,2,1250.57,2025-12-10
+TXN100921,Smartphone,Electronics,Chennai,2,21870.33,2025-08-15
+TXN101625,Dark Chocolate Pack,Grocery,Hyderabad,14,251.80,2026-09-10
+TXN101520,Mixer Grinder,Home Appliances,Delhi,1,3842.44,2026-04-21
+TXN100292,Basmati Rice 5kg,Grocery,Bengaluru,15,659.08,2025-05-19
+TXN100778,Air Fryer,Home Appliances,Mumbai,1,6707.06,2025-09-22
+TXN102216,Gel Pen Box,Stationery,Delhi,11,223.74,2025-10-12
+TXN102199,Dark Chocolate Pack,Grocery,Delhi,7,259.57,2026-07-24
+TXN102438,Dark Chocolate Pack,Grocery,Mumbai,5,242.58,2025-10-07
+TXN102799,Study Table,Furniture,Mumbai,4,6037.46,2025-06-29
+TXN102357,Smartphone,Electronics,Kolkata,2,22388.05,2026-07-17
+TXN100361,Olive Oil 1L,Grocery,Hyderabad,9,804.32,2026-08-10
+TXN101537,Running Shoes,Clothing,Delhi,4,3413.19,2025-03-22
+TXN102810,Olive Oil 1L,Grocery,Bengaluru,9,802.26,2025-12-16
+TXN100305,Denim Jeans,Clothing,Pune,5,2229.48,2025-12-19
+TXN100614,Bluetooth Speaker,Electronics,Mumbai,6,2755.92,2025-01-26
+TXN100770,Winter Jacket,Clothing,Mumbai,4,4841.20,2025-04-05
+TXN101849,Air Fryer,Home Appliances,Mumbai,3,6578.27,2025-10-05
+TXN102735,Winter Jacket,Clothing,Kolkata,1,4748.56,2025-12-22
+TXN100317,Denim Jeans,Clothing,Hyderabad,5,2258.90,2026-05-17
+TXN101499,Denim Jeans,Clothing,Hyderabad,2,2221.76,2025-12-24
+TXN101906,Office Chair,Furniture,Mumbai,3,7185.65,2026-05-18
+TXN100144,Sofa Set,Furniture,Kolkata,2,30837.47,2025-11-30
+TXN101949,Bluetooth Speaker,Electronics,Bengaluru,5,2686.00,2026-06-12
+TXN101828,Denim Jeans,Clothing,Hyderabad,5,2260.19,2025-04-19
+TXN102838,Air Fryer,Home Appliances,Mumbai,1,6583.01,2026-07-18
+TXN100997,Dark Chocolate Pack,Grocery,Delhi,12,261.36,2026-10-18
+TXN101798,Vacuum Cleaner,Home Appliances,Mumbai,4,8042.18,2026-07-29
+TXN100134,Air Fryer,Home Appliances,Kolkata,4,6304.18,2025-10-08
+TXN101112,Sofa Set,Furniture,Mumbai,2,30523.13,2025-04-05
+TXN102581,Microwave Oven,Home Appliances,Delhi,1,9260.58,2025-01-18
+TXN101654,Vacuum Cleaner,Home Appliances,Hyderabad,2,7753.88,2025-07-29
+TXN102040,Dark Chocolate Pack,Grocery,Pune,15,251.16,2026-08-09
+TXN101297,Green Tea Box,Grocery,Hyderabad,8,308.66,2026-10-12
+TXN102757,Electric Kettle,Home Appliances,Pune,2,1454.00,2025-06-11
+TXN102794,Notebook Pack,Stationery,Bengaluru,2,338.70,2025-08-04
+TXN102741,Cotton Shirt,Clothing,Kolkata,4,1181.31,2025-07-07
+TXN101526,Sofa Set,Furniture,Mumbai,2,31308.94,2025-11-23
+TXN101719,LED Monitor,Electronics,Bengaluru,3,12753.66,2026-02-06
+TXN102946,Smart Watch,Electronics,Bengaluru,4,8117.55,2025-07-01
+TXN101074,Denim Jeans,Clothing,Chennai,2,2196.87,2025-12-13
+TXN102545,Backpack,Stationery,Bengaluru,4,1837.03,2026-04-01
+TXN102891,Cotton Shirt,Clothing,Mumbai,1,1154.81,2026-07-03
+TXN100800,Basmati Rice 5kg,Grocery,Chennai,9,679.69,2025-10-29
+TXN102670,Microwave Oven,Home Appliances,Bengaluru,4,9664.55,2025-03-30
+TXN100247,Almonds 1kg,Grocery,Bengaluru,8,897.80,2025-04-11
+TXN102277,Dark Chocolate Pack,Grocery,Pune,6,255.30,2025-09-29
+TXN100367,Smart Watch,Electronics,Bengaluru,4,8084.34,2025-05-06
+TXN102841,Running Shoes,Clothing,Mumbai,3,3561.09,2026-04-10
+TXN101070,Bluetooth Speaker,Electronics,Delhi,3,2703.33,2026-05-14
+TXN100946,Smartphone,Electronics,Delhi,2,21457.39,2025-07-02
+TXN101131,Green Tea Box,Grocery,Bengaluru,1,315.04,2026-07-19
+TXN100462,Mixer Grinder,Home Appliances,Chennai,6,3825.18,2026-04-01
+TXN101244,Winter Jacket,Clothing,Pune,3,4719.81,2025-07-04
+TXN101803,Gel Pen Box,Stationery,Bengaluru,12,222.39,2025-10-14
+TXN102012,Dark Chocolate Pack,Grocery,Delhi,7,257.26,2025-12-08
+TXN100232,Sofa Set,Furniture,Bengaluru,1,30443.20,2026-06-23
+TXN102057,Bluetooth Speaker,Electronics,Hyderabad,4,2798.51,2025-11-29
+TXN101376,Wireless Earbuds,Electronics,Mumbai,1,3221.83,2026-09-22
+TXN102433,Smartphone,Electronics,Chennai,2,22634.93,2026-02-28
+TXN101142,Mixer Grinder,Home Appliances,Hyderabad,6,3953.71,2026-05-09
+TXN100742,Notebook Pack,Stationery,Delhi,13,351.64,2025-08-28
+TXN100548,Almonds 1kg,Grocery,Delhi,14,937.09,2026-06-07
+TXN101394,Winter Jacket,Clothing,Hyderabad,5,4878.53,2025-03-05
+TXN101007,Denim Jeans,Clothing,Mumbai,5,2175.33,2025-05-19
+TXN100871,Sofa Set,Furniture,Bengaluru,1,31476.69,2026-08-27
+TXN101173,Backpack,Stationery,Pune,5,1791.68,2026-02-30
+TXN100204,Backpack,Stationery,Hyderabad,6,1853.80,2025-06-29
+TXN101904,Denim Jeans,Clothing,Hyderabad,4,2181.07,2025-09-15
+TXN102475,Air Fryer,Home Appliances,,1,6606.37,2025-03-01
+TXN100104,Olive Oil 1L,Grocery,Delhi,5,791.51,2025-12-23
+TXN100994,LED Monitor,Electronics,Bengaluru,4,12493.98,2025-01-13
+TXN102048,Smartphone,Electronics,Bengaluru,1,22772.23,2026-09-30
+TXN102888,Electric Kettle,Home Appliances,Chennai,4,1344.52,2026-06-02
+TXN100563,Green Tea Box,Grocery,Mumbai,9,325.66,2025-03-31
+TXN100177,Smart Watch,Electronics,Hyderabad,3,8684.65,2025-11-11
+TXN100489,Desk Organizer,Stationery,Chennai,13,657.48,2026-03-31
+TXN100406,Cotton Shirt,Clothing,Bengaluru,6,1212.19,2026-02-03
+TXN101382,Wireless Earbuds,Electronics,Delhi,4,,2025-05-10
+TXN100275,Smartphone,Electronics,Mumbai,1,22564.14,2025-10-21
+TXN102205,Basmati Rice 5kg,Grocery,Pune,1,671.43,2026-01-23
+TXN101153,Smartphone,Electronics,Bengaluru,1,22072.60,2026-05-17
+TXN102104,Backpack,Stationery,Kolkata,3,1790.42,2025-04-19
+TXN101610,Running Shoes,Clothing,Chennai,4,3452.02,2026-06-28
+TXN100480,Air Fryer,Home Appliances,Mumbai,4,6574.46,2025-11-18
+TXN101182,Cotton Shirt,Clothing,Pune,4,1234.31,2026-08-05
+TXN100307,Kurta Set,Clothing,Kolkata,1,2582.68,2025-02-23
+TXN101184,Study Table,Furniture,Kolkata,2,5944.21,2026-01-18
+TXN100444,Green Tea Box,Grocery,Mumbai,15,322.33,2026-01-05
+TXN101418,Smart Watch,Electronics,Chennai,3,8726.43,2025-06-05
+TXN100006,Notebook Pack,Stationery,Delhi,12,350.48,2025-03-20
+TXN100487,LED Monitor,Electronics,Bengaluru,3,12559.89,2025-05-12
+TXN102725,Winter Jacket,Clothing,Delhi,5,4707.70,2026-03-10
+TXN102133,Gel Pen Box,Stationery,Bengaluru,13,213.78,2025-06-19
+TXN101561,Almonds 1kg,Grocery,Chennai,11,860.54,2026-01-14
+TXN102978,Green Tea Box,Grocery,Bengaluru,2,311.12,2025-05-23
+TXN102170,Denim Jeans,Clothing,Hyderabad,1,2135.36,2025-07-14
+TXN100924,Electric Kettle,Home Appliances,Chennai,2,1368.29,2025-03-30
+TXN101777,Microwave Oven,Home Appliances,Mumbai,2,9519.32,2025-02-27
+TXN102990,Mixer Grinder,Home Appliances,Pune,3,3834.21,2025-03-21
+TXN101694,Air Fryer,Home Appliances,Chennai,1,6413.29,2025-04-21
+TXN100325,Wireless Earbuds,Electronics,Mumbai,6,3129.65,2025-02-26
+TXN102358,Green Tea Box,Grocery,Pune,4,325.48,2025-11-04
+TXN100911,Desk Organizer,Stationery,Bengaluru,11,673.97,2026-02-23
+TXN101333,Notebook Pack,Stationery,Chennai,3,352.08,2026-03-21
+TXN101643,Dark Chocolate Pack,Grocery,Chennai,5,249.26,2025-09-14
+TXN101659,Smartphone,Electronics,Kolkata,1,22780.95,2025-07-14
+TXN101464,Bookshelf,Furniture,Mumbai,4,8943.80,2025-02-13
+TXN100649,LED Monitor,Electronics,Pune,3,12183.64,2025-08-23
+TXN101764,Kurta Set,Clothing,Hyderabad,6,2671.67,2025-02-20
+TXN100499,Air Fryer,Home Appliances,Bengaluru,2,6439.66,2025-10-13
+TXN100133,Smartphone,Electronics,Chennai,1,20947.90,2026-01-10
+TXN102569,Green Tea Box,Grocery,Mumbai,11,332.95,2025-11-23
+TXN101624,Office Chair,Furniture,Chennai,4,7211.64,2025-12-10
+TXN102552,Backpack,Stationery,Chennai,4,1753.93,2025-03-29
+TXN101347,Winter Jacket,Clothing,Mumbai,3,4606.25,2026-08-16
+TXN101501,Air Fryer,Home Appliances,Mumbai,1,6518.91,2026-08-21
+TXN102862,Winter Jacket,Clothing,Bengaluru,1,4770.78,2025-02-07
+TXN100684,Vacuum Cleaner,Home Appliances,Chennai,1,7626.64,2025-05-25
+TXN102081,Cotton Shirt,Clothing,Mumbai,2,1211.97,2026-03-28
+TXN102858,Almonds 1kg,Grocery,Delhi,13,884.98,2026-01-13
+TXN101580,Gel Pen Box,Stationery,Bengaluru,10,223.97,2025-07-23
+TXN102861,Study Table,Furniture,Pune,1,5945.51,2026-10-24
+TXN102441,Smartphone,Electronics,Hyderabad,2,21815.62,2025-12-13
+TXN100658,Almonds 1kg,Grocery,Mumbai,14,893.09,2025-04-24
+TXN101937,Denim Jeans,Clothing,Pune,2,2309.31,2026-01-02
+TXN102013,Almonds 1kg,Grocery,Mumbai,2,869.09,2025-07-27
+TXN100274,Smart Watch,Electronics,Hyderabad,1,8924.04,2026-02-02
+TXN101909,Electric Kettle,Home Appliances,Hyderabad,6,1428.67,2026-08-01
+TXN101758,Electric Kettle,Home Appliances,Delhi,1,1332.49,2026-10-13
+TXN101982,Notebook Pack,Stationery,Kolkata,2,359.37,2026-03-03
+TXN102493,Office Chair,Furniture,Mumbai,2,7430.90,2025-08-20
+TXN102908,Sofa Set,Furniture,Kolkata,1,31884.22,2026-01-16
+TXN100821,Bluetooth Speaker,Electronics,Mumbai,5,2740.16,2026-07-21
+TXN101013,Almonds 1kg,Grocery,Chennai,3,926.41,2026-01-13
+TXN101409,Green Tea Box,Grocery,Bengaluru,1,307.86,2026-07-01
+TXN102203,Running Shoes,Clothing,Mumbai,4,3394.62,2026-10-20
+TXN102893,Laptop,Electronics,Pune,2,56149.36,2026-05-23
+TXN100071,Mixer Grinder,Home Appliances,Chennai,6,3988.91,2025-06-16
+TXN101563,Dark Chocolate Pack,Grocery,Delhi,5,246.20,2025-05-12
+TXN101197,Cotton Shirt,Clothing,Pune,4,1150.38,2026-03-31
+TXN102351,Study Table,Furniture,Kolkata,2,5981.98,2026-07-21
+TXN101020,Dark Chocolate Pack,Grocery,Pune,10,260.14,2025-05-15
+TXN101958,Sofa Set,Furniture,Mumbai,1,31163.97,2026-07-04
+TXN102348,Electric Kettle,Home Appliances,Delhi,6,1387.23,2025-11-04
+TXN101330,Laptop,Electronics,Bengaluru,1,53205.43,2025-06-21
+TXN102956,Study Table,Furniture,Bengaluru,3,6303.40,2025-12-09
+TXN102922,Smart Watch,Electronics,Kolkata,2,8841.65,2025-04-07
+TXN100790,Winter Jacket,Clothing,Hyderabad,3,5004.38,2026-05-23
+TXN102907,Winter Jacket,Clothing,Hyderabad,6,4646.25,2026-04-09
+TXN100278,Kurta Set,Clothing,Pune,5,2512.90,2026-02-11
+TXN100086,Almonds 1kg,Grocery,Bengaluru,8,935.73,2026-08-18
+TXN101928,Bluetooth Speaker,,Mumbai,2,2718.22,2026-09-05
+TXN100709,Bluetooth Speaker,Electronics,Mumbai,1,2764.61,2026-03-15
+TXN102372,Electric Kettle,Home Appliances,Kolkata,6,1401.54,2026-01-16
+TXN102181,Gel Pen Box,Stationery,Bengaluru,11,219.50,2026-04-14
+TXN100161,Bookshelf,Furniture,Mumbai,1,8671.46,2026-09-30
+TXN102751,Smart Watch,Electronics,Bengaluru,3,8654.30,2026-10-13
+TXN101432,Notebook Pack,Stationery,Bengaluru,6,358.89,2026-02-26
+TXN101618,Gel Pen Box,Stationery,Chennai,14,224.72,2026-01-03
+TXN100601,LED Monitor,Electronics,Bengaluru,3,13052.86,2025-02-06
+TXN102298,Mixer Grinder,Home Appliances,Bengaluru,3,3762.71,2026-03-04
+TXN101701,Bluetooth Speaker,Electronics,Bengaluru,4,2766.25,2026-04-09
+TXN101014,Running Shoes,Clothing,Mumbai,1,3498.77,2026-02-14
+TXN100819,Desk Organizer,Stationery,Pune,8,648.43,2026-05-29
+TXN101695,Mixer Grinder,Home Appliances,Hyderabad,4,3615.45,2026-01-15
+TXN101948,Office Chair,Furniture,Chennai,1,7255.21,2025-03-25
+TXN102631,Smartphone,Electronics,Mumbai,2,22261.05,2026-02-08
+TXN102835,Basmati Rice 5kg,Grocery,Mumbai,12,621.30,2025-11-20
+TXN102324,Running Shoes,Clothing,Delhi,3,3343.47,2026-06-05
+TXN100147,Bookshelf,Furniture,Mumbai,1,9065.63,2025-02-05
+TXN100540,Basmati Rice 5kg,Grocery,Delhi,14,638.92,2026-07-27
+TXN101807,Sofa Set,Furniture,Pune,2,33001.46,2026-08-05
+TXN102171,Sofa Set,Furniture,Hyderabad,1,31939.67,2025-05-31
+TXN101823,Electric Kettle,Home Appliances,Delhi,5,1414.35,2026-01-09
+TXN101778,Smartphone,Electronics,Chennai,2,21439.51,2026-04-20
+TXN101307,Smartphone,Electronics,Delhi,1,21466.22,2026-07-06
+TXN101073,Smart Watch,Electronics,Pune,4,8592.15,2025-11-22
+TXN100975,Office Chair,Furniture,Bengaluru,2,7159.18,2025-01-28
+TXN101690,Denim Jeans,Clothing,Bengaluru,3,2151.54,2026-02-14
+TXN101713,LED Monitor,Electronics,Mumbai,1,12904.24,2026-09-19
+TXN100497,Cotton Shirt,Clothing,Delhi,1,1187.01,2025-07-11
+TXN101678,Office Chair,Furniture,Bengaluru,2,7426.89,2025-10-02
+TXN101650,Mixer Grinder,Home Appliances,Delhi,5,3625.05,2025-12-15
+TXN102113,Basmati Rice 5kg,Grocery,Chennai,9,640.61,2025-11-30
+TXN102333,Sofa Set,Furniture,Hyderabad,2,31833.25,2026-01-12
+TXN100588,Office Chair,Furniture,Mumbai,3,7596.69,2026-03-16
+TXN102296,Mixer Grinder,Home Appliances,Mumbai,3,3983.45,2026-05-28
+TXN102382,Mixer Grinder,Home Appliances,Delhi,5,3768.03,2025-04-08
+TXN101968,Laptop,Electronics,Chennai,1,53639.57,2025-06-13
+TXN102346,LED Monitor,Electronics,Bengaluru,1,12583.26,2025-05-17
+TXN100704,Dark Chocolate Pack,Grocery,Delhi,3,241.31,2026-07-22
+TXN100608,Bookshelf,Furniture,Delhi,3,8398.99,2026-09-05
+TXN102687,Kurta Set,Clothing,Chennai,6,2725.15,2025-04-14
+TXN101371,Denim Jeans,Clothing,Pune,5,2308.04,2025-02-06
+TXN101271,Sofa Set,Furniture,Pune,2,32733.26,2025-02-04
+TXN101065,Air Fryer,Home Appliances,Pune,2,6210.37,2025-07-16
+TXN100798,Air Fryer,Home Appliances,Chennai,2,6191.59,2025-01-20
+TXN101301,Almonds 1kg,Grocery,Delhi,3,875.75,2025-03-14
+TXN101248,LED Monitor,Electronics,Mumbai,1,12056.40,2025-10-28
+TXN101981,Laptop,Electronics,Chennai,2,52639.15,2025-11-12
+TXN101213,Sofa Set,Furniture,Chennai,1,30946.60,2026-09-25
+TXN102878,Microwave Oven,Home Appliances,Delhi,2,9306.88,2025-10-05
+TXN101543,Vacuum Cleaner,Home Appliances,Delhi,3,7757.73,2025-02-16
+TXN102444,Dark Chocolate Pack,Grocery,Bengaluru,3,250.36,2026-07-20
+TXN100360,Olive Oil 1L,Grocery,Delhi,14,817.94,2026-02-21
+TXN102492,Olive Oil 1L,Grocery,Hyderabad,1,813.87,2026-03-17
+TXN102476,Almonds 1kg,Grocery,Hyderabad,15,917.64,2025-12-26
+TXN101136,Cotton Shirt,Clothing,Chennai,5,1253.43,2025-05-26
+TXN100439,LED Monitor,Electronics,Delhi,3,12494.83,2026-05-28
+TXN101090,Vacuum Cleaner,Home Appliances,Mumbai,4,7914.51,2026-08-23
+TXN101327,LED Monitor,Electronics,Bengaluru,4,12404.44,2025-08-29
+TXN101274,Sofa Set,Furniture,Chennai,1,31041.04,2026-06-24
+TXN100024,Electric Kettle,Home Appliances,Bengaluru,1,1391.38,2026-06-12
+TXN100633,Olive Oil 1L,Grocery,Mumbai,9,748.45,2025-11-16
+TXN101564,Running Shoes,Clothing,Delhi,4,3483.25,2025-03-13
+TXN100234,Denim Jeans,Clothing,Chennai,3,2279.99,2025-01-30
+TXN101442,Sofa Set,Furniture,Kolkata,2,32127.94,2026-01-11
+TXN102193,Bluetooth Speaker,Electronics,Chennai,1,2840.84,2026-05-24
+TXN102962,Cotton Shirt,Clothing,Delhi,4,1245.98,2025-11-16
+TXN101107,Notebook Pack,Stationery,Hyderabad,10,350.37,2025-03-22
+TXN101705,LED Monitor,Electronics,Mumbai,1,12609.80,2026-06-26
+TXN101481,LED Monitor,Electronics,Pune,3,13082.89,2025-06-06
+TXN102681,Notebook Pack,Stationery,Hyderabad,6,346.16,2025-08-16
+TXN101133,Smart Watch,Electronics,Pune,3,8141.53,2025-08-11
+TXN102787,Basmati Rice 5kg,Grocery,Hyderabad,2,682.34,2025-03-25
+TXN102944,Basmati Rice 5kg,Grocery,Delhi,4,619.37,2025-03-27
+TXN101110,Running Shoes,Clothing,Bengaluru,6,3594.51,2025-04-15
+TXN101709,Sofa Set,Furniture,Bengaluru,1,30799.16,2025-08-13
+TXN101268,Basmati Rice 5kg,Grocery,Mumbai,2,660.89,2026-05-15
+TXN102817,Study Table,Furniture,Delhi,4,6349.75,2026-07-27
+TXN100534,Study Table,Furniture,Mumbai,3,6213.38,2026-06-20
+TXN102237,Sofa Set,Furniture,Chennai,1,31836.40,2025-08-31
+TXN101308,Basmati Rice 5kg,Grocery,Delhi,13,663.33,2025-10-02
+TXN101280,Laptop,Electronics,Kolkata,2,53415.61,2026-02-05
+TXN100412,Office Chair,Furniture,Pune,4,7379.27,2026-05-31
+TXN101604,Denim Jeans,Clothing,Hyderabad,3,2096.06,2026-07-04
+TXN100532,Smartphone,Electronics,Bengaluru,2,22712.01,2025-12-01
+TXN100437,Desk Organizer,Stationery,Pune,3,658.99,2026-09-27
+TXN102066,Mixer Grinder,Home Appliances,Hyderabad,5,3969.49,2026-09-19
+TXN101497,Wireless Earbuds,Electronics,Delhi,6,3274.54,2026-04-11
+TXN100823,Sofa Set,Furniture,Chennai,1,31126.57,2025-02-10
+TXN102834,LED Monitor,Electronics,Pune,3,13021.43,2026-09-08
+TXN102589,Basmati Rice 5kg,Grocery,Chennai,1,675.61,2026-01-28
+TXN101441,Basmati Rice 5kg,Grocery,Kolkata,8,644.56,2026-10-02
+TXN100914,Almonds 1kg,Grocery,Mumbai,3,878.29,2026-03-05
+TXN101858,Smart Watch,Electronics,Delhi,4,8182.80,2026-02-28
+TXN102879,Bluetooth Speaker,Electronics,Delhi,1,2723.69,2026-02-19
+TXN101489,LED Monitor,Electronics,Mumbai,3,12638.04,2025-03-18
+TXN101776,Office Chair,Furniture,Hyderabad,3,7736.91,2026-08-03
+TXN101365,LED Monitor,Electronics,Kolkata,1,12844.07,2025-05-10
+TXN100033,Denim Jeans,Clothing,Delhi,5,2118.87,2026-09-05
+TXN100044,Smartphone,Electronics,Chennai,1,21894.01,2026-10-19
+TXN100665,Vacuum Cleaner,Home Appliances,Pune,1,8075.00,2025-04-15
+TXN100209,Vacuum Cleaner,Home Appliances,Chennai,2,7649.36,2026-06-29
+TXN101852,Winter Jacket,Clothing,Delhi,1,4802.54,2026-10-14
+TXN102621,Sofa Set,Furniture,Delhi,1,31704.19,2025-01-10
+TXN101684,Almonds 1kg,Grocery,Delhi,12,913.51,2026-08-27
+TXN102284,Basmati Rice 5kg,Grocery,Chennai,7,667.14,2026-10-27
+TXN100203,Bookshelf,Furniture,Hyderabad,2,9084.03,2026-05-01
+TXN101482,Sofa Set,Furniture,Chennai,1,32664.29,2025-04-21
+TXN102689,Bookshelf,Furniture,Bengaluru,1,8506.71,2025-04-22
+TXN100807,Microwave Oven,Home Appliances,Kolkata,2,9113.47,2025-09-22
+TXN100084,Study Table,Furniture,Pune,2,6238.19,2025-10-10
+TXN101832,Almonds 1kg,Grocery,Delhi,13,874.84,2026-08-04
+TXN101504,Gel Pen Box,Stationery,Bengaluru,5,222.67,2025-10-01
+TXN102474,Winter Jacket,Clothing,Mumbai,6,4956.18,2026-06-21
+TXN102526,Microwave Oven,Home Appliances,Mumbai,2,9444.58,2025-05-17
+TXN102274,Backpack,Stationery,Bengaluru,3,1812.26,2026-09-17
+TXN100954,Basmati Rice 5kg,Grocery,Kolkata,5,631.67,2025-05-11
+TXN102005,Basmati Rice 5kg,Grocery,Kolkata,7,664.25,2025-07-17
+TXN101407,Winter Jacket,Clothing,Chennai,4,4829.30,2026-07-30
+TXN102411,Backpack,Stationery,Hyderabad,1,1807.63,2025-01-08
+TXN100493,Backpack,Stationery,Kolkata,3,1766.97,2025-12-14
+TXN100963,Running Shoes,Clothing,Mumbai,6,3577.49,2025-11-24
+TXN100057,Running Shoes,Clothing,Delhi,5,3371.42,2025-09-28
+TXN100567,Smart Watch,Electronics,Delhi,1,8456.04,2026-05-26
+TXN101306,Cotton Shirt,Clothing,Hyderabad,6,1147.43,2025-06-28
+TXN102812,Smartphone,Electronics,Pune,1,22383.61,2026-07-08
+TXN102727,Laptop,Electronics,Kolkata,2,54841.27,2026-02-16
+TXN100074,Running Shoes,Clothing,Mumbai,4,3459.44,2025-09-03
+TXN102414,Mixer Grinder,Home Appliances,Bengaluru,5,3624.72,2025-07-23
+TXN101945,Olive Oil 1L,Grocery,Mumbai,6,773.48,2025-03-16
+TXN100492,Sofa Set,Furniture,Chennai,2,32300.49,2026-07-08
+TXN102309,Winter Jacket,Clothing,Delhi,4,4710.51,2026-10-08
+TXN101169,Smartphone,Electronics,Mumbai,2,21043.11,2026-08-02
+TXN100390,Smart Watch,Electronics,Chennai,2,8764.61,2026-06-06
+TXN100468,Sofa Set,Furniture,Delhi,2,31434.07,2026-03-22
+TXN102931,Study Table,Furniture,Chennai,4,6501.34,2026-06-26
+TXN101217,Backpack,Stationery,Mumbai,3,1720.68,2025-05-20
+TXN102494,Running Shoes,Clothing,Hyderabad,5,3485.37,2025-01-09
+TXN101897,Study Table,Furniture,Kolkata,1,6326.61,2026-05-07
+TXN102928,Olive Oil 1L,Grocery,Bengaluru,12,771.43,2025-05-29
+TXN101101,Basmati Rice 5kg,Grocery,Delhi,6,653.88,2026-01-29
+TXN101824,Kurta Set,Clothing,Mumbai,3,2596.65,2025-06-10
+TXN102389,Microwave Oven,Home Appliances,Delhi,3,9464.36,2026-04-30
+TXN102083,Electric Kettle,Home Appliances,Chennai,5,1439.57,2025-01-08
+TXN100996,Bluetooth Speaker,Electronics,Delhi,4,2714.84,2026-03-21
+TXN100512,Almonds 1kg,Grocery,Mumbai,4,863.21,2025-10-04
+TXN101145,Gel Pen Box,Stationery,Mumbai,1,225.37,2025-08-31
+TXN100739,Olive Oil 1L,Grocery,Hyderabad,15,764.39,2026-08-30
+TXN100498,Air Fryer,Home Appliances,Hyderabad,4,6218.89,2026-04-09
+TXN101130,Study Table,Furniture,Mumbai,1,6155.30,2025-05-12
+TXN102728,Bookshelf,Furniture,Chennai,4,8862.88,2025-12-04
+TXN102828,Air Fryer,Home Appliances,Chennai,4,6197.06,2025-06-07
+TXN102615,Study Table,Furniture,Chennai,1,6062.15,2025-10-28
+TXN100718,Olive Oil 1L,Grocery,Mumbai,11,757.19,2025-09-17
+TXN100381,Smart Watch,Electronics,Mumbai,3,8267.47,2026-10-08
+TXN101401,Microwave Oven,Home Appliances,Hyderabad,3,9499.30,2025-09-05
+TXN100530,Vacuum Cleaner,Home Appliances,Bengaluru,3,7679.71,2026-10-08
+TXN102577,Green Tea Box,Grocery,Delhi,6,310.62,2025-06-10
+TXN102668,Winter Jacket,Clothing,Bengaluru,3,4579.71,2025-09-29
+TXN102643,Cotton Shirt,Clothing,Chennai,1,1146.43,2025-11-27
+TXN102706,Notebook Pack,Stationery,Kolkata,14,353.40,2025-06-09
+TXN102918,Gel Pen Box,Stationery,Bengaluru,5,215.62,2025-06-21
+TXN102443,Electric Kettle,Home Appliances,Delhi,6,1373.05,2025-11-12
+TXN100974,Microwave Oven,Home Appliances,Kolkata,3,9347.82,2025-07-10
+TXN101989,Desk Organizer,Stationery,Delhi,5,620.42,2026-02-16
+TXN100032,Sofa Set,Furniture,Pune,2,32607.22,2025-05-19
+TXN101582,Green Tea Box,Grocery,Chennai,8,306.89,2026-07-17
+TXN102914,Wireless Earbuds,Electronics,Chennai,1,3051.40,2026-08-30
+TXN100759,Dark Chocolate Pack,Grocery,Chennai,5,237.80,2025-11-23
+TXN100784,Dark Chocolate Pack,Grocery,Kolkata,10,241.16,2025-06-17
+TXN101085,Air Fryer,Home Appliances,Bengaluru,2,6564.39,2026-04-22
+TXN101617,Notebook Pack,Stationery,Hyderabad,11,337.52,2026-02-16
+TXN101528,LED Monitor,Electronics,Chennai,4,12908.98,2026-06-17
+TXN101850,Air Fryer,Home Appliances,Pune,3,6386.92,2026-04-03
+TXN100927,Vacuum Cleaner,Home Appliances,Mumbai,3,7745.24,2025-07-08
+TXN102684,Winter Jacket,Clothing,Hyderabad,3,4630.42,2026-02-14
+TXN101215,Basmati Rice 5kg,Grocery,Mumbai,10,660.33,2025-01-20
+TXN101880,Wireless Earbuds,Electronics,Mumbai,1,3121.06,2026-02-13
+TXN100124,Electric Kettle,Home Appliances,Mumbai,2,1440.70,2026-06-12
+TXN101128,Dark Chocolate Pack,Grocery,Bengaluru,7,259.05,2025-02-10
+TXN101403,Wireless Earbuds,Electronics,Kolkata,1,3354.51,2025-03-18
+TXN102904,Bookshelf,Furniture,Bengaluru,4,8462.71,2025-12-01
+TXN102153,LED Monitor,Electronics,Pune,1,12378.08,2025-03-19
+TXN100227,Bluetooth Speaker,Electronics,Bengaluru,4,2838.18,2025-03-02
+TXN102635,Cotton Shirt,Clothing,Hyderabad,1,1160.07,2026-02-05
+TXN100079,Bluetooth Speaker,Electronics,Pune,5,2685.05,2025-07-03
+TXN100817,Electric Kettle,Home Appliances,Mumbai,6,1356.30,2026-06-28
+TXN102295,Laptop,Electronics,Chennai,1,53119.64,2026-07-14
+TXN102094,Green Tea Box,Grocery,Mumbai,15,318.21,2025-07-03
+TXN100183,Almonds 1kg,Grocery,Hyderabad,5,876.69,2026-06-18
+TXN102027,Smart Watch,Electronics,Bengaluru,1,8873.60,2026-10-21
+TXN102175,Desk Organizer,Stationery,Kolkata,1,647.21,2026-03-07
+TXN101986,Smart Watch,Electronics,Delhi,1,8178.50,2025-04-21
+TXN100349,Notebook Pack,Stationery,Bengaluru,12,338.56,2026-09-26
+TXN100547,Study Table,Furniture,Chennai,2,5896.89,2025-09-10
+TXN100078,Laptop,Electronics,Delhi,2,54548.34,2025-11-19
+TXN102538,Sofa Set,Furniture,Kolkata,2,32807.64,2026-07-07
+TXN102374,Dark Chocolate Pack,Grocery,Hyderabad,3,255.23,2025-05-04
+TXN100691,Winter Jacket,Clothing,Hyderabad,4,4862.49,2026-03-03
+TXN102915,Air Fryer,Home Appliances,Chennai,4,6387.57,2025-07-26
+TXN100568,Laptop,Electronics,Pune,2,52508.90,2026-02-09
+TXN100610,Olive Oil 1L,Grocery,Hyderabad,5,785.22,2025-04-28
+TXN100136,Smartphone,Electronics,Hyderabad,1,22496.96,2026-10-23
+TXN101646,Study Table,Furniture,Delhi,4,6273.26,2025-02-03
+TXN100400,Desk Organizer,Stationery,Bengaluru,5,665.08,2026-04-01
+TXN101913,Bluetooth Speaker,Electronics,Bengaluru,1,2914.82,2025-03-03
+TXN102780,Kurta Set,Clothing,Mumbai,3,2561.48,2025-02-28
+TXN101740,Basmati Rice 5kg,Grocery,Pune,10,623.37,2026-04-01
+TXN101545,Air Fryer,Home Appliances,Bengaluru,1,6676.67,2025-11-04
+TXN101720,Study Table,Furniture,Delhi,1,5917.40,2025-11-06
+TXN102565,Laptop,Electronics,Kolkata,1,57287.83,2025-05-10
+TXN100014,Sofa Set,Furniture,Mumbai,1,33480.72,2026-06-20
+TXN100875,Dark Chocolate Pack,Grocery,Chennai,5,247.33,2025-06-05
+TXN100031,Basmati Rice 5kg,Grocery,Mumbai,6,660.70,2026-08-12
+TXN100786,Winter Jacket,Clothing,Kolkata,6,4859.88,2026-10-17
+TXN100682,Almonds 1kg,Grocery,Mumbai,8,866.15,2026-04-25
+TXN100575,Office Chair,Furniture,Bengaluru,4,7375.63,2026-04-16
+TXN100731,Wireless Earbuds,Electronics,Kolkata,2,3068.75,2025-09-26
+TXN101339,Smart Watch,Electronics,Delhi,1,8486.15,2025-06-29
+TXN100627,Bluetooth Speaker,Electronics,Pune,2,2668.85,2025-07-30
+TXN102318,Kurta Set,Clothing,Chennai,1,2703.39,2026-08-16
+TXN100592,Almonds 1kg,Grocery,Chennai,4,892.66,2026-03-14
+TXN100050,Vacuum Cleaner,Home Appliances,Bengaluru,3,7815.08,2026-04-01
+TXN101460,Sofa Set,Furniture,Hyderabad,2,32442.54,2026-04-24
+TXN101325,Dark Chocolate Pack,Grocery,Kolkata,2,260.74,2026-05-30
+TXN102851,Almonds 1kg,Grocery,Chennai,3,944.72,2026-07-02
+TXN102015,Mixer Grinder,Home Appliances,Mumbai,3,3647.24,2025-12-21
+TXN102691,Cotton Shirt,Clothing,Delhi,5,1187.73,2025-05-18
+TXN102849,Bookshelf,Furniture,Bengaluru,2,8771.95,2026-10-21
+TXN100417,Green Tea Box,Grocery,Chennai,4,327.23,2026-09-24
+TXN101964,LED Monitor,Electronics,Hyderabad,2,13112.33,2026-07-10
+TXN100073,Winter Jacket,Clothing,Chennai,6,4705.08,2026-03-11
+TXN100257,Mixer Grinder,Home Appliances,Hyderabad,6,3834.42,2025-06-16
+TXN101800,Bluetooth Speaker,Electronics,Chennai,4,2850.63,2025-08-03
+TXN100358,Running Shoes,Clothing,Bengaluru,3,3517.09,2025-04-04
+TXN100947,Sofa Set,Furniture,Chennai,2,33551.09,2025-12-22
+TXN101991,Smartphone,Electronics,Bengaluru,1,22621.70,2026-10-26
+TXN101929,Electric Kettle,Home Appliances,Delhi,1,1386.57,2025-09-06
+TXN101773,LED Monitor,Electronics,Kolkata,3,12465.02,2026-04-10
+TXN101063,Air Fryer,Home Appliances,Chennai,3,6372.17,2025-04-24
+TXN101269,Kurta Set,Clothing,Kolkata,1,2684.07,2026-03-01
+TXN101314,Cotton Shirt,Clothing,Bengaluru,5,1140.10,2025-02-20
+TXN102055,Vacuum Cleaner,Home Appliances,Chennai,1,7837.77,2025-06-29
+TXN102120,Mixer Grinder,Home Appliances,Pune,4,3715.43,2026-05-06
+TXN102239,Mixer Grinder,Home Appliances,Kolkata,2,3867.22,2026-09-19
+TXN100885,Notebook Pack,Stationery,Bengaluru,11,354.54,2025-09-16
+TXN101294,Mixer Grinder,Home Appliances,Delhi,4,3985.38,2026-10-10
+TXN100646,Notebook Pack,Stationery,Hyderabad,4,339.63,2026-08-16
+TXN102889,Almonds 1kg,Grocery,Delhi,10,876.18,2025-11-20
+TXN100002,Winter Jacket,Clothing,Chennai,5,4822.95,2026-05-18
+TXN100671,Wireless Earbuds,Electronics,Chennai,5,3290.95,2025-11-20
+TXN102893,Laptop,Electronics,Pune,2,56149.36,2026-05-23
+TXN102546,Office Chair,Furniture,Delhi,1,7841.22,2026-04-18
+TXN101552,Laptop,Electronics,Bengaluru,2,52281.65,2026-02-09
+TXN101492,Sofa Set,Furniture,Mumbai,2,33308.09,2026-09-12
+TXN102917,Smart Watch,Electronics,Chennai,4,8252.41,2025-07-28
+TXN100900,Bookshelf,Furniture,Bengaluru,3,8521.46,2026-07-03
+TXN102942,LED Monitor,Electronics,Hyderabad,2,12540.16,2026-10-12
+TXN101566,Sofa Set,Furniture,Delhi,2,32887.77,2025-06-15
+TXN102994,LED Monitor,Electronics,Hyderabad,2,11926.82,2026-07-30
+TXN100100,Bluetooth Speaker,Electronics,Mumbai,1,2804.20,2026-10-21
+TXN101723,Backpack,Stationery,Chennai,1,1864.74,2025-03-09
+TXN100429,Gel Pen Box,Stationery,Pune,14,230.88,2025-10-24
+TXN102769,Kurta Set,Clothing,Hyderabad,5,2475.98,2026-07-15
+TXN101138,LED Monitor,Electronics,Hyderabad,2,12720.72,2025-02-27
+TXN100222,Microwave Oven,Home Appliances,Bengaluru,3,9637.31,2026-02-09
+TXN100454,Air Fryer,Home Appliances,Delhi,1,6413.27,2025-12-30
+TXN101746,Desk Organizer,Stationery,Hyderabad,13,661.00,2026-05-28
+TXN101651,Cotton Shirt,Clothing,Pune,3,1144.55,2025-02-12
+TXN101426,Electric Kettle,Home Appliances,Bengaluru,2,1406.88,2026-01-25
+TXN101522,Cotton Shirt,Clothing,Hyderabad,1,1232.86,2026-10-17
+TXN101534,Winter Jacket,Clothing,Mumbai,4,5022.58,2026-08-31
+TXN101973,Office Chair,Furniture,Bengaluru,2,7756.14,2026-03-09
+TXN100846,Smart Watch,Electronics,Delhi,1,8338.76,2025-05-15
+TXN100930,Laptop,Electronics,Chennai,1,53912.65,2026-09-08
+TXN101443,Denim Jeans,Clothing,Delhi,3,2155.29,2025-12-10
+TXN102644,Sofa Set,Furniture,Hyderabad,1,32277.30,2026-04-05
+TXN102926,Study Table,Furniture,Mumbai,2,6122.76,2025-01-27
+TXN100971,Mixer Grinder,Home Appliances,Mumbai,4,3651.38,2026-07-01
+TXN102966,Electric Kettle,Home Appliances,Chennai,3,1435.27,2025-12-17
+TXN102304,Study Table,Furniture,Kolkata,4,6298.78,2026-08-09
+TXN100337,Microwave Oven,Home Appliances,Mumbai,4,9056.24,2025-02-07
+TXN102825,Dark Chocolate Pack,Grocery,Mumbai,3,237.86,2025-02-06
+TXN101741,Backpack,Stationery,Bengaluru,4,1861.63,2025-12-12
+TXN102968,Vacuum Cleaner,Home Appliances,Mumbai,3,7615.55,2026-07-11
+TXN102279,Laptop,Electronics,Chennai,1,56189.02,2025-12-24
+TXN102551,Backpack,Stationery,Bengaluru,1,1848.98,2026-05-15
+TXN101970,Cotton Shirt,Clothing,Bengaluru,4,1253.63,2026-10-10
+TXN102379,Vacuum Cleaner,Home Appliances,Delhi,4,7478.74,2026-04-29
+TXN102543,Office Chair,Furniture,Delhi,3,7254.87,2026-05-02
+TXN101399,Gel Pen Box,Stationery,Delhi,9,228.42,2025-02-01
+TXN102651,Dark Chocolate Pack,Grocery,Hyderabad,12,253.97,2026-08-26
+TXN100882,Vacuum Cleaner,Home Appliances,Bengaluru,3,7525.60,2026-06-01
+TXN102110,Wireless Earbuds,Electronics,Hyderabad,2,3110.21,2025-06-19
+TXN101804,Vacuum Cleaner,Home Appliances,Bengaluru,4,7534.89,2026-03-01
+TXN100138,Wireless Earbuds,Electronics,Kolkata,5,3230.67,2026-05-16
+TXN102906,Desk Organizer,Stationery,Kolkata,12,631.26,2025-10-12
+TXN101029,Study Table,Furniture,Kolkata,2,6019.12,2025-08-30
+TXN100822,Smartphone,Electronics,Bengaluru,1,20940.33,2026-03-22
+TXN100399,Kurta Set,Clothing,Hyderabad,5,2680.25,2026-10-06
+TXN102401,Vacuum Cleaner,Home Appliances,Delhi,2,7453.30,2025-03-20
+TXN101475,Dark Chocolate Pack,Grocery,Delhi,14,256.09,2026-10-25
+TXN101816,Backpack,Stationery,Delhi,two,1868.17,2026-01-28
+TXN101691,Kurta Set,Clothing,Chennai,1,2512.25,2026-08-06
+TXN101025,Smart Watch,Electronics,Chennai,1,8618.14,2025-06-24
+TXN100952,Vacuum Cleaner,Home Appliances,Bengaluru,2,8126.94,2026-05-31
+TXN100539,Smart Watch,Electronics,Kolkata,2,8196.43,2026-03-28
+TXN102694,LED Monitor,Electronics,Hyderabad,0,12279.49,2026-10-06
+TXN101833,Desk Organizer,Stationery,Delhi,13,633.79,2026-06-29
+TXN100543,Electric Kettle,Home Appliances,Kolkata,6,1452.26,2026-09-28
+TXN101170,Office Chair,Furniture,Delhi,2,7562.72,2026-09-14
+TXN100938,Winter Jacket,Clothing,Hyderabad,1,4759.96,2025-08-09
+TXN100353,Bluetooth Speaker,Electronics,Hyderabad,5,2827.74,2025-10-27
+TXN100820,Basmati Rice 5kg,Grocery,Mumbai,2,628.86,2026-05-30
+TXN100344,LED Monitor,Electronics,Bengaluru,4,13080.14,2026-03-18
+TXN100155,Electric Kettle,Home Appliances,Hyderabad,2,1400.46,2025-04-03
+TXN100336,Mixer Grinder,Home Appliances,Hyderabad,5,3669.22,2025-07-25
+TXN102465,Office Chair,Furniture,Pune,1,7776.15,2026-05-14
+TXN101447,Backpack,Stationery,Hyderabad,6,1823.40,2025-10-24
+TXN102637,Laptop,Electronics,Mumbai,1,55828.45,2026-02-03
+TXN102935,Bookshelf,Furniture,Mumbai,1,8923.63,2025-02-18
+TXN102345,Basmati Rice 5kg,Grocery,Kolkata,15,649.69,2025-03-23
+TXN100587,Sofa Set,Furniture,,1,32958.11,2026-05-24
+TXN100477,Kurta Set,Clothing,Bengaluru,5,2488.80,2025-01-12
+TXN101834,Notebook Pack,Stationery,Delhi,14,365.10,2025-07-30
+TXN100326,Cotton Shirt,Clothing,Kolkata,2,1253.81,2026-08-14
+TXN102461,Almonds 1kg,Grocery,Chennai,12,874.73,2025-03-13
+TXN102281,Winter Jacket,Clothing,Hyderabad,1,4887.81,2025-11-23
+TXN101104,Study Table,Furniture,Delhi,3,6112.47,2025-08-26
+TXN101421,Smart Watch,Electronics,Delhi,2,8607.16,2026-03-03
+TXN101708,Almonds 1kg,Grocery,Hyderabad,8,909.04,2025-08-28
+TXN101568,Study Table,Furniture,Bengaluru,2,6039.71,2026-06-08
+TXN102883,LED Monitor,Electronics,Bengaluru,4,12118.62,2025-04-11
+TXN102753,Office Chair,Furniture,,4,7332.23,2025-05-06
+TXN101358,Backpack,Stationery,Hyderabad,3,1886.02,2026-04-01
+TXN102963,Electric Kettle,Home Appliances,Delhi,6,1414.22,2026-01-24
+TXN102459,LED Monitor,Electronics,Delhi,3,12543.32,2025-04-16
+TXN101974,LED Monitor,Electronics,Mumbai,1,12234.15,2025-01-14
+TXN100678,Laptop,Electronics,Bengaluru,2,54029.19,2025-08-19
+TXN102850,Air Fryer,Home Appliances,Bengaluru,3,6307.14,2025-01-20
+TXN102916,Cotton Shirt,Clothing,Delhi,1,1202.00,2026-02-26
+TXN102959,Wireless Earbuds,Electronics,Bengaluru,6,3146.03,2025-09-08
+TXN102214,Cotton Shirt,Clothing,Mumbai,5,1226.41,2025-06-04
+TXN101261,Vacuum Cleaner,Home Appliances,Mumbai,2,7785.90,2025-02-06
+TXN101234,Green Tea Box,Grocery,Kolkata,1,311.00,2026-05-11
+TXN100913,Vacuum Cleaner,Home Appliances,Mumbai,4,7463.05,2026-06-28
+TXN102202,Laptop,Electronics,Chennai,2,54980.94,2025-09-08
+TXN100686,Wireless Earbuds,Electronics,Delhi,1,3041.60,2026-10-23
+TXN102522,Notebook Pack,Stationery,Kolkata,11,341.62,2026-10-19
+TXN100205,Dark Chocolate Pack,Grocery,Bengaluru,3,237.54,2026-01-24
+TXN101328,Cotton Shirt,Clothing,Delhi,2,1242.78,2026-01-14
+TXN100010,Olive Oil 1L,Grocery,Kolkata,9,779.88,2025-04-30
+TXN100804,Study Table,Furniture,Chennai,3,6046.62,2026-01-14
+TXN102654,Study Table,Furniture,Bengaluru,4,6137.91,2025-05-19
+TXN100541,Gel Pen Box,Stationery,Delhi,5,215.23,2025-10-03
+TXN101527,Smartphone,Electronics,Delhi,2,21677.92,2025-02-11
+TXN100149,Study Table,Furniture,Delhi,4,5994.34,2025-02-24
+TXN102371,Microwave Oven,Home Appliances,Bengaluru,2,9233.59,2026-08-16
+TXN102960,Study Table,Furniture,Hyderabad,3,6136.68,2025-03-16
+TXN102600,Bluetooth Speaker,Electronics,Mumbai,2,2699.49,2026-04-17
+TXN101196,Study Table,Furniture,Hyderabad,3,6345.07,2025-07-08
+TXN102158,Cotton Shirt,Clothing,Bengaluru,2,1221.12,2025-11-01
+TXN100886,LED Monitor,Electronics,Delhi,1,12290.60,2026-06-16
+TXN102721,Mixer Grinder,Home Appliances,Delhi,3,3836.09,2025-03-24
+TXN102823,Olive Oil 1L,Grocery,Mumbai,9,748.76,2025-09-28
+TXN100294,Basmati Rice 5kg,Grocery,Kolkata,4,664.22,2026-05-01
+TXN101016,Dark Chocolate Pack,Grocery,Kolkata,14,243.23,2025-04-10
+TXN100345,Dark Chocolate Pack,Grocery,Mumbai,15,246.29,2026-08-29
+TXN101511,Study Table,Furniture,Bengaluru,2,6317.94,2025-05-29
+TXN100992,Electric Kettle,Home Appliances,Delhi,1,1423.22,2026-03-16
+TXN101039,Office Chair,Furniture,Hyderabad,2,7512.45,2026-04-27
+TXN102422,Dark Chocolate Pack,Grocery,Delhi,14,245.84,2025-06-03
+TXN101015,Air Fryer,Home Appliances,Hyderabad,1,6681.77,2026-05-02
+TXN100620,Sofa Set,Furniture,Hyderabad,2,33511.02,2025-03-21
+TXN100740,Study Table,Furniture,,1,6466.48,2025-03-20
+TXN102568,Olive Oil 1L,Grocery,Delhi,7,747.55,2026-01-01
+TXN102241,Gel Pen Box,Stationery,Mumbai,15,229.23,2025-06-08
+TXN100485,Bluetooth Speaker,Electronics,Pune,3,2855.25,2026-02-14
+TXN100383,Winter Jacket,Clothing,Kolkata,6,4755.08,2026-07-13
+TXN100768,Backpack,Stationery,Delhi,4,1815.16,2025-01-28
+TXN102194,Microwave Oven,Home Appliances,Mumbai,2,9724.90,2026-10-04
+TXN100520,Vacuum Cleaner,Home Appliances,Hyderabad,3,8031.98,2025-10-17
+TXN100990,Almonds 1kg,Grocery,Mumbai,7,928.10,2025-10-25
+TXN101819,Backpack,Stationery,Mumbai,5,1888.11,2026-09-07
+TXN102695,Bookshelf,Furniture,Hyderabad,4,8739.43,2026-03-10
+TXN101952,Electric Kettle,Home Appliances,Pune,6,1408.25,2025-07-05
+TXN100393,LED Monitor,Electronics,Mumbai,2,12752.32,2026-06-19
+TXN100279,Study Table,Furniture,Mumbai,4,6488.71,2026-02-27
+TXN100168,Olive Oil 1L,Grocery,Chennai,10,744.76,2026-07-28
+TXN100505,Smart Watch,Electronics,Pune,4,8570.05,2026-08-13
+TXN101295,Bluetooth Speaker,Electronics,Bengaluru,2,2748.24,2025-08-04
+TXN102745,Electric Kettle,Home Appliances,Delhi,2,1339.79,2026-03-31
+TXN100479,Gel Pen Box,Stationery,Mumbai,14,214.07,2026-10-29
+TXN102211,Gel Pen Box,Stationery,Pune,13,215.36,2026-09-13
+TXN100324,Sofa Set,Furniture,Bengaluru,2,32783.17,2026-03-05
+TXN102329,Dark Chocolate Pack,Grocery,Chennai,8,260.16,2025-10-28
+TXN101515,Vacuum Cleaner,Home Appliances,Chennai,2,8180.85,2025-04-24
+TXN100062,Backpack,Stationery,Kolkata,3,1784.62,2025-01-16
+TXN102435,Air Fryer,Home Appliances,Hyderabad,4,6626.61,2025-07-31
+TXN102919,Air Fryer,Home Appliances,Delhi,2,6269.63,2025-03-19
+TXN102156,Study Table,Furniture,Bengaluru,4,6332.91,2026-04-30
+TXN102481,Cotton Shirt,Clothing,Delhi,1,1160.75,2025-07-27
+TXN101680,Almonds 1kg,Grocery,Kolkata,1,940.66,2026-03-02
+TXN102460,,Stationery,Bengaluru,5,351.90,2026-04-24
+TXN100162,Study Table,Furniture,Mumbai,2,6016.21,2026-03-20
+TXN100958,Electric Kettle,Home Appliances,Bengaluru,3,1429.89,2025-10-29
+TXN102800,Desk Organizer,Stationery,Mumbai,3,654.36,2026-03-26
+TXN100230,Desk Organizer,Stationery,Bengaluru,14,679.10,2026-06-08
+TXN101685,Smart Watch,Electronics,Bengaluru,3,8858.42,2026-08-08
+TXN102797,Wireless Earbuds,Electronics,Delhi,2,3265.38,2025-07-19
